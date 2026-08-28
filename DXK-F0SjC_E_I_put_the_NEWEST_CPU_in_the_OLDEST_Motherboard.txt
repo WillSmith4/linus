@@ -1,0 +1,370 @@
+--- Video Title: I put the NEWEST CPU in the OLDEST Motherboard ---
+--- Video ID: DXK-F0SjC_E ---
+--- Language: en ---
+Thanks to their incredible success in
+recent years, AMD has become a household
+name. But it wasn't always this way. Due
+to crippling financial constraints in
+the early 2010s, AMD could afford the
+R&D for new CPUs, but couldn't afford to
+develop new motherboard chipsets to go
+with them, which resulted in them
+rebranding and reusing their old
+chipsets. This resulted in compromises
+on features and some compatibility
+issues, but compared to Intel, AMD's
+approach also felt refreshingly
+pro-consumer and earned them a small but
+very dedicated Team Red fan base that
+helped to carry [music] them through
+those darker days. Eager to leverage
+that reputation to promote their
+do-or-die Zen family of chips in 2017,
+AMD made a bold promise that if you
+bought into their new AM4 platform, they
+would support it for an unprecedented
+four generations of CPUs, making
+upgrades far more affordable for their
+customers. As for whether they delivered
+on four generations, uh depends on how
+you measure. We technically got only
+three Zen architectures, but there were
+a couple of half-steps along the way
+that offered up, I would say,
+generational performance gains, [music]
+like Zen 3 with 3D V-Cache, which
+remains competitive for high-end gaming
+still four years after its release. I
+would call AM4 a huge win for AMD, but
+there is something that I couldn't help
+noticing. While I can use my old
+motherboard from 2017 with this brand
+new AM4 chip today, AMD does have the
+money to R&D new chipsets these days
+[music]
+and has done so several times over the
+lifespan of this socket. So, am I going
+to be leaving [music] performance on the
+table if I put this in an outdated
+motherboard? This is a particularly
+important question at this moment
+[music]
+because DDR5 prices are sky-high, so
+many gamers are turning to DDR4 [music]
+platforms to save money. DDR4 platforms
+like AM4, where older boards are
+plentiful [music] and in many cases more
+affordable than brand new ones. So, what
+we decided to do today is dust this old
+socket off, throw a shiny new CPU in it,
+and see how she fares. And we're also
+going to dust off this egg way to our
+sponsor, ThreatLocker. AI tools are
+rolling out across your company, and
+with every new agent and productivity
+tool comes new vulnerabilities for your
+organization. Learn more about how
+ThreatLocker can put you in control at
+the link down below.
+>> [music]
+>> Let's talk a little bit about our test
+system. We chose the Ryzen 5800X3D
+because, to answer the question of how
+much does a CPU-motherboard age gap
+matter, it was the greatest difference
+that we could find in release dates.
+Meanwhile, for our GPU, we could have
+gone top of the line, but we wanted to
+keep things a little bit more relatable.
+So, we figured a 4070 Ti felt like just
+the kind of card that somebody building
+a bang-for-the-buck AM4 system might
+choose. 12 gigs VRAM, full support for
+DLSS 4.5 upscaling, and solid 1440p high
+refresh rate gaming performance. Wait,
+did I say test system? What I meant to
+say was test systems.
+Our second bench is using all the same
+hardware, exactly the same, except
+instead of an old crusty X370 [music]
+motherboard, it gets a shiny new X570
+motherboard. We can start testing,
+right?
+Mhm, well, not quite. See, our newer
+chip did not actually work on our old
+motherboard out of the box, and neither
+will yours. Motherboard firmware cannot
+be written to support future CPUs don't
+exist yet. So, it's very likely that
+your older board will need a firmware
+update. But, unfortunately, this process
+might not be as simple as just grabbing
+the one with the most recent date stamp.
+There was a quirky period during the 300
+[music] series where boards were built
+with just 16 MB of firmware storage
+space instead of
+32 as was the [music] style at the time.
+Some board makers handled this
+limitation by stripping away the BIOS
+GUI, while others dropped support for
+older CPUs altogether when you upgraded
+to support a newer one. So, you actually
+had to choose [music] which CPU you
+wanted to be able to support at the time
+of flashing your firmware. The good news
+is that the effort was often worth it,
+with new firmwares bringing new features
+that 10-year-old boards were never
+expected to have, like Re-Bar, which
+improves gaming performance on modern
+GPUs, especially Intel Arc.
+There is one thing that a firmware
+update can't modernize, though, and that
+is the physical copper on the board. We
+were not able to run at quite the same
+memory speeds on our older chipset, no
+matter how [snorts] hard we tried. And
+when you consider how important RAM
+speed is to Zen CPU performance,
+that could end up costing us some FPS.
+[music]
+With that out of the way,
+now we can fire them both up. Before we
+talk about games, though, there are
+other features that rely on clean
+signaling and high-quality traces, like
+PCIe storage.
+While our shiny new CPU can speak PCIe
+Gen4's, this old board over here is only
+rated for Gen3 and
+so a modern drive will still work in
+that slower slot thanks to the forwards
+and backwards compatibility of PCI
+Express, but we're going to be limited
+to the speed of our weakest link, which
+is the motherboard. And
+okay.
+That is a big difference.
+But not as big of a difference as you
+might care about. Let me explain. If we
+were to just look at the raw throughput,
+so these headline numbers at the very
+top, you would say, "Wow, the new system
+runs that drive twice as fast."
+But [music] in daily use, unless you
+just
+copy large files back and forth for fun,
+you're never really going to use the
+drive like that. And these random
+results down here are far more
+important. And what these show is that
+in most cases, we're actually more
+limited by the quality of the NAND
+flash, the condition of the NAND flash,
+and the speed of the controller than we
+are limited by the speed of the link to
+the drive.
+Also, it's worth noting that there was
+this one result here where the old
+system actually outperformed. If I had
+to guess, I'd say maybe this drive was
+doing some [music] garbage collection or
+something in the background. Either way,
+this is not a difference that you would
+notice in daily use. However, there is
+one other component of your system that
+is highly reliant on your PCIe link
+speed, which means
+>> [music]
+>> that this 4070 Ti is getting literally
+double the bandwidth of this one over
+here.
+>> [snorts]
+>> Let's fire up Cyberpunk.
+To be clear, this is not a direct
+storage game, which is games that will
+actually [music] stream game assets off
+of the SSD. Uh so, those [music] in
+particular do, you know, require a
+faster SSD.
+But still, you would think, you know,
+faster drive more faster load times,
+right?
+In practice, though, what you're going
+to see is that they're
+pretty much the same. As expected. Oh,
+look at that.
+We managed to load in exactly the same
+spot. This is great.
+Oh, this is a bigger performance
+difference than I expected. Way to go,
+PCIe Gen 3. Part of it could be the
+slower memory, too, though. And yeah,
+we're only looking at about a 3 FPS
+difference.
+Oh, man, not even that much sometimes.
+[music]
+Like like two sometimes. But no one
+likes to see their hardware not reaching
+its full potential. Let's uh see what
+happens if we add a bit of movement. In
+terms of the perception, though,
+this is not the kind of thing that would
+be easy to to feel. Okay, really running
+around, I can get it to dip a little bit
+lower. And I can feel a little bit of
+stutter on the left system.
+That I would say is less down to PCIe
+bandwidth and more that my memory is
+going to be running a bit faster.
+[music]
+However, nope, I'm able to do the exact
+same thing here.
+So, that seems [music] to be just down
+to that this is a very demanding game
+and this is a demanding environment with
+a ray tracing up the butt and it's a
+very [snorts] mortal hardware. 4070 Ti
+and a
+you know, realistically few year old
+CPU. [music]
+So, bottom line, that's a win for the
+newer motherboard, but a teeny tiny
+small win. With this GPU bound scenario
+out of the way, then next I want to see
+how much of our 5800X 3D we're leaving
+on the table and moving to something
+more CPU bound.
+Wait, you told me we were doing CS 2.
+This isn't the CS 2 that I was hoping
+for.
+Then again, it also really wasn't the CS
+2 that I think anyone was hoping for.
+Whatever. The things that makes Cities
+Skylines 2 a pretty rough game [music]
+make it a pretty good benchmark because
+it is extremely demanding on your CPU
+and can basically [music] use as many
+cores as you throw at it. And as we can
+see here, there doesn't really seem to
+be any kind of
+drawback
+to running on this older motherboard.
+This is ending up being a pretty feel
+good video in a world where everyone's
+trying to sell you a new thing instead
+of supporting their stuff for longer.
+It's refreshing to see how close these
+are. You know what else feels good?
+Our Forever Socks with their merino wool
+blend, cushion soles, and copper
+treatment that helps cut down on awful
+odors. lttstore.com. Can I Can I play
+the other CS2 now? I feel like I feel
+like that would be more fun.
+Counter-Strike doesn't let you decide
+what map you want to be on anymore, so I
+guess I could be boring and run a
+benchmark, or we could just kind of
+approximate it. So, I'm getting about
+>> [music]
+>> 220
+250 FPS average on the system. And then
+moving over here, you know what? Screw
+it. No, we're going to leave live maps
+and we're going to do practice cuz this
+is too different. So, FPS around
+Yeah, we're [music] we're we're bang on,
+boys. But, that's actually the best
+possible outcome that we could have
+hoped for because what that tells us is
+that
+while a 200 megatransfer per difference
+in RAM or a PCIe Gen 4 versus PCIe Gen 3
+is going to show up in benchmarks, it's
+not the kind of thing that you or I are
+going to feel in our daily use. And
+while there may be a reason to upgrade
+this motherboard at some point in the
+future with a, you know, RTX 60 series
+GPU or something like that, by the time
+those are available, if you wanted to go
+all PC of Theseus, you could keep this
+CPU, pick up one of these boards
+second-hand, and then throw your brand
+new GPU on it to make sure that you're
+getting the most out of it, and you'd
+probably be getting a pretty good deal
+in the process. So, if at the end of the
+day there isn't much of a performance
+difference here, why did AMD even bother
+with new chipsets or, for that matter,
+updating to AM5 at all?
+Well,
+for a good reason. See, it's a lot of
+work to port new CPUs to older
+platforms, and there's a ton of room for
+weird bugs and edge cases that need to
+be squashed. That's a big part of the
+reason that Intel doesn't do it, most
+infamously with Coffee Lake, which was
+actually blocked from working on 200
+series chipsets,
+even though they used exactly the same
+socket, and some enthusiasts [music]
+even showed that technically they could
+be used interoperably. So, by AMD
+[music] switching to a new platform
+every once in a while, they get a fresh
+slate to unlock new features, higher
+bandwidth IO, and in the case of AM5, a
+completely new memory standard that does
+deliver real-world performance gains,
+even if they're not really worth the
+extra cost at the moment. On the subject
+of AM5, by the way, so far AMD has done
+a similarly, like, stellar job of
+providing long-term support to that
+platform. So, I hope that we could do a
+similar exploration once it reaches end
+of life sometime after uh 2029. Now,
+it's time for a similar exploration of
+our sponsor.
+>> Threatlocker. With every efficiency gain
+from AI comes potentially risks to your
+organization. If you don't have proper
+guardrails up, that agent may be opening
+up the attack surface and
+vulnerabilities for your team.
+Threatlocker has applied their
+zero-trust approach to help you put
+boundaries around what files, networks,
+resources, and applications AI can
+interact with, giving you more control
+over your environment. They do it with
+allowlisting to block unauthorized apps
+and their proprietary solution,
+ring-fencing, that allows you to control
+what those apps can interact with. So,
+your cloud agent can access your project
+files, but it can't encrypt all of your
+data. They also have a blog that details
+ready-to-deploy policies that can be put
+into place to help safeguard your teams
+while adopting AI. Detection can't find
+everything, and it is often too late.
+With the safeguards that Threatlocker
+puts in place, you can focus on a
+full-force prevention. Learn more about
+how you can create boundaries to allow
+AI agents to operate safely within your
+environments today at the link in the
+video description. Also, check out their
+blog covering the policies that can be
+put into place to help keep your team
+safe while adopting AI. That'll be
+linked down below as well. If you guys
+enjoyed this video, why not take another
+walk down memory lane and revisit the
+legend, the goat, the 1080 Ti.

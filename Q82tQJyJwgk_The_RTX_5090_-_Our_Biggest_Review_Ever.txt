@@ -1,0 +1,425 @@
+--- Video Title: The RTX 5090 - Our Biggest Review Ever ---
+--- Video ID: Q82tQJyJwgk ---
+--- Language: en ---
+It's here, it is ripping fast, and it's $2,000 US dollars.
+But in exchange for your least favoritest of kidneys,
+NVIDIA promises that their brand new GeForce RTX 5090
+will deliver a level of performance that obliterates
+their only real competition.
+NVIDIA, more GPU cores, boom.
+More VRAM and faster VRAM, boom, boom.
+Enhanced RT and AI cores, wider memory bus
+and PCIe Gen 5, boom, boom, boom.
+On top of that, NVIDIA has packed in
+a deep learning super shed load of new features
+that I would love to tell you about,
+but unless NVIDIA also invented AI teeth extraction,
+I won't be able to.
+So instead, I leave this review in your capable hands.
+See you later.
+[ADAM]
+I got it, I got it, I got it.
+First up, graphics performance.
+Let's cut to the chase.
+Instead of being scammed online, I found a way to prevent you from falling into traps when you buy and sell GPUs.
+Our sponsor, Jawa, is a legit marketplace to score some deals.
+On Jawa, it's always real, never cake.
+[ADAM]
+Let's get right to raw gaming results.
+No ray tracing, no upscaling, and we're starting with 1440p.
+Across our suite of games at 1440p, the 5090 never falls flat on its face, obviously, but
+still manages to be underwhelming.
+In the Vulkan-based Red Dead Redemption 2, we see less than a 10% improvement over the 4090,
+and that lackluster uplift is repeated in F1 24.
+More problematic is the embarrassingly small 30% lead over the 7900 XTX,
+which frequently goes for a little over two-fifths of the price.
+Oof.
+And Returnal doesn't bring better news.
+But as we move on to newer, more graphically intensive games, the 5090 does start to pull
+away from the pack. In the gorgeous thriller Alan Wake 2, it beats the 3090 Ti by more than
+double and looks great in Black Myth Wukong, beating the 4090 by 27%. Cyberpunk is another
+strong point compared to the previous generations, but as low as they are on the chart, it's worth
+noting AMD's strong performance per dollar in this game, at least when ray tracing isn't
+enabled. We'll get to that later. For now, this might be obvious, but if you are a 1440p player,
+the 5090 is overkill with the current crop of CPUs.
+If you're on the latest 9800X3D,
+you might find that the 5090 exerts
+a little bit more of a commanding lead,
+but I think that anyone with this setup
+should be putting their money into a new monitor rather than a new CPU.
+Let's move on to 4K testing, where the CPU bottlenecks are less likely to rear their ugly heads.
+[DAVID]
+In Cyberpunk, the 5090 is the first card to ever crack triple digits at our ultra preset,
+scoring a 30 FPS lead over the 4090.
+In Alan Wake 2, the story remains largely the same,
+offering a noticeable difference in playability
+compared to any previous flagship.
+Black Myth Wukong at cinematic settings, however,
+is the Everest-like summit
+where even the 5090 falls short of 60 fps average perhaps an overclocking sherpa could get us to the
+peak but that's a subject for another day in Red Dead Redemption 2 the 5090 does not impress especially
+when you consider its price and an F1 24 the 5090 continues to operate at that kind of level of
+performance that no one else can touch, the problem is that for all the hype the performance bump is
+is roughly on par with the price bump,
+making the 5090 look less
+like a truly next generation product
+and more like a 4090 Super GT ZKi Budokai.
+But what's the deal?
+I thought that Blackwell was supposed to be
+the giant leap forward with all that flip metering
+and neural rendering
+and increased rate triangle intersections.
+What the f***?
+[ALEX]
+Whoa, whoa, whoa, all right, hold on.
+That's a lot of words,
+but to understand how they're going to impact performance, and they will, we need to understand
+what they mean see Blackwell brings so many new enhancements that NVIDIA marketing doesn't even
+call it a GPU architecture, no it's called a neural rendering architecture. So what is that? As far as
+we can tell, it's about equal parts genuine innovation
+and marketing fluff.
+We'll start with the innovation.
+Up until this point,
+NVIDIA's AI Accelerating Tensor Cores
+could not be accessed by a graphics API
+like Vulkan or DirectX.
+But through collaboration with Microsoft,
+DirectX now has the Cooperative Vectors API,
+which means that gamers can use neural shaders.
+Unlike typical shaders,
+this allows geometry to be imbued with extra properties.
+but now that extra property could be a small neural network
+that could generate more geometry
+or help ease ray tracing calculations.
+For instance, mega geometry.
+This one allows for real-time generation
+of level of detail steps
+without requiring any normal maps.
+Think of like UE5's Nanite, which helps ease jarring LOD change effects and saves developer time, but with, you know, AI.
+To take advantage of these features, NVIDIA loaded the 5090 with the hardware it needs to accelerate them.
+It's got fifth gen tensor cores, which drastically reduces memory usage for simpler AI models that don't require high precision.
+[JAKE]
+As for the non-AI stuff,
+we get upgraded fourth gen RT cores, which now double the ray triangle intersection rate with just 75% of the memory footprint.
+And as for the regular old CUDA cores, well, those just don't seem to have changed very much.
+So far, the 5090 has managed a best-case scenario of about 30% faster than its predecessor,
+seemingly entirely thanks to the 33% higher GPU core count.
+This, combined with their reuse of TSMC's 4N process node from last gen,
+explains why the new chip is so big and why NVIDIA had to sacrifice some clock speed to keep their yields,
+and therefore pricing still attainable to the 1%.
+GDDR7, on the other hand, is kind of a big deal.
+It boasts double the data rate of GDDR6
+while using half as much power per bit.
+This is in large part thanks to the shift to PAM3 signaling.
+PAM, short for Pulse Amplitude Modulation,
+is akin to how we store data
+in multi-level cell flash storage.
+GDDR6 uses PAM-4, meaning that each clock
+can be encoded for four different states
+rather than just two but it came with a big trade-off the error rate since the
+signals are so similar in amplitude that sometimes they can be hard to tell apart
+especially when there's interference. PAM-3 improves the situation by just
+trying to handle three states instead of four, giving a little bit more room
+between each of them. This improves signal integrity allowing GDDR7 to run
+at higher frequency while consuming less power to make up for the trade-offs.
+Oh, and let's not forget that we finally got 32 gigs of VRAM.
+This will be a huge jump for AI dorks and maybe gamers someday?
+But there are some other cool things like NVIDIA's new 9th gen NVENC hardware video
+encoders which support higher quality 422 10-bit video this for the right people is a huge deal and
+might make blackwell a must-have upgrade and for the folks out there who own monitors, hi Plouffe, we
+finally get a card that can actually take advantage of DP 2.1 uhbr 20 a new DisplayPort standard that
+can drive 4K 240 hertz without display stream compression.
+And all of this while talking to your computer at PCIe Gen 5.
+[DAVID]
+It's 2025 and ray tracing is no longer an afterthought
+or even a choice in some cases,
+with the new Indiana Jones being the first game to outright require support.
+So, let's talk about it.
+For RT testing, we use the highest settings, starting at 1440.
+And I want to get this out of the way.
+AMD does not ray trace well.
+Alan Wake 2 makes for a very playable experience on the 5090 with 1% lows well above 60 FPS.
+Numbers it can't quite hit yet on the absolutely brutal Black Myth Wukong,
+though it is playable, unlike the poor 7900 XTX. Ouch. In Cyberpunk, the 5090 has just a 20% lead
+over the 4090, but compared to the 4080 Super, it maintains its price to performance ratio,
+which I generally consider to be pretty darn acceptable for a Halo-class card.
+In the lightly ray-traced F1 24, AMD comes back to life a little,
+performing well against the 4080 Super, and the same can be said for Returnal.
+But there's no question that the 5090 is king for RT at 1440p.
+With a crown that only gets more dazzling at 4K,
+Black Myth Wukong falls below what we consider playable for an intense action game.
+Don't worry, we'll talk about AI upscaling later, because first, dang, look at this thing.
+Maintaining performance in the 50s at these settings in this economy?
+Dang, NVIDIA, that's pretty impressive.
+And if you care more about absolute cinema than frame rate, well, it holds above 30 FPS
+in Alan Wake 2, which should go great with your popcorn.
+F1 24 and Returnal are similar stories as the 1440p results,
+just with more pixels and fewer FPS.
+All of this taken together means we're looking at a greater than 30% lead over last-gen
+at a 25% higher price,
+meaning the new RT cores are providing some benefit,
+but it's pretty small compared to the impact of NVIDIA just plunking in more of them.
+This is obviously a downer compared to the good ol' days when we used to get yearly GPU refreshes with dramatic improvements to performance per dollar.
+But it's clear that unless cutting edge semiconductor manufacturing miraculously gets cheaper,
+those days are never coming back.
+So if we compare this more to, say,
+adding a second card in SLI,
+a feature NVIDIA no longer supports,
+then the glass half full take is, hey, at least it costs less than $240.90s.
+But NVIDIA still has some tricks up their sleeve.
+Holy heck, that's one tight leather jacket.
+How the heck did you fit that stuff in those sleeves?
+With DLSS 4 and multi-frame gen,
+by making use of flip metering and swapping them
+from convolutional neural networks
+to transformer-based models.
+[ALEX]
+Oh, a lot of words again, lots of words again.
+Let's break it down.
+DLSS 4 is NVIDIA's latest suite of AI enhancements,
+and it's the biggest change in years.
+Previous versions of DLSS
+included a convolutional neural network, or CNN.
+A CNN can be thought of as a series of filters
+that look for specific details.
+When used for image processing,
+one layer could be looking for vertical edges,
+one for horizontal edges, and one for contrast, et cetera.
+The neural network then observes the results
+from the filters and can use that information
+to identify things.
+Like if an image contains a dog
+or a stop sign seems convoluted.
+Well, it literally is.
+On 4000 series GPUs,
+this information was combined
+with an optical flow accelerator
+that interpreted the motion in the scene
+to upscale or generate frames.
+So why the switch?
+Scaling.
+Each filter can only scan and compute
+a small number of pixels at a time.
+When you have millions of pixels,
+dozens of times per second,
+increasing performance can be tough.
+So DLSS uses a new transformer model,
+which as NVIDIA explains,
+allows them to evaluate the relative importance
+of each pixel across an entire frame
+and over multiple frames
+to achieve a deeper understanding of the scenes
+that offers greater stability, reduced ghosting,
+higher detail in motion, and smoother edges.
+They also scale better,
+which is part of why they have become so heavily used
+in things like large language models.
+The Transformer is the T in ChatGPT,
+so while a CNN can see this picture and say,
+"there is a cat" "there is a product from lttstore.com".
+A transformer might say,
+"there is a cat enjoying the premium CRT themed pet cave from lttstore.com".
+However, while a transformer can process complete images faster it does require more data for training
+and honestly without the side-by-side comparisons it is tough to tell the difference in image quality
+between the two models, like really tough. There are clear benefits in specific areas that NVIDIA
+points, out things like fences, power lines, and barbed wires, but there's still obvious artifacts
+when dealing with semi-transparent objects or just very busy scenes. A lot of the artifacts are
+different than DLSS 3, but are still present. On the bright side, at least on high-end cards,
+the transformer models don't show a substantial performance hit.
+[ADAM]
+Enough theory, I want to talk about M-effing-G.
+Multi-frame gen is perhaps the most game-changing tech landing with these new cards.
+Like the previous version of frame gen it uses AI to generate in between frames based on optical flow data and rendered frames.
+But multi-frame gen now allows users to generate up to three in-betweens rather than just one, boosting frame rates to up
+to four times native. Does it work? Well, according to our charts, yes. Very yes. The numbers double,
+triple, and quadruple, and make that 5090 look absolutely ridiculous, at least in the charts.
+But as big as that bar is, the real frames haven't changed. So what's the deal? Well,
+MFG is pretty wild. DLSS 3 frame gen required specific optical flow accelerating hardware on
+GPUs and combined that with the game data like depth and motion vectors to generate in between
+frames. And it was an okay solution, but you had to have two bits of hardware processing each frame,
+and that's just inefficient, and could even cause the GPU to throttle
+resulting in a lower base frame rate to multiply off of.
+That's why you didn't just see a straight doubling of frame rate when you turn frame gen on. 
+The 5090 and multi frame gen, eschew
+AIDA's optical flow accelerator and instead utilize tightly integrated tensor and CUDA cores in
+Blackwell to run a lightweight AI optical flow model. Not hardware accelerated, it's just an AI model.
+This means that single frame gen should now run 40% faster while using 30% less VRAM.
+We know it works, but how does it look?
+Well, it depends on who you ask.
+If you want to see your FPS number much higher, then it works great.
+Nothing else short of hacking your FPS counter will let you get nearly 600 FPS in Cyberpunk.
+But visually, it's not perfect, and frame-gen weirdness still persists.
+Look at the combing on these crosswalks in Cyberpunk, or this bottle phasing in and out
+in the benchmark or the doubling of the fan blades in these large HVAC units. In Alan Wake 2,
+there's obvious artifacting around the player model and around the edge of your flashlight,
+which is sadly exactly where you will be looking 100% of the time. And it's worth noting that these
+artifacts are not present when we're just using DLSS for upscaling. Curiously, while Cyberpunk and
+Alan Wake were both updated with explicit support for multi-frame gen, the feature can be forced in
+any DLSS3 single-frame gen-supported games through the NVIDIA driver. And the game that fared the best
+was Dragon Age Veil Guard. The world's full of magic, so who's to say exactly what a vortex of
+shadow is supposed to look like? And since it already ran at a solid 70 FPS with all the settings
+cranked, no frame gen, it kept input latency manageable which is really important because
+if your base FPS is only 30 frames, well frame gen will make it look smooth but you'll observe
+many visual anomalies and latency is still dictated by your true frame rate. Meaning that
+that the game feels far less responsive
+than it looks like it should be.
+The good news, says NVIDIA,
+is that MFG at least isn't adding any latency
+compared to the base frame rate,
+but we felt like it would be a good idea to verify that.
+[JAKE]
+And verify we did using our trusty LDAT
+our click to photon test results showed that frame gen does not increase latency over native with reflex on.
+In fact it seems to actually lower the latency slightly?
+That doesn't really make sense to us so we're going to chalk that up to sampling the error but if there is any effect on latency
+it's so minor that it's not noticeable compared to our total system latency
+and that is mighty impressive.
+But the issue remains you can't beat your base frame rates latency
+and when it's disconnected from the motion you see on screen
+it almost makes it worse.
+Perhaps the situation will improve with Reflex 2 but that's not here yet so we aren't going to dwell on it even if the tech is really cool.
+Our take on multi-frame gen right now is that it has the same key flaws before.
+It's a win-more feature that works the best when it makes the least sense to use,
+which means it is definitely not the silver bullet that NVIDIA's graphs make it out to be.
+With all this power, it would make a lot more sense to use the 5090 to make some money, right?
+So let's talk productivity.
+[OLIVER]
+Hey, you might not know me, but I do this kind of thing and this kind of thing.
+And NVIDIA's new architecture has benefits for me too.
+The encoder and decoders provide support
+for 422 chroma sampling,
+which will make working with high-end video files
+much faster, especially for multi-camera video edits.
+The encoders also provide better quality at smaller file sizes. Sadly, we can't verify that
+for you today as we are currently re-evaluating our encoding benchmarks, but the new media engine
+is almost certainly playing a role in Puget Bench,
+where we see a nice 9% bump in Premiere Pro performance
+and an even nicier, nearly 20% improvement
+DaVinci Resolve when compared to the 4090.
+In Blender, NVIDIA has us considering
+finding a new benchmark as the 5090
+has brought barbershop render times
+to less than half a minute,
+more than double the speed of the 3090 Ti.
+Nice.
+Overwrought editing transition here.
+[DAN]
+Double the 3090 Ti, you say?
+AI nerds, rejoice!
+If you're like me, and for your sake, I hope you're not,
+But you've been dying for NVIDIA to release a new 32 gig consumer card.
+So with all the bragging NVIDIA's been doing about AI tops, I'm expecting some big numbers.
+And in the Procyon text benchmarks, what the f**k?
+Number is not big! Sure, the 5090 is still the best card on the charts, but I was expecting
+more than this. We'll see roughly 20-30% improvement over the 4090, depending on the
+benchmark, and 60% to 70% over the 3090 TI.
+I can see why they keep talking about AI tops
+and not specific performance.
+In MLPerf, the story remains largely
+the same in the time-to-first token
+and the token generation rate benchmarks.
+For image generation, our preferred Procyon benchmark doesn't support the 5090 yet,
+so we tested using the benchmark provided by NVIDIA.
+Prepare your salt grains for the taking.
+In the Procyon Flux FP8 image generation,
+the 5090 leads by a margin in line with the rest of our benchmarks.
+But when we switch to FP4 precision,
+the 5090 shows how powerful the native hardware support can be,
+taking less than one quarter of the time to generate images compared to the 4090.
+We'd love to see how this fares against the 3090 Ti,
+but this NVIDIA-provided benchmark doesn't support older cards.
+I was expecting AI to be the place where this card really shines, but I guess
+potential buyers will have to settle for just having the best consumer-friendly grade card for AI. 
+We'll call it the nifty finety.
+[ADAM]
+Somehow there is still more review to go.
+Good thing this is so digestible and uncomplicated so far, right?
+Blackwell's main efficiency improvements over ADA seem to come from what they're calling Max-Q functionality.
+It boils down to a few small but significant changes.
+Improvements to power gating, thanks to an additional power rail and improved logic allows more of the GPU to switch to a low-power state more rapidly.
+In CPU-bound or frame-capped scenarios, this could help save some power, especially on
+mobile chips.
+But in GPU-bound full-load scenarios, this monster will absolutely draw its fully rated 575 watts,
+including transient spikes of as high as 637 watts.
+And you can see, even in real-world gaming, it will pull space heater levels of power
+with an average of 554 watts in F1 24 and to manage all that power they had to make a unique
+cooler design while everyone else was making four slot behemoths NVIDIA built something very
+different and man does it look good. Not only is it classy, it's also innovative. Over ambitious even.
+The main board of the video card is just the middle section
+and the outputs and PCIe connector are on daughterboards connected via what they call a flexible PCB,
+it's like a stiff ribbon cable I guess. 
+This allows for a double flow-through design with fans
+blowing through dense heat sinks. Anecdotally, the fans run quiet. Too quiet, even. So like the 4090,
+most of the time, the loudest thing about the card will be its coil whine. It's not the worst we've
+heard, but it's noticeable. And if you expected it to run cooler than the 4090 founders, it doesn't.
+But given how much smaller it is, not to mention the enormous thermal load it's dealing with,
+I'd say it's doing a great job.
+But the new cooler style brings new build considerations.
+We know that flow-through coolers
+can have a noticeable impact on CPU temps,
+especially for those using tower heat sinks.
+So is double flow through, double bad?
+We took the 5090 and the 4090 FE
+and put them in a Corsair 4000D.
+And even with both running at 450 watts
+to control the experiment,
+our poor Noctua NH-D15 saw CPU temps
+that are roughly three degrees higher
+in both synthetic and gaming workloads.
+A CPU cooler upgrade, perhaps an intake mounted radiator,
+could be an order for some folks.
+[JAKE]
+Wow. That was a lot to talk about. So what's our conclusion?
+[ALEX]
+Well, if you're a professional game developer or any other professional
+or basically anyone who can use the new performance and especially the new features to make money,
+it's a no brainer.
+[DAVID]
+As for the gamers, well,
+if the 4090 was stupid, stupid price, but stupid performance, the 5090 is stupider.
+[ADAM]
+It provides 30-ish percent more performance by using 33% more hardware
+and 30-ish percent more power, and it gets a roughly 25% price increase.
+[JAKE]
+It's a 4090 plus plus.
+On the one hand, you could look at this and say,
+wow, this doesn't look good
+for the rest of the 50 series lineup.
+But it's also worth considering that the 4090 was kind of an outlier for 40 series,
+offering a huge boost over its predecessor,
+with the rest offering smaller upgrades. 
+[ALEX]
+So if you're on 30 series, and still not in the mega, mega baller income bracket,
+I guess all we can do is wait and see.
+[OLIVER]
+See if Linus has the strength to do this segue,
+[LINUS]
+To our sponsor.
+Squarespace, building a user-friendly,
+visually captivating website for your business
+is not particularly easy, is what I used to say.
+But with Squarespace,
+you're set up with a blueprint for success.
+Their new guided design system,
+aptly named Squarespace Blueprint,
+helps you build your own unique online presence
+from the ground up with professionally curated layouts
+and styling options.
+Then you can dive into the details
+with their fluid engine editor which features intuitive drag and drop building blocks.
+Once you're happy with your marvelous creation,
+You can then use their comprehensive email marketing tools to engage with your audience,
+generate leads, and make sales.
+Then it's just time to watch the dough roll in.
+Or, you could go deeper with their advanced analytics tools
+that let you see what's working
+and what you need to tweak for your next campaign.
+So don't wait.
+Go visit squarespace.com/LTT
+to get a free trial
+and to receive 10% off your first purchase
+of a website or domain.
+If you liked this video,
+check out our video on asynchronous frame gen.
+Lots of good nuggets in there. 
+I wish I could eat nuggets right now.

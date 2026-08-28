@@ -1,0 +1,295 @@
+--- Video Title: The CPU Intel SHOULD have made! ---
+--- Video ID: WJhoqIJ7VZM ---
+--- Language: en ---
+intel's x86 architecture was made so
+popular by the original ibm pc that 40
+years later 40 years after the original
+8086 cpu we are still using it so it's
+pretty important but
+when team blue decided to
+celebrate that anniversary with what
+basically amounted to an upclocked and
+up market core i7 8700k
+we were a little
+underwhelmed i mean i have been asking
+intel for years to do something truly
+special with their really high-end stuff
+and like look at this it's got the same
+course the same
+ihs the same green substrate the same
+non-soldered thermal interface material
+so
+we figured if intel's not going to do it
+then we're going to do it we're going to
+build the 8086k
+that should have been
+and we're gonna do it
+in style
+[Music]
+before we could do anything we needed to
+make sure that our cpu was performing
+the way that we would expect because
+we'll be comparing our end results later
+on to make sure that we didn't make it
+worse with that out of the way it's time
+to shut it all down pull the cpu and
+delete it we've deleted plenty of
+processors before but this time will be
+slightly different because now we need
+to lap it which for the uninitiated
+means removing the upper layer of nickel
+plating and leaving behind a smooth flat
+copper finish for us to play with two
+hours and two bloodied thumbs later
+anthony eased off the manual work to
+finalize the design that will be etching
+into the top of the ihs we weren't sure
+at this stage whether or not the
+resolution would be too fine to etch
+into the size of a cpu but once we
+finished with the design we decided it
+was time to practice our gold plating
+with a dead cpu extra hours of lapping
+not shown
+so this is our lapteat spreader
+got that exposed copper going on there i
+guess the smoother this is to start with
+the less gold we would have to waste
+applying it thicker and then polishing
+it down right right okay all we need to
+do is we need to wrap this yes
+around like this so that there's no
+metal actually
+showing what is this uh that's uh to
+absorb the liquid
+okay and none can be exposed at all
+exposed but don't do it too tightly
+because the fluid needs to be able to
+flow with the electricity
+okay so this hooked is just going to
+hold our our piece then no no we're
+going to brush it on
+we brush it on yeah so our gold solution
+is actually clear
+dip that in there that gauze will
+actually clear up and once it's fully
+soaked you just brush the gold on yep
+they say to do it as if you're petting a
+cat
+after a while we should start to see
+some yellowing so it paints on a pretty
+thin layer eh
+yeah it's basically microscopic oh it is
+starting to yellow a little bit
+it's really subtle
+wow it's hard to
+it's hard to tell because it happens so
+slowly
+brush plating really wasn't what i was
+expecting when i had said hey guys let's
+make a gold-plated cpu
+largely because i had actually never
+heard of it but
+it ended up working out great
+check out the difference from the start
+now applying conformal coating to the
+pcb or substrate that's going to be
+nearby anywhere you're going to be using
+liquid metals pretty standard operating
+procedure so we've already done that
+all over the green part here but the
+unusual thing we're doing today
+is we're gonna plasti dip a cpu so we're
+gonna go ahead and cover up the dye
+and that's just for thermal performance
+reasons we wouldn't actually be harming
+it by dipping it
+then we're going to go ham
+oh lord did i put that on a little thick
+[Applause]
+oh boy
+oh boy
+the adhesion to the conformal coating is
+not ideal and i wish i'd gone on a
+little lighter but uh
+what's done is done now
+so now that we've got a smooth
+gold-plated ihs you're probably thinking
+to yourself well hey almost home free
+right throw it in your guys's laser
+cutting slash engraving machine i mean
+wow those test runs of the uh of the
+pattern look great and boom it's off to
+the races but unfortunately
+because we don't have like a solid state
+laser or what's what's the other one
+fiber optic laser and for that matter
+like almost no one around here does
+because they're really expensive
+we're gonna need a different plan
+so we're gonna do it the old-fashioned
+way it's off to the jewelry store we're
+gonna engrave it that sounds like
+anthony's gonna engrave it
+i'll find someone i heard he knows a guy
+while anthony gets our practice piece
+over to the engraver it's time to gold
+plate our real ihs so he took a turn
+with the electroplating kit when he got
+back after a bit of polish and some
+touch-ups here and there and a second
+trip to the jeweler i think the end
+result speaks for itself
+so something we didn't account for in
+the original plan was the extra
+thickness
+that would be added by the plasti dip
+so a quick extra step we had to add was
+just
+sanding down the bottom of the ihs a
+little bit to account for that clearance
+because it's the glue that we're going
+to apply around the edges when we re-lit
+it that's going to hold it on so that's
+sort of important
+so now all that's left
+is to peel this off
+exposing our die
+liquid metal to die
+[Music]
+and that's more like it
+so chilly in here that it's not staying
+very liquidy
+just gonna wipe some up
+i just want to air on the side of
+a lighter rather than a heavier
+application here
+i'm just gonna have to yolo with a
+little bit here
+i think that's pretty close actually
+all right let's put our cpu back
+together
+oh that that was spot on nailed it
+one
+half turn like that
+that should be tight enough okay now we
+leave that for about an hour
+all right we'll be back
+this is it this
+is we think
+the limited edition cpu intel should
+have made
+black pcb
+gold spreader
+custom engraving and should we make sure
+it still works uh probably a good idea
+that is so cool
+if you're into that sort of thing anyway
+so we want to enable xmp and disable
+multi-core enhancement
+oh it looks like
+yeah so just f10
+cool
+27 degrees looks good
+oh cool
+so the ihs is lapped we've got liquid
+metal on it theoretically it should be
+better than before in terms of its
+temperatures but we also engraved it and
+we don't know if that's going to cause
+micro ridges around the engraving or
+anything like that there's a very good
+chance it could and we applied a new
+layer of metal on top of it that
+obviously wasn't lapped so we don't know
+exactly how flat it is
+so we're hoping for the best but we
+won't know for sure until we actually
+test it we're using an air cooler so we
+don't have to wait around for the
+coolant to reach equilibrium
+max so 64 to
+71 degrees does that are 67 to 71 does
+that sound reasonable uh yes
+look at that we had a spike and then it
+settled in
+yeah because that was in turbo no it's
+no longer turboing we look up up here oh
+okay but was that the same way you
+tested it last time did you take your
+temps pre-or uh with turbo or without
+without without so oh so then we're
+killing it oh
+yeah we're at like 62 degrees yeah we're
+not finished our before and after
+testing yet though now the cpu's
+thermals were not good enough before we
+liquid metaled it to really do any
+overclocking so all we could do was turn
+on multi-core enhancement and then
+where's this guy and then max out these
+power limits here so 40.95 here 127 here
+and 40.95 here so now we can have a look
+at what kind of a performance
+improvement we can get
+now that our true limited edition very
+limited edition one-of-a-kind
+cpu can be fully unfettered
+so let's hit it again we're running at
+4.3 right now
+4.3 68 degrees on the hottest core wow
+dang
+that max turbo though we could just run
+that all day
+as it turned out we didn't gain much in
+gaming but when it came to blender we
+saw a tangible improvement in
+performance thanks to our better
+thermals which were much better than
+stock when we removed the power limit we
+hit the same temperature but our
+gold-plated cpu remained at five
+gigahertz on all cores with a noctua
+nhu12s with a beefier cooler we could do
+five gigahertz all day long
+so even after running for 10 minutes our
+thermal results are still looking great
+which means the last before and after is
+a good old-fashioned cinebench run while
+we wait for that to go
+i should probably say like in fairness
+to intel
+there's a lot of stuff that you have to
+change in the manufacturing pipeline in
+order to do something like gold-plated
+heat spreader like the kind of
+validation a company like this does i
+mean let alone turning the substrate
+black they'd have to do all kinds of
+materials testing and science and stuff
+in order to do that so i'm not giving
+them too hard of a time but i also do
+think they could do better and that's
+the purpose of this video is hey come on
+guys
+if we can do it then i think a
+multi-billion dollar company can
+probably do it too so our final result
+is 13.90
+so
+we have lost no performance we have
+better thermal results and presumably
+we'd be able to overclock this damn
+thing now probably at this point
+frickin a so thanks for watching guys if
+you liked this video you can hit that
+button i mean if you disliked it i guess
+there's the other one too if you really
+liked it though get subscribed or check
+out where to buy the stuff that we
+featured at the link in the video
+description also in the video
+description is our merch store which has
+cool shirts like this one and our
+community forum which you should
+definitely join

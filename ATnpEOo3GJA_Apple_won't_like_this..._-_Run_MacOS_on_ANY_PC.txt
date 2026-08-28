@@ -1,0 +1,471 @@
+--- Video Title: Apple won't like this... - Run MacOS on ANY PC ---
+--- Video ID: ATnpEOo3GJA ---
+--- Language: en ---
+okay so imagine for a moment that i
+am a longtime mac user i i know it's a
+bit of a stretch but bear with me for a
+second here
+now
+imagine that i've been putting off an
+upgrade for years because
+i just don't like what apple's done with
+their pro hardware what with the
+soldering all the components and minimal
+upgradeability
+what am i to do
+well i can just use old hardware that's
+losing support or i can cobble together
+a hopefully compatible bundle of
+components to build a hackintosh that
+even if it works perfectly today is
+liable to be borked by a future mac os
+update but those options
+suck
+fortunately
+i've got one of these
+i'm anthony and he comes bearing
+another way
+so come along with us because we are
+going to be using the power of
+virtualization to build the no
+compromises and fully upgradeable mac
+pro
+and it looks like this
+what
+before we get started there are a few
+requirements we need to meet we need to
+have a dedicated graphics card
+is that nvidia yep
+spicy
+we'll also need a usb controller that we
+can pass through our virtual machine for
+hot plug support
+we'll need access to a real mac got it
+cool
+and finally although this might seem
+obvious we'll need a computer
+one with virtualization both supported
+and enabled
+intel calls this vtd and vtx and amd
+calls this svm for a secure virtual
+machine that's what we'll be using today
+wait so we're gonna be running ryzen too
+not bad
+love it it's even spicier
+yeah
+but before we can do that
+we'll need to install linux specifically
+one with keemu 3.1 or newer
+we used manjaro because as a rolling
+release distro its packages are
+typically more up to date but you might
+prefer something lighter like arch if
+you intend to ignore your linux install
+and use your machine purely as a mac
+regardless of the distro you'll need the
+following software libert keemu ovmf and
+virtual machine manager via our package
+manager so in manjaro's case that would
+be pamac paymac i think it's pat mac
+package manager cool
+then what we'll need to do is enable the
+kvm service which for us can be achieved
+by firing up a terminal and typing these
+two commands
+but
+i'm sure you're thinking to yourself
+come on linus it can't be that simple
+surely apple fought a virtual machines
+and locked down their os in some way to
+keep this from working
+and uh
+well of course they did
+yeah but thanks to some really amazing
+work by the team over at pass through
+post
+there's finally a workaround it is a
+little bit tedious but if you follow the
+steps carefully it shouldn't take you
+more than an hour to do this at home
+so first
+we'll fire up the linux terminal and
+type git clone and paste the url for the
+hackintosh kvm repository which will
+give us a folder with most of the files
+that we'll need
+the last two that we'll need are ovmf
+underscore code.fd and ovmf
+underscorevarge.fd from coleus osx kvm
+git repository
+so as you guys can see we are
+really getting into the weeds now
+our next step is then relatively simple
+but the most legally problematic see
+downloading macos
+is technically
+uh
+free
+you just fire up the app store here but
+only if it's going to be used according
+to the end user license agreement from
+apple so
+on a real mac which means that
+technically everything we do from this
+point on
+is piracy which means that whether or
+not you were to actually deploy a
+solution like this is up to your
+personal moral compass and your risk
+tolerance so using our mac we're going
+to download and run dos dude one's high
+sierra patcher tool to download and
+create our installation media go ahead
+and fire this up here
+from an unknown developer
+beware
+yeah we know
+so we get this little error that says
+your machine is natively supported by
+high sierra you don't need to use this
+patch one of the other purposes of this
+patch is running the latest mac os
+software on outdated macs that apple no
+longer supports anyway that's fine we
+knew that so all we do is go down into
+tools download mac os high sierra and
+then we're going to save that file to
+the applications folder once that's done
+we just copy the create iso high sierra
+file
+over to our flash drive so we can bring
+it over to our mac
+got it then
+we launch a mac terminal and navigate to
+the folder containing that file before
+we run it though we'll set the
+executable flag by typing this command
+and hitting enter and then after that we
+type dot slash create underscore iso
+underscore high sierra dot sh and hit
+enter again
+the process will begin automatically and
+once it's done we're going to have a
+bootable high sierra iso on our max
+desktop which we will then copy back
+onto our usb
+over to our linux machine
+i mean we could copy it over the network
+as well we could i mean we do have that
+10 gigabit network
+this this seems simpler right now yeah
+while we wait we can set up our vm on
+our linux host so
+inside the hackintosh kvm folder is a
+subfolder called example.xml files
+containing two files helpfully labeled
+for amd and intel users
+we're running ryzen so we'll copy the
+amd file to the root of the hackintosh
+kvm folder and rename to something more
+useful like hackintosh.xml
+now at the time of writing
+this file is partially corrupt so
+anthony is going to need to fix it by
+opening it in a text editor scrolling to
+the very bottom and typing slash domain
+to finish the file and then by removing
+all of the value equals dash object
+lines and their subsequent input lines
+because those are actually specific to
+the author's computer
+not to ours now that that's done we can
+get back on track here so
+at the top of the file we want to edit
+the loader and the nvram lines to point
+to files that we got from kolia's git
+earlier then we can save and close the
+file so
+it's ready to import yeah so i've got
+virtual machine manager right here
+you can see that there's nothing there
+but if i go into our hackintosh folder
+and do
+fur sh define
+hackintosh
+hey
+there it is
+our hackintosh vm
+so from here it's a gui interface so we
+can just open this puppy up and we can
+configure our hackintosh however it is
+that we want we can set our cpu core
+assignments allocate however much memory
+we think we need and set up our storage
+media so in this case we're going to be
+booting from an nvme ssd one thing to
+watch out for here every cpu is
+different but for ryzen 7 assigning
+eight cores in sequence from one to
+eight gives us exactly one ccx which
+reduces the on-chip communication
+overhead for better performance now next
+in order to actually boot this thing
+we'll need to add a virtual hard drive
+and point it to the
+file in our hackintosh kvm folder and
+we'll also need to add a virtual optical
+drive loaded with the high sierra iso
+that we created earlier
+and theoretically we are finally ready
+to install mac os before we pass the
+boot screen though we're gonna need to
+hit escape to go into the firmware
+settings and change the resolution to
+1920x1080
+this is the resolution that our clover
+bootloader is set to use and we're going
+to get garbled graphics if we don't
+change this setting
+once clover's booted we'll choose the
+mac os installer and everything from
+here on out should be
+as though it was on a real mac
+theoretically
+it'll take a minute
+[Music]
+is that it that's it that's it
+a functional
+mac os desktop
+on amd ryzen and oh my god it's slow
+it's very laggy um
+yeah so
+we can fix that cool it's just it's got
+all the patches and drivers we need
+except for
+our display right
+uh but
+uh are we ready to install that yet no
+no
+great
+but wait
+there's more
+so
+first
+we need to download and install clover
+to our main storage media we can then
+copy the configuration from the
+hackintosh kvm clover image and leave it
+as is
+or we can use it as a starting point for
+more customization so using a tool
+called clover configurator you can
+actually do all kinds of fun things like
+modify the boot screen and edit your
+serial number to get access to facetime
+and imessage etc etc now this is the
+point where we say goodbye to our slow
+built-in graphics and switch over to our
+dedicated card here
+so what we'll need to do is shut down
+our vm and then open up its
+configuration in virtual machine manager
+where we will manually
+fully pass through
+this gpu so this is actually a gtx 1070
+over here that's separate from the rtx
+2060 that linux is running on while
+we're at it we can also pass through a
+usb controller so that we can hot plug
+usb devices within our vm
+now if your motherboard has multiple usb
+controllers on it like an intel one and
+an as media one you may be able to do
+this without a separate add-in card
+otherwise mac os compatible usb cards
+are available for just a few bucks in
+order to make this work though we're
+going to need to edit a couple of system
+files starting with etc default slash
+grub to tell linux
+which devices like which parts of the
+hardware here it should leave available
+for us to pass through and to enable
+support for splitting our devices into
+immu groups that can be passed through
+to a vm now we're back in the command
+line and in both sections here we're
+going to add amd underscore iomu equals
+on
+and vfio-pci.i
+equals
+followed by the ids of the devices that
+we want to pass through which we can
+then check by loading up a terminal and
+typing lspci
+dash n end and then looking for the
+devices
+that's our touring there we go that one
+right there is our gpu and then the hdmi
+audio device that should be right under
+it is the audio controller for our gpu
+now before you fully commit to this you
+may want to run this command to check
+and see if your i o mmu groups are
+separated correctly if not you're going
+to want to try different pci express
+slots like maybe ones connected directly
+to the cpu instead of the chipset
+which some motherboards will have labels
+for or else it'll be in the manual
+if that fails
+you can look into acs overrides but
+let me tell you
+that was an absolute nightmare when i
+was trying to figure out six
+workstations one cpu and even then it
+ultimately didn't solve the problem and
+we had to switch to a different
+motherboard outright so before
+undertaking a project like this i'd
+recommend seeing how well your board
+handles virtualization some vendors do
+it better than others and some models do
+it better than others
+now because linux is using the video
+card and usb controller we need we have
+to do a system reboot
+now we can go back to virtual machine
+manager remove our temporary display
+adapter double check that these devices
+you pass through are actually the right
+devices and boot it up
+okay uh
+so let me just double check here just
+moving
+everything over theoretically
+okay this is now a mac
+and this is a linux pc
+and they're both running off of this
+same box with half the cpu allocated to
+each and one graphics card for each
+uh we might want to go in oh yeah that's
+this again gotta change our boot order
+can't control it delete do it nope nope
+uh so this was unexpected this has never
+happened in alignus tech tips video
+before we actually had some technical
+difficulties and for some reason it was
+not letting us select 1080p
+over here with the nvidia card passed
+through so that's fine we just took it
+off put back the garbage drivers and
+then what we're going to do is install
+the nvidia webdriver
+ahead of time so that when we boot up
+with the nvidia card it's ready to rock
+so all we need is a handy little script
+over at benjamin dobell's nvidia dash
+update git repository which will grab
+the best nvidia driver for our mac os
+version and then
+we reboot
+okay so let's try that again we should
+be good to go now
+now it may do that weird thing again it
+does it did yup
+that's a good way to use a computer like
+this
+a little window right there human vision
+is like you know it's wide man it's not
+tall man so we go
+ah we're back to 16x9 like a like a
+loser
+like a loser running an amd processor
+with a higher performance graphics card
+than you can currently buy in a mac
+which i actually don't know is
+technically true because we were gonna
+run this with a 1080 ti whatever the
+point is don't worry about it we could
+be running a 1080 ti
+in mac os
+with gpu acceleration
+this
+is
+something else
+uh
+there we go
+holy
+shiza
+take that
+apple.com
+yeah you like that oh show me your mac
+option with verizon do you have one do
+you have one like that oh
+oh you don't you don't have one like
+that huh
+wow what a bummer yeah it's a real
+bummer maybe they can put something in
+the mac pro
+now there is more you can do to improve
+performance like setting up the vm as
+you statically assign memory pages
+pinning and isolating cpu cores and
+bypassing pulse audio on the host and if
+you don't plan on using linux for
+anything making your machine just boot
+mac os at startup you can also get
+facetime and imessage running as we
+alluded to before but it seems to be a
+bit of a hit or miss thing so that might
+be a project for another day and
+actually i mean i think that's a perfect
+place for us to sign off here because i
+think
+we've accomplished what we set out to do
+today and while we can go much deeper
+honestly i'd like to kind of make this
+up to the audience what they want to see
+us do with this because here's the thing
+you guys gotta understand because this
+is a vm just like two gamers one cpu
+seven gamers one cpu all those projects
+it will run on any hardware that was
+part of the reason that an nvidia gpu
+and amd cpu was chosen because those are
+specifically things along with the
+chipset here that are not supported by
+apple like not even weird bootleg
+drivers that people ripped out of mac os
+and whatever like they are not supported
+so we could run this
+on like a thread ripper or a xeon w
+3175x with a titan xp and huge amounts
+of memory so with this method we could
+basically create the mac that apple fans
+can currently only dream of one that
+doesn't thermal throttle
+for now though honestly
+after everything that especially you
+went through i'm happy this thing is
+just running at all so
+maybe let us know in the comments guys
+do you want to see us take a fatter
+machine for a spin with this method uh
+maybe like a a hackintosh versus loaded
+up imac pro for content creation
+benchmark or maybe like
+linux versus mac versus windows
+gaming all at the same time on the same
+box i mean i don't know the
+possibilities are kind of
+endless here
+so thanks for watching guys if this
+video sucked you know what to do but if
+it was awesome get subscribed hit that
+like button or check out the link to
+where to buy the stuff we featured in
+the video description also down there is
+our merch store which has cool shirts
+like this one and our community forum
+which you should totally join

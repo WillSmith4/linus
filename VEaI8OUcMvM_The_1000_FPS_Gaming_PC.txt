@@ -1,0 +1,651 @@
+--- Video Title: The 1000 FPS Gaming PC ---
+--- Video ID: VEaI8OUcMvM ---
+--- Language: en ---
+It's a dream come true, you guys. My
+[music] 1,000 Hz monitor is in the mail
+right now. But, I've got a problem.
+Getting 1,000 [music] FPS in games is
+still nearly impossible. There's Windows
+bottlenecks, driver bottlenecks, thermal
+bottlenecks, game engine bottlenecks,
+and of course, good old-fashioned
+hardware bottlenecks. Everything is
+against us in our quest to get the most
+out of this god-tier gaming display.
+But, fortunately,
+>> [music]
+>> I brought some uh secret weapons.
+On this side, I'VE GOT SPLAVE.
+HE IS THE TOP OVERCLOCKER in the US
+today, and he's going to help us tune
+the crap out of the fastest hardware
+money can buy. Then on this side, I've
+got thousands of watts of sub-zero
+cooling goodness, thanks to another
+overclocking legend, the one and only
+Fugger, who hand-built the multi-stage
+[music] chiller that is going to take
+our 9950X3D 2 CPU to its absolute
+limits. Look at all the outlets we
+needed [music] just to power this thing.
+And that's just to cool the CPU. And
+finally, our fifth element, Bruce
+Chillis, is back to pump near-zero
+degree water to our 1,000-W RTX 5090
+Astro. All right, let's see how close
+we're getting. Can I get an FPS counter
+on the screen there? Wow, 30.
+That's the fastest I've ever done a
+segue to our sponsor.
+>> Secretlab. Their brand new Atlas
+ergonomic chair launched last month, and
+it's specifically tailored for your work
+and rest productivity cycle. Stay tuned,
+or click the link down below for more
+information.
+>> [music]
+>> If you somehow missed his past
+appearances, don't, by the way, they
+were a lot of fun. [music] Splave is
+back. He's one of our favorite
+collaborators, and we especially
+appreciate you coming all the way out
+here now that on top of competing for
+overclocking records, you also run your
+own system integrator business. By the
+way, before you got here, we actually
+ran some benchmarks of our own just to
+kind of establish a baseline.
+Pretty good, right?
+>> Sorry, you're trying to hit a thousand
+FPS?
+>> Yeah.
+>> We better start overclocking.
+>> I mean, that is what we do, isn't it?
+>> That's right.
+>> But before we do that, a quick primer on
+the concept for those that are new to
+it. Out of the box, every processor in
+your entire life has been tuned from the
+factory for a balance of performance,
+power [music] consumption, and
+reliability. Here's the thing, when your
+goal is to sell millions of chips that
+run as [music] cool as possible with as
+few defects as possible,
+you end up leaving a little bit of
+performance on the table. Well, that's
+where overclocking comes in. By turning
+up the frequency or the clock, we can
+get extra performance, though not
+without limits. See, pushing the
+frequency too high is going to cause
+instability, [music] which we can
+overcome by turning up the voltage, but
+that is in turn going to increase power
+consumption and heat. And also
+eventually, too much voltage is going to
+simply fry our chip. So, [music] it's
+all a fine balancing act and cooling is
+of paramount importance, which is of
+course
+where this guy comes in.
+On the table in front of me is a
+custom-built three-phase CPU cooling
+system that was designed to bring even
+modern power-hungry chips down to minus
+100°
+It takes a lot of power, it makes a fair
+bit of noise, and it wasn't cheap. But
+when it comes to keeping a chip at a
+consistent, very cold temperature, which
+is ideal [music] for overclocking, this
+thing is pretty much the goat.
+But using it comes with some minor
+inconveniences, chief among them being
+condensation. As you probably know,
+water and electronics,
+they don't mix too good. So, one of the
+things that we need to do is thoroughly
+insulate all of the cold parts of our
+cooling system from our motherboard
+itself.
+>> The PCB is entirely coated with liquid
+electrical tape.
+>> Cool.
+>> Or plastic dip, if you're if you're able
+to get that. And then, we have a heater
+in the back.
+>> It's It's freaking hot. Like, how many
+watts is this thing?
+>> It looks like 300 watts.
+>> Wow, okay. And that's from Elmore Labs,
+right?
+>> Elmore Labs.
+>> And that's just to make sure that if our
+CPU is at minus 100°, we're not getting
+frost and liquid build-up on the back of
+the socket. So, you can see we actually
+shot the video out of order. We've
+already used it today, [music] that's
+why it's covered in frost. But, you can
+really see this way where water might
+drip down right around the CPU and into
+the socket, which would be
+Thank you.
+>> That's That's why we bring them here.
+>> Sometimes we finish each other's
+>> sandwiches.
+>> [laughter]
+>> You're going to throw the evaporator on?
+>> Sure. Do you want to throw the GPU on?
+We'll get
+>> Yes, sir.
+>> Oh, actually, we should probably explain
+what we've done with this GPU. So, also
+plastic dipped, this time in
+>> [laughter]
+>> more fresh and fun color. And then, what
+else [music] have you done with it?
+>> Thermal paste. 1,000-W BIOS.
+>> Are you going to explain that?
+>> Plastic dipped.
+>> Are you going to explain it's your
+special thermal paste? I mean, you're on
+the show, promote promote the sh
+>> This is the best thermal paste that we
+have here. It's mine. It's Slave One.
+But, go buy it.
+>> That was his secret devious plan all
+along was to be so bad at repping his
+own merchandise that I have to step in
+and do it.
+>> a marketing
+>> And then, you can clip that and turn it
+into the homepage of his website without
+telling me.
+>> This, yes.
+>> Uh-huh. Anyway,
+it has a 1,000-W BIOS loaded on it. And
+yes, it has Slave's thermal compound.
+[music] Last thing we need is a drive
+for our OS and games. You've got all of
+your usual utilities on here. Maybe we
+could get a list to some of the really
+useful ones. We could throw that in the
+video description for the folks back
+home.
+>> Sure. Yep.
+>> All right, cool. And so, with that out
+of the way, we plug in power and then we
+wait because we got to fire this thing
+up one phase at a time and the whole
+process takes about like 20 minutes. So
+see you in a bit.
+All right, the 1000 watt BIOS is loaded
+on our 5090. Stages one and two of our
+three stage chiller are running.
+Although you wouldn't know it based on
+the 60° CPU temps. [music] That's cuz
+there's actually a heater under the
+socket to make sure that we don't chill
+the thing when we plug in stage three.
+All right.
+Here we go. This should start dropping
+like a flipping rock. We're expecting to
+hit about minus a 100° C on our CPU. Now
+all we got to do is fire her up is what
+I would say except we haven't actually
+turned on Bruce Chillis yet.
+Nice and the valves are open this time.
+Now this is the pressure
+>> [clears throat]
+>> Now you seemed pretty confident that
+we're going to be able to do a 1000 FPS
+gaming.
+>> Yes, sir.
+>> He kind of seems confident about
+everything though. Like it's just kind
+of the demeanor. Like I don't know how
+to deal with that. You seem confident
+that you could like curl me.
+>> I probably could.
+>> See, this is what I'm talking about.
+He's unflappable this man, which is why
+it's so much fun to make him laugh. I'm
+going to confess to you. I'm not
+familiar with the CPU function
+application. What are we doing with it
+right now?
+>> Now we're going to just blast some
+voltage cuz we have the cooling.
+And
+we'll just be conservative 6.1 GHz.
+>> Yeah, right.
+Like how conservative people do.
+>> So we're just smashing voltage and
+frequency. We're not doing any other
+fancy tweaks.
+>> No fancy tweaks.
+>> I mean
+>> raw horsepower.
+>> From talking to Charles about it, that's
+one of the major advantages of his
+monstrosity is that it has such
+consistent temperature regulation that
+you just kind of
+throw a heat load at it and it
+automatically compensates. And when
+you're cooling at minus 100, you're not
+trying to get around any sort of thermal
+headroom [music] really. Here's the Dust
+2 benchmark. This is with a quick and
+dirty 6100 all core.
+>> Yes, sir.
+>> Not far off.
+>> god, we're close.
+>> close you are. And this is 1080p.
+>> Right. And we don't even know yet if our
+1000 Hz monitor is going to be able to
+do it at 1080p. I think only 720p is
+confirmed, right Adam?
+>> Yeah, so far we only have 720p monitors.
+>> Dude, we could have just downloaded that
+ASUS tool and what? Blasted it with
+voltage as he does.
+>> That's right.
+>> 973 and a half.
+>> Our 1% lows are at
+>> That's crazy.
+>> 347.
+>> We could pick it up a notch.
+>> Yeah, I think we should.
+>> Temp probe reads minus 103
+exactly as our lord Charles intended it.
+Oh, did you just crank the GPU a little
+bit?
+>> bit.
+>> going to explain it at all?
+>> No.
+>> [laughter]
+>> We made the GPU a little faster, but it
+won't really matter cuz we're at 1080p
+and we just need CPU
+>> frequency.
+>> What do we What are we thinking? 6300?
+>> 62?
+>> 62. I think we should we should try 62.
+>> 62?
+>> Start with 62. I didn't think we would
+be this close this quickly. As tends to
+happen in extreme overclocking
+endeavors, it's the last few percent
+that's the hardest part, Adam.
+>> Yeah.
+>> So, let's
+let's find some wood to knock on.
+>> Gee, this was too easy.
+>> This setup really does make sub-zero
+freaking [music] easy mode, hey?
+>> That was a good investment.
+>> This is the one person on Earth
+that would utter those words in that
+order.
+>> Your finance team agreed?
+>> purchase.
+>> Said, "What did you buy?"
+>> I mean, you know how much I paid for it,
+right?
+>> going to buy another one now, right?
+>> Well, that's a separate thing. Okay,
+apparently we're teasing that. Charles
+is going to be coming up again and I'm
+going to get to build my own sub-zero
+cooling setup with my like childhood
+idol overclocking legend guy. It's going
+to be amazing. No offense, you're just
+too young to be my childhood idol or the
+>> None None taken.
+>> Big moment. We got 7 FPS on average.
+Adam,
+I'm not going to blame you for this. I
+But, roll the clip. I didn't think we
+would be this close this quickly.
+What's so special about this ASUS tool
+that you're using?
+>> So, this one's lightweight. It's not
+stealing any resources. There's a lot of
+features, too. Like, you can change the
+speed during the run with hot keys and
+stuff if you want to get crazy.
+>> Dude, okay. That's pretty cool. I've
+heard of that before. Like, back in the
+day, I'm talking like 3DMark 2003, you'd
+have guys kind of like messing with
+things for certain tests mid-run because
+you've got your GPU intensive ones,
+you've got your CPU intensive ones,
+you've got particular moments where
+crashes are more common. So, you'd kind
+of like turn it down a little bit and be
+like kind of playing with the knobs and
+dials as you go. So, I guess that's
+still a thing then.
+>> 100%.
+>> So, realistically, you're giving it 750
+watts right now. So, even though it
+looks like you've turned it down, it's
+actually turned the way up over stock,
+which would be 600.
+>> Turned up by stock.
+>> Now, I noticed that you don't have any
+dedicated cooling or dedicated monitors
+for your 12-volt 2x6. Do you
+normally pay attention to whether that
+thing's cooking or going to fry anything
+or does it does it concern you?
+>> I honestly think you You just need to
+make sure it's plugged in all the way. I
+think that's a lot of it. As simple as
+it sounds.
+>> I think that's a really fair assessment.
+For me, the frustrating part was just
+why? We had a perfectly good pin.
+>> I would love four eight-pins. I would be
+fine with that.
+>> Sure.
+Yeah. Or, just give us a 2x6 that is
+just uses the bigger pins.
+>> Yeah, there you go.
+>> I'd be fine with that, too, cuz it seems
+like that's the only real problem is
+where we have this contact point here in
+the pin.
+>> Hey.
+>> Hey! Whoa, we're Wait. How did we go up
+that much? Were you serious about the
+GPU being two faster maybe being better.
+>> It seems to be the case.
+We did add 100 megahertz to the CPU.
+>> So you want to clock the graphics card
+more?
+>> Yeah, let's do it.
+>> Yeah, I mean
+>> See.
+>> An unintuitive thing is you can have a
+system that is stable enough to run a
+benchmark or even pass a rudimentary
+stress test, but the performance can go
+down because it's making errors. They
+just aren't manifesting as a software
+crash. So whether we're adding more
+power limit or whether we're adding more
+frequency or in the case of the way that
+Nvidia pretty much has a black box that
+manages all of that stuff for you, it is
+possible that whatever we were doing
+before was pushing us beyond some
+threshold to the point where it was
+actually harming performance.
+>> I always thought that maybe there would
+be like a tool that overclockers had
+where they didn't have to do this.
+>> There is.
+>> There is. You can you just put a
+shortcut on your thing and reboot to
+UEFI, but he just hasn't done it.
+>> I'm a purist.
+>> He's phoning it in.
+>> Keeps my forearm
+>> It's strong.
+>> Yeah, that's seems like a main concern
+for you.
+>> So if you wanted to really pull an
+all-nighter and figure out exactly which
+of your cores on a given die are your
+best performers, you go kind of hey,
+I don't need more than four cores for
+the workload that I'm going for, you can
+really get in here and fine-tune the
+crap out of it. We're not doing that.
+We're just disabling die one, which Have
+you found there's a tendency for die
+zero to be the good one?
+>> Yeah.
+>> Yeah, okay. So we're giving it more
+voltage now that we don't have both
+dies. Eight cores, eight logical
+processors. The rest of them are gone.
+>> Okay.
+>> Really want six five, six four, six
+seven.
+Let's try.
+>> Uh yeah, let's go six four.
+What made you more comfortable giving it
+more voltage when we've got just one CCD
+going? Because it's not like those two
+dies are even like
+>> [music]
+>> physically connected to each other. So
+it's not like there could be a thermal
+benefit to having one off.
+>> I just wanted to err on the side of too
+much.
+So, it had a better chance of passing.
+>> So, we could have just as easily done
+that with all 16 enabled.
+>> Probably, yeah.
+>> But, sometimes you can discover weird
+anomalous behavior where different
+cooling [music] methods will result in
+a very different curve even on the exact
+same chip.
+>> You see the frames? They're absolutely
+insane now.
+>> We're going to freaking crack 1,100,
+never mind 1,000. Dude, we're Holy sh We
+could get close to 1,200. That's insane.
+We've seen a high of 1,800 on this run
+already, and this isn't We could
+>> I mean at the Skybox part, yeah.
+>> We could see a 2,000 peak by the time
+this run is done. Good boy. GOOD BOY.
+2080!
+WE CRACKED 2,000 FPS.
+>> Beastin'.
+Good call on disabling that.
+>> Hey, that's me, professional backseat
+overclocker.
+>> [laughter]
+>> Nice dude here.
+>> No, you you you were funny.
+>> Yeah.
+>> 1,266.
+>> All right, next stop [music]
+>> Next stop 1,000
+>> on our 1% lows, okay?
+>> Could we try another game?
+>> Sure.
+>> You know the kids would love 1,000 FPS
+Minecraft or Fortnite.
+>> Candy Crush.
+>> I think this is all I have.
+>> 1,000 hertz Candy Crush, okay.
+>> Well, that was easy.
+>> Are we even overclocked?
+>> We just We just opened the game.
+>> Did we overclock it?
+>> I don't know if we overclocked it or
+not. I don't know what's if it's been
+applied.
+>> Okay.
+Well, that's two games now. What's next?
+>> God, remember? Remember when this was
+good?
+>> I know, right? You know what? When you
+go outside, it's actually still pretty
+good.
+>> Is it?
+>> Damn, girl.
+>> All right, that's not that bad.
+>> See what I'm talking about? You get a
+little bit of better like water in
+there, and she's like, it's a pretty
+good-looking game.
+>> Hey!
+>> There we go. All right. Kind of
+painfully close. 800 plus. [music] We
+have built a 1,000 FPS gaming PC. All
+that remains is to get our 1,000 Hz
+monitor hooked up to it. I'm back.
+And it's here. Is this the first 1,000
+Hz monitor?
+>> Uh not quite.
+>> It's the first one I've seen.
+>> And it is pretty crazy.
+>> Oh.
+It's so smooth. This is like freaking
+early Tom Cruise with the hair in
+Mission Impossible 2, but like with the
+voice of like Barry White.
+>> This is like Santana featuring [music]
+Rob Thomas.
+>> There is some bad news. Contrary to what
+we were assured multiple times, it does
+not
+>> [music]
+>> do 1080p 1,000 Hz. It only does 720p.
+However,
+>> we're not that far away. Especially if
+you watch some of our Computex content,
+you know that there's a lot of high
+refresh rate displays on the horizon.
+>> The good news, though,
+>> [music]
+>> is that makes it easier for us to hit
+1,000 FPS.
+>> Yeah. Let's just check our FPS counter
+in the top left.
+>> Oh, wow. It's like it's [music] almost
+too responsive, Adam. I'm so busy
+watching the smoothness of the
+animations, I can't even focus on the
+game.
+>> To me it's there's just a a
+responsiveness that feels almost like
+unnatural. Like it almost [music] took
+an adjustment. And it's almost like not
+noticeable, but then like try switching
+back to 60 right now.
+>> You want 60?
+>> go. Let's go 240. [music]
+>> 120.
+>> 240. 240. It's already considered good.
+Immediately it's immediately noticeable.
+See, he's doing bad now.
+>> Well,
+>> but it's like coming back down, [music]
+there is that like clarity lost, right?
+It's something that I feel like you only
+notice once you get exposed to like the
+next highest thing. Like I remember
+uh having a high refresh rate monitor
+and then my roommates in college having
+like a 60 Hz monitor and then trying to
+go like trying to even just [music]
+watch him play Overwatch in his room, I
+like couldn't tell what was going on.
+>> 100%.
+>> Right? I got so used to like having that
+information that even now 240 Hz, while
+still a great gameplay experience,
+yeah, it just doesn't feel the same.
+[music]
+>> feel like an extension of your body like
+a thousand hertz does. Like I know Blur
+Busters has been on this thousand hertz
+holy grail for years at this point
+wanting to push everyone from display
+makers [music] to game developers to
+like pursue a thousand hertz.
+Consider me converted. And this is even
+without [music] instantaneous pixel
+response times like we would get from
+something like a like an OLED.
+>> Yeah.
+>> Right? Like this is LCD 1000 hertz.
+>> And compared to the OLED that we were
+running the benchmark on, it's uh I
+would say it's pretty tough to tell
+whether the added frame rate's making
+any impact [music] compared to the, you
+know, clarity and pixel response times
+of an OLED.
+>> Yeah. So too many FPS's just breaks this
+game apparently.
+>> We did find that some games if they have
+a Vsync setting,
+>> [music]
+>> when you turn Vsync on, it'll just go,
+"Oh, your refresh rate's a thousand. I
+guess I have to render a thousand." So
+that might be a solution here.
+>> Dude, I don't think there's a game that
+I could not enjoy more at a thousand
+hertz than I would [music] at less than
+a thousand hertz. Not because you need
+it to perform your best. I don't think
+realistically I actually performed any
+better in Counter-Strike for having a
+thousand [music] hertz monitor. But just
+because it's just it's so
+smooth. It's just so smooth.
+>> Also, we were running all of this stuff
+at 6.2 gigahertz all core 1.4 volts.
+>> That tells me that in terms of the
+gaming machine that you're going to need
+to power these kinds of frame rates
+>> we're a long ways off.
+>> We really are quite a ways off.
+>> that far in like Counter-Strike and
+e-sports games. Not that far.
+>> [music]
+>> True. All right, you have to go.
+>> I have to go. Tell you about our
+sponsor.
+>> Secretlab. You already know about
+Secretlab's flagship Titan Evo because
+so many people from around the world use
+it for gaming, working, arts and crafts,
+you name it. Well, now Secretlab is
+giving you more options with their
+freshly launched Atlas. While the Titan
+Evo is built for the ultimate all-around
+versatility, the Atlas is a dedicated
+ergonomic chair engineered for both work
+and rest featuring a slim silhouette.
+And if you like Dune, you're going to
+love what they're Dune in to their
+colorways with colors like Dune.
+>> [laughter]
+>> OH, SHUT UP.
+UNLIKE REGULAR office chairs that stop
+at your mid back, the Atlas goes all the
+way up. It's recurved backrest uses a
+combination of spring and foam support
+that's able to handle subtle movements.
+While the adjustable seat depth
+maintains continuous contact with your
+lower back. It has a four level tilt
+adjustment system so you can go from
+locked in to zonked out in seconds. And
+don't think Secretlab forgot about the
+magnetic pillow either. That'd be crazy
+talk. Find the right Secretlab chair for
+you at the link down below.
+>> If you guys enjoyed this video, why not
+check out the one where Splay brought in
+a consumer [music]
+grade tuned PC that is realistically
+almost this fast.
+>> Yeah.

@@ -1,0 +1,389 @@
+--- Video Title: DIY Lithium Battery - What could go wrong?? ---
+--- Video ID: KUmlCH7bTO8 ---
+--- Language: en ---
+i mean think back to when you were a kid
+what sounds more fun
+than like one of those cool ride-on
+power wheels things
+i've noticed the fact that this is not a
+brand name power wheels this is a cheap
+chinese knockoff but that's not the
+point of today's video the point of
+today's video is
+what's more fun
+than one of these power wheels ride on
+things
+a souped-up one
+and as it turns out
+you can make them go double triple or
+even quadruple as fast
+simply by overvolting them
+now you could do that by just buying
+yourself a in this case this is a six
+volt model so a 12 volt battery at the
+hardware store and plugging it in
+but this is linus tech tips so instead
+of that i decided to order myself a diy
+lithium battery kit
+let's uh
+let's see how this goes
+danger
+pulseway pulseway lets you remotely
+monitor and manage all of your windows
+mac and linux machines from one app
+create your free account today at the
+link in the video description
+[Music]
+now i hadn't originally planned to do a
+video about this so you guys are going
+to have to forgive me if i am not as
+prepared as even i normally am
+but i am going away
+to disneyland in three days
+and i need to queue up enough videos for
+a while i'm gone it's real talk real
+talk right now
+and i was telling ed about this plan
+that i had to sort of trick out one of
+our power wheels not actually this one
+and he was like oh we should we should
+do a video about that and i was like ah
+yeah i mean i'm still kind of
+like learning and i really don't know if
+this is the most optimal way to do it
+and he's like oh yeah no sounds like a
+video
+so um basically what i've ordered here
+so these are 18650s these are 3 500
+milliamp ones i think they're from
+samsung it's either samsung or lg
+chemicon or whatever they're like um
+chemicals like division is so it's
+either samsung or lg cells and then
+these are high current ones because uh
+not on this one but actually on the
+two-seater that i am planning to have
+all of this end up in
+you can actually see some pretty
+impressive peak power draw so i got a
+bunch of these
+then
+i picked myself up
+this puppy
+so this is the
+oh here we go
+uh charging slash controller board that
+you need anytime you're building a
+lithium battery and i can't remember if
+this is a balanced charger or not so i'm
+going to have to look that up so i can
+determine exactly what type of charger i
+need to use on it i do have a balance
+lithium battery charger at home but i
+forgot to bring that today
+all right
+ah yes you can see here this is for
+seven cells in series so parallel
+determines how much capacity you have
+and series determines what the voltage
+is going to be so this is a six volt
+model
+and i'm going to be hitting it with
+about 24 volts so we're going to burn it
+out pretty quickly but
+realistically i was i was going to get
+rid of this one anyway the idea is to
+make the uh the jeep power wheels that i
+have at home go tight twice the speed
+and we'll be making this one go four
+times the stock speed
+this is one of the kits from verusend
+v v rusin i don't i don't know what they
+i don't know how they pronounce their
+thing but basically
+um
+resists vibration loosening it's safer
+hey it's safe
+oh yay what we're doing today building a
+lithium battery pack
+it's a modular lithium battery pack kit
+just chill what it's all good don't
+worry about it
+fully customizable where where's the
+guide
+don't we have a bunch of like 12 volt
+batteries just like sitting in 101
+yes
+well a
+this i'm building a 24 volt battery
+which yes i know
+and b
+i wanted the weight
+and
+quick charging and i just wanted to do
+it this way because it's fun okay to
+turn this bunch of cells into a battery
+we need to wire together all the cells
+correctly to get our 29 volts and 30
+amps at full charge to do this we'll be
+creating a 7s 3p battery meaning there
+will be seven cells wired in series and
+then three of those wired in parallel
+construction of the battery is pretty
+simple although if we wire up one cell
+incorrectly or even just drop on that or
+touch a screwdriver across the wrong
+place we risk causing a short circuit
+that could electrocute us or at worst
+cause the battery to explode someone's
+gonna blow themselves up
+okay i think we should do the things
+first and then put cells in
+so then theoretically we can take your
+whole thing
+and
+blippity bloppity
+hold on let me help you get that aligned
+okay
+do we have a rubber mallet here
+no we're not rubber malleting these why
+not
+because we're not because that's not a
+good idea well i don't know maybe
+it's pretty hard to push on we did this
+three more times and got what seemed
+like should be a ready to wire up
+battery
+until we actually thought about it it's
+really easy before you begin though make
+sure you understand how serious and
+parallel electrical connections work
+when i brush up on the subject blah blah
+blah blah blah don't short circuit
+that's bad got it if i wanted
+cereal
+wouldn't i need to go
+from here to here though
+oh crap
+oh
+[Laughter]
+that makes sense in order to do that you
+need to do every
+row
+oh this is easy
+oh maybe
+well let's find out oh they have videos
+oh snap together
+okay
+we'll be back in a minute here we're
+gonna watch some youtube to learn
+turns out that if we flip around every
+second cell creating the connections
+will be super easy by just placing the
+bus bars across the top so the good news
+is we weren't that far off
+pretty much these bars go on and we make
+all the parallel connections between
+our cells
+oh yeah like it ain't no thing i'm hold
+on i'm just trying all my contacts here
+we good we're good we good we good
+beautiful
+now we have to attach the uh
+yeah
+i don't know so let's we're gonna watch
+uh we're gonna watch this other video
+now brb
+all right so we ran out of time
+yesterday it's day two but there's some
+good news i was able to bring in the
+actual car that i intend to use
+so um this one shouldn't fry immediately
+when we hook this battery up but there's
+some bad news so i had planned to either
+hook this up with the battery management
+system for a single input charging
+or i had planned to hook it up with this
+doodad and then use a balance charger
+like this one
+but
+i forgot this is a maximum 6s
+balance charger so this won't work
+which means we're going to have to use
+the bms
+except for one small problem we can't
+find a single
+power adapter in the building that is
+um
+so so you don't take the 3.7 volt
+nominal voltage you take the 4.2 volt
+charge voltage so this thing can't take
+magically like a 12 volt input and turn
+it into 30 volts you need an actual like
+30 volt charger
+and 7s as far as i know is a pretty
+oddball configuration so
+i'm not sure how we're gonna charge it
+but i'm gonna start to wire it up anyway
+i found a 33.6 volt one do you think
+it would work
+33.6 yeah
+i don't know what do you think the
+tolerances are like on something like
+this for input
+probably fine we have 29.4 is that what
+we were looking for 29.4 yeah i knew
+those stupid hover shoes were gonna come
+in handy for something
+we're to cannibalize the charger
+cannibalize it well yeah
+well yeah because i don't have a socket
+for this
+so first things first
+all the balance wires are on
+there we go
+and my
+negative
+i believe this is negative charging yep
+my negative charging wire
+is soldered
+now what i need to do is throw on two
+positive wires to the opposite terminal
+here so to the positive terminal at the
+other end of the battery
+one of those will be for charging one of
+those will be for discharging
+now i realize i'm opening myself up
+to some
+soldering technique
+critique here
+but this is how it's going on alex do
+you want to solder me i'm sorry
+let's go for a solder bath
+okay that's lots
+oh man i can feel the
+the cringing
+just wait till the verge does this
+that'll make me feel better
+so we've got our eyebrow tweezers
+and our
+butter knife okay don't don't include
+that last bit we don't want to be too
+mocking of the verge we're not trying to
+make enemies in the industry
+i don't have captain tape we really we
+really need to get like some more
+electronics project crap so i'm gonna go
+get packing tape just because i need to
+keep those wires out of the way
+for all the viewers out there who know
+what they're doing with this stuff
+make it better or worse
+that in many cases i know the right way
+but i'm doing it this way anyway
+now they say in their guide you don't
+have to solder this but i think that's
+really stupid personally
+i think advertising this
+stop it
+okay
+stop
+doing that
+oh nice now typically hat nuts aren't
+reusable but i managed to kind of crush
+it back on there
+okay
+all right
+so we can test then
+well first
+i'm gonna have to show you guys the
+before of course
+here we go
+[Music]
+[Applause]
+[Music]
+see pretty boring
+this is not the recommended way of doing
+this
+again though if you wanted the
+recommended way
+would you be watching my video
+probably not
+oh we're going to ruin our floors here
+we go
+i can't break
+oh
+there's no steering on this floor
+oh shoot
+how's my phone is my phone okay
+oh
+it sticks out of my pocket sometimes
+it's okay
+so that hat nut uh not a great solution
+just bending it back
+uh so this is our pre-test this is with
+the original battery
+which has like a somewhat fresh charge
+it's not
+not super fresh but it's not like the
+worst either so uh reverse
+first gear
+second gear
+[Music]
+now it's really important for a reliable
+operation to install
+um people do either 30 amp or 40 amp
+breakers in these things but i'm going
+to do that later when i do my whole
+esc upgrade with the
+sewing machine pedal and all that kind
+of stuff so
+this stock connector no longer has any
+use we are wired up now baby
+all right
+oh that's reverse
+it's definitely faster
+that's first gear
+and we need to move over to unit 101
+okay let's just get this back
+let's turn it up to high gear
+oh that was a that was an undesirable
+this is really hard i can't even use
+i can't even use my foot oh really no
+i'm just using my hand oh lordy
+there we go
+oh yeah
+jay turn
+oh i tried to throw i tried to throw it
+in forward
+wow the traction's actually pretty good
+out here
+so there she is she's a little toasty
+she's definitely uh
+ready to be left to cool and then
+charged
+and that's it
+that's
+a diy battery for better
+or for worse
+and this whole mess is brought to you by
+memory express memory express is the
+place to go if you need any kind of
+electronics products in canada they've
+got computers uh tablets phones uh home
+theaters pretty much you name it and
+they've got it and with their uber price
+beat guarantee they will beat any price
+both in store and online from a canadian
+retailer so go check them out at the
+link in the video description
+so thanks for watching guys if you
+disliked this video you can hit that
+button but if you liked it hit like get
+subscribed and maybe consider checking
+out where to buy the stuff we featured
+at the link in the video description
+also down there is our merch store which
+has cool shirts like this one and our
+community forum which you should
+definitely join

@@ -1,0 +1,396 @@
+--- Video Title: iPhone vs Android – The FIVE Year Test ---
+--- Video ID: BZSIVQp4GIA ---
+--- Language: en ---
+with how much it costs to buy a flagship
+mobile device i think it's fair to say
+that most people would like to get a few
+years out of their phones
+now for iphone people that means they're
+still rocking an iphone 6 or 6s both of
+which are actually still supported on
+the latest version of ios but
+if you're more into the android scene
+you're probably straight out of luck as
+even the more reputable manufacturers
+only provide feature updates for around
+two years and security patches for
+another one with the actual follow
+through on these promises being
+reminiscent of an elementary school
+pinky swear
+so
+what do you do
+accept that your once flagship phone is
+now a slow insecure mess
+we say no
+so today's video has two main objectives
+to see if we can take a five-year-old
+android phone and make it competitive
+with the experience of an iphone of the
+same era
+and while we're at it to investigate if
+an old flagship at just 50 bucks on ebay
+could be a viable option if you're
+looking for a basic smartphone and you
+want to save a buck
+speaking of saving a buck thermal takes
+a 500 that's not really about saving a
+buck it's just really nice it's got a
+modern minimalist design with brushed
+aluminum panels and dual hinge swing
+tempered glass doors check it out today
+at the link in the video description
+we began our quest by looking at a bunch
+of older devices near the five-year mark
+from the likes of oneplus htc and google
+but most of them were either no longer
+officially maintained by lineage os our
+rom of choice or weren't easily or
+cheaply purchasable or didn't have a
+removable battery and that last one is
+something we really want because no
+amount of fresh software is going to fix
+a worn out lithium battery we were
+actually getting kind of discouraged
+until we stumbled upon the lg g3 it was
+a pretty big deal when it launched back
+in 2014 with its top tier specs and at
+the time super high-res 1440 screen
+and today not only are there heaps of
+them for sale on ebay but they can be
+had for a mere 50
+with replacement batteries from
+companies like ifixit coming in at under
+20 bucks perfect
+now before you run out and buy one
+though make sure you get the version of
+the g3 that corresponds to your cellular
+carrier even though most of the changes
+between the variants are just the
+bloatware that comes pre-installed on
+them it's probably not worth risking
+using a different one unless you have no
+other choice so for us then the d852 was
+the way to go
+oh
+not much in the way of packaging on this
+thing but hey wow not bad
+this is in great condition there's
+hardly a scuff on it
+original battery we'll definitely need
+the replacement one
+now as much as we hoped that this was
+going to be as simple as one two three
+click and you're done unfortunately jake
+quickly discovered that it was going to
+be a bit more of an involved process
+now there are multiple methods of
+gaining the administrative access that
+we need to install our third party os
+otherwise known as rooting but none of
+them have been updated to work on the
+latest version of android that lg rolled
+out for the g3 thankfully though unlike
+ios we can downgrade android with the
+easiest method being to roll back to
+kitkat
+then from there rooting is essentially
+one click then we can install our custom
+recovery software and install lineage os
+now we'll have some more details in a
+forum post down below if you guys aren't
+familiar with this process
+before we begin the downgrade you guys
+need to know a couple of things one this
+tutorial is specific to the lg g3 if
+you're looking to flash lineage os or
+some other rom to a different phone
+google youtube and the xda forums are
+your best friends
+two this process will result in your
+phone being completely wiped
+you have been warned
+now let's get into it start by
+downloading and installing first the lg
+usb drivers and second the lg up dll
+then lg up itself this is the tool that
+we're going to use to downgrade the
+phone
+once you have the software ready to go
+download and extract the respective
+kitkat rom for your device we've got a
+d852 and we'll be using the bell version
+specifically
+now we plug the phone into our pc
+go into settings about phone software
+info and tap build number until it says
+you are now a developer if only it was
+that easy right then we go back into the
+main settings menu into developer
+options and enable usb debugging this
+will allow our computer to communicate
+with the phone you'll also want to swipe
+down on the notification tray and enable
+mtp usb mode on the pc open up lg up as
+an administrator select your device and
+the tot file and click start
+give it a couple minutes and you'll
+eventually be greeted by your kitkat
+equipped g3 set up the phone quickly
+then head over to settings and enable
+usb debugging again with that turned on
+we can download and run the one-click
+purple drake route
+say yes to permanently rooting as this
+os is going to be wiped for lineage os
+shortly anyway and then we're actually
+getting really close now but before we
+can install our os we'll need a custom
+recovery to be able to flash it this is
+where twrp comes into play download the
+twrp app from the play store onto the
+phone then copy over the twrp file
+that's linked in the description select
+the file from your device's storage in
+the app and flash it then reboot to
+recovery mode
+now is actually a really good time to
+back up your install of kitkat on the
+off chance that something goes wrong so
+do that and copy it over to your pc then
+we can wipe everything off the device as
+shown last but not least we'll need to
+grab the latest nightly build of lineage
+os for our device and open google apps
+since they don't come with lineage os by
+default and
+no play store on android is a pretty
+rocking bad time so we select arm
+android 8.1 and the nano version for
+that then once we've got both we can
+copy them over to the device and then
+install
+restart the phone and
+bam
+lineage os is good to go
+from here you can install any missing
+google apps from the play store because
+basically none of them come by default
+and then you can optionally install the
+magisk root if you'd like to do
+route related things not everybody's
+into that though
+so
+all that's left now then is to
+take this puppy for a little test drive
+for the 70
+total that we spent
+is this a compelling option
+let's put it up next to our iphone which
+believe it or not still costs nearly
+twice that much on ebay
+and find out
+well one thing's for darn tootin sure
+apple while they definitely didn't have
+a screen size advantage at this point or
+resolution or resolution advantage uh
+definitely had brighter screens like
+that is a
+that is a marked difference i don't even
+think the iphone's at math i think it's
+a lineage os thing because as i recall
+when this was stock it was a little
+brighter i'm not 100 sure that sounds a
+little bit weird but
+um i kind of feel like it was better
+before all right well why don't we go
+ahead and fire up a video
+do you need some help yeah can we just
+go to the beginning
+ready three two one and go oh okay well
+i did whatever close enough cool there
+you go all right you gotta give apple
+credit for the color accuracy of their
+displays though even back then you can
+tell this is far more true to life than
+this is it's more washed out it's a
+little bit too warm screen is so much
+bigger on here yeah it's definitely
+gonna be better for content absorption
+yeah consumption so i downloaded pub g
+on both of them right which is a it's a
+big game like about a gigabyte yeah and
+it was completely done along with the
+like 10 other apps i downloaded on this
+phone before pub g was even done on that
+one
+one thing though is that
+speakers
+yeah should we try it out this is before
+front-facing speakers were really much
+of a thing although the htc one did do
+that around this time but apple even
+though they were still doing just the
+bottom firing speaker that's still a lot
+better than a rear speaker that was one
+of my big complaints about this phone at
+the time yeah i'll crank this up let's
+see how we do
+a little bit is it harder to cover it up
+with your hands
+like either way you're gonna have to
+cuff it right it sounds kind of crappy
+have you dropped this in the toilet or
+something it doesn't sound like a
+regular iphone no it's it's
+it's yeah it's basically i dropped it
+yes but not in the tutorial moral of the
+story they both kind of sound like
+garbage all right so gaming wise we have
+pub g mobile loaded it is capped at 30
+fps and we're on low settings but
+how you how you feeling it's playable
+although i am seeing frame drops as well
+yeah it seems like that's a common trend
+with mobile games but i'm i'm definitely
+having an experience that i would say is
+acceptable
+it's kind of like xbox 360 graphics but
+if you like play one of those games on a
+laptop that can't quite do it so gaming
+wise we're on a pretty even playing
+field but let's try web browsing so i
+think for this test we should just load
+up a couple of the same websites wow
+you're already typing things great alex
+it's working fine um it's working fine
+it searches for fu jake really well okay
+what's the site we can load rs technica
+you ready yeah three two one go
+all right so android looks like it was
+winning a little bit there yeah it still
+hasn't even loaded all the way on there
+ltg forum
+yeah sure let's let's go to the
+corporate site because i think we
+already did the forum earlier let's go
+linus media group okay three two one go
+oh iphone's really chugging now
+uh i mean like final load time i think
+we're pretty close yeah true it did look
+like at the start there that this was
+going a little bit faster but i think
+that was just i mean overall they're
+both pretty similar i mean it looked
+like the g3 was edging out a little bit
+at the start but
+overall acceptable
+usable pretty similar we can take a
+quick look at lineage os it's for those
+not familiar it's very similar to your
+your stock
+android experience so to speak so
+not a not a ton of like extras or
+anything like that but you can load up
+whatever launcher you want though so if
+you want to get the ruthless pixel
+launcher make it look like a pixel or
+any of them really even the microsoft
+one is actually pretty good i don't know
+if you've seen that before cool whereas
+on an iphone
+it's gonna be nice
+i think we can go deeper than this
+though because one of the things that
+android was really behind apple on in
+this era was rear camera quality oh yeah
+we know that software is a major
+component of mobile camera performance
+so i think maybe why don't you take some
+pictures run around get some other
+people's impressions and see what they
+think of our five-year android versus
+five-year iphone experience when we get
+to the camera the gap between devices
+starts to become a little more apparent
+we took three identical photos on each
+phone and threw a pixel 3 in as a modern
+reference and it's clear to see the g3
+definitely falls behind a bit colors are
+more washed out and the noise is
+definitely more noticeable compared to
+the iphone 6. now this is likely because
+lineage os is supported across such a
+wide range of devices meaning its camera
+app isn't going to have the same image
+post processing that's specifically
+tuned by the manufacturer for a given
+device you can tinker with these
+settings in the included camera app to
+help with this so we'd recommend doing
+that it actually looks like our older
+android device be it the lg g3 or one
+from another manufacturer holds up
+shockingly well if you can get an os
+like lineage os that is fully supported
+with security updates i actually am
+blown away by how much phone we got for
+just seventy dollars after we replaced
+the battery with a brand new unit which
+remember makes this thing because it's
+not like socs degrade over time
+functionally brand spanking new now it
+is missing some creature comforts we've
+got usb micro b instead of type c it's
+not as durable it's not as fast it
+doesn't charge as quickly no wireless
+charging obviously mobile speakers have
+come a long way in the last five years
+this wimpy rear speaker here compared to
+the you know dual front or side but
+sounds kind of front firing speakers on
+something like a note 9 and of course no
+biometric authentication
+really did feel like going back in time
+compared to facial scanners or
+fingerprint scanners especially the ones
+under the screen and the like bottom
+line is unless you need imessage this is
+looking like a very compelling option if
+you want to save a buck and you've got
+the time to invest in it or if all that
+looks like way too much work an older
+iphone is still a solid choice just make
+sure the battery is up to snuff
+speaking of being worth uh
+investing in how about a ring doorbell
+ring is on a mission to reduce crime in
+communities and with their 1080p hd
+resolution and 160 degree vision having
+one on your door is definitely a step in
+the right direction they've got an
+adjustable motion sensor two-way audio
+so you can talk to whoever's at your
+front door it's wi-fi capable so you can
+always check what's going on wherever
+you are and it's powered by 8 to 24 volt
+ac so that's your existing doorbell
+wiring or the battery bank it connects
+via an app that can work on your
+smartphone or desktop with mac and
+windows support and they've got a
+special offer at the link below for
+their doorbell camera kit that includes
+the video doorbell 2 a spotlight cam and
+a solar security sign so check it out at
+ring.com ltt we're gonna have that
+linked below so thanks for watching guys
+if you disliked this video you can hit
+that button but if you liked it hit like
+get subscribed or maybe consider
+checking out where to buy the stuff we
+featured at the link in the video
+description also down there is our merch
+store which has cool shirts like this
+one and our community forum which you
+should totally join

@@ -1,0 +1,273 @@
+--- Video Title: Just how FAST is WiFi 6? ---
+--- Video ID: Mx5-T8ZwxbU ---
+--- Language: en ---
+every once in a while it feels like the
+stars just align perfectly for me we
+were literally right in the middle of
+planning a wi-fi upgrade so that we
+could test the brand new wi-fi six
+capabilities of the samsung galaxy s10
+series when our buds over at cisco
+reached out to sponsor a video
+explaining the benefits of wi-fi six
+so we were like uh so
+yeah
+you know that beastly new access point
+well
+i think to really show off the benefit
+of wi-fi six we'd probably need a couple
+of those
+that okay yeah
+so done
+so today's video then is all about what
+wi-fi 6 is why you might care and when
+you can expect widespread adoption and
+we're also going to take it for a test
+drive with the shiny new galaxy s10 plus
+so strap in because this is going to be
+fun
+[Music]
+while our aps are being installed let's
+talk about what is the same
+physically the hardware for wi-fi 6 is
+actually quite similar so on the client
+side cell phone and other device
+manufacturers can continue to lean on
+the antenna design experience that
+they've gained from previous generations
+of wi-fi with even the battery
+consumption of new wi-fi 6 chipsets only
+expected to increase during times of
+continuous high speed data transfer and
+even then that's only because the data
+rate is higher
+so nothing really changes there as for
+the deployment that's basically the same
+remember your best practices for ap
+positioning run your ethernet and wire
+everything up to your network switch
+because wi-fi 6 is backwards compatible
+any legacy clients on the network won't
+even know the difference
+now let's talk about what is different
+which is basically everything starting
+with even the name wi-fi is undergoing a
+much needed and surprisingly sensible
+rebranding right now from 802.11
+something something for those curious by
+the way this generation was going to be
+called 802.11 ax
+to simple number generations so ac
+becomes five n becomes four and so on
+and so forth with these little icons
+that are designed to inform consumers
+which generation is supported by both
+their client and the ap that they happen
+to be connected to next up is the
+deployment
+yeah okay it's not quite the same so
+wi-fi six handles more clients and more
+cluttered environments better so you
+might not actually need as many aps
+which is nice
+but watch out because you're not going
+to be saving a buck here
+each of those access points could be
+handling multiple gigabits of data per
+second across literally hundreds of
+clients so your commodity gigabit poe
+sweet sweet your commodity gigabit pov
+switch isn't going to cut it anymore so
+we are moving to this meraki ms355
+24x2 it's 24
+multi-gigabit ports could actually be
+fully loaded with mr55 access points
+thanks to its beefy 740 watt power
+supply and this thing is rated at up to
+second of switching capacity and all of
+that is important because even though
+it's rated at a mere 39 faster
+throughput so about 600 megabit per
+second versus 433 on a single 80
+megahertz 5 gigahertz channel thanks to
+packing more data into each payload
+wi-fi 6 has some truly game-changing
+features when it comes to multi-client
+access that are going to result in far
+higher overall data rates and less
+weighting
+so first of all access points can be
+configured with up to an eight by eight
+antenna configuration so that is eight
+for sending and eight for receiving and
+on top of that wi-fi six supports up to
+eight concurrent downlink streams with
+multi-user memo that is a huge increase
+over the four concurrent downlink
+streams that was supported with wi-fi
+five so this widening of the highway so
+to speak is a big part of what's going
+to make gen 6 so critical to making
+wi-fi usable in large venues like sports
+arenas and crowded concert halls
+but it's not even close to the entire
+picture the next huge innovation for
+large-scale deployments was actually
+borrowed from cellular networks with
+wi-fi 6 the band or the frequency range
+that would have made up a traditional
+channel can be split using a technique
+called orthogonal frequency division
+multiple access
+or ofdma
+so
+you know how one of the best pro tips
+for anyone living in an apartment is to
+use a scanner to see what channels your
+neighbors are on and then manually
+switch over to a different one well
+forget about it ofdma allows each band
+be it 20
+40 or all the way up to 160 megahertz to
+be split up into multiple chunks as many
+as 78 sub-channels and each one of those
+can be allocated to a separate client
+now obviously to make all of this work
+the access point needs to get a little
+bit smarter fortunately it did
+with wi-fi 6 an ap can negotiate what
+are called deterministic connections
+allowing it to exercise a great deal of
+control over the connected clients and
+how they're allowed to behave so first a
+client gets dynamically assigned however
+many channels or sub-channels can be
+spared at that moment
+then things get even crazier
+each client gets a schedule for when
+it's allowed to transmit and receive
+data
+now hold on a second i know that in the
+computing world scheduling a data
+transmission usually means increased
+latency which is one of the biggest
+issues with wi-fi today but in practice
+what this means is less collision
+mitigation overhead which means that
+there's actually less waiting around
+think of it kind of like a perfectly
+executed zipper merge on the highway so
+it will actually reduce latency
+that means yes friends gaming on wi-fi
+without leg spikes could actually be a
+thing with wi-fi six go figure another
+fun feature of deterministic connections
+is that they can be used to save power
+so you know you're connected smart light
+switch your amazon button your asset
+tags etc etc etc
+right now they waste a ton of power
+constantly checking in with the network
+hey you got anything for me no okay
+how about now got anything for me no
+okay well with scheduled check-ins
+called target wake-up time your devices
+can check in far less frequently
+dramatically increasing their battery
+life
+the coolest thing about wi-fi six though
+is not the techy specs as much as i
+personally get really amped on that
+stuff
+rather it's the different experiences
+that it enables like have you ever tried
+to stealthily have a video chat at the
+back of a lecture hall or
+upload a video to youtube from a large
+event it's a total mess and i mean even
+something as stupid as breaking for
+lunch during a conference can absolutely
+crush your mobile experience as everyone
+jumps on facebook at exactly the same
+time well thanks to everything i've
+talked about already and actually a
+whole host of other new features
+including better beam forming spatial
+frequency reuse and dynamic
+fragmentation which makes better use of
+the available spectrum oh man actually i
+forgot to mention that too
+down the line we're even getting more
+spectrum in the five to six gigahertz
+range that's going to be sweet anyway
+the point is with all of this new tech
+this
+is not like an incremental generational
+evolutionary improvement and you could
+even argue that this is the biggest
+fundamental change that we've seen yet
+for wi-fi and i for one am stoked
+but
+there's always a bud isn't there the one
+buzz kill today is that while wi-fi six
+is backwards compatible you're gonna
+have to wait a little while longer for
+the kick-ass experience that i've talked
+about here because the promises of wi-fi
+6 can only be fully realized once client
+devices with support for these new
+features start to overtake their legacy
+counterparts
+now the good news is that at least
+they're already showing up so all that's
+left in this video then is to take our
+s10 plus for a quick test drive now
+one problem i have is that we don't have
+a couple hundred of these so i'm not
+going to be able to do like a a mega
+client test or anything like that but we
+can at least make sure that everything's
+working properly here in the office with
+a quick speed test so without further
+ado let's see just how fast we can make
+this go so the first thing that i notice
+just connecting to our new access point
+is that remember those little icons i
+told you guys about it's right there at
+the top of the phone
+wi-fi six so you'll know that you're
+negotiating your link using the correct
+generation of the technology so that's
+pretty cool
+then for us remember we just upgraded to
+10 gigabit internet so as long as we can
+find a speed test server that can
+take the burn then all we got to do is
+run a simple speed test here and have a
+look at what kind of speeds that we can
+get and i have never seen anything like
+this
+that upload speed
+800 megabit per second guys not only is
+this wi-fi this is wi-fi on a mobile
+device this is a two by two antenna
+configuration that is real world speeds
+of like 800 where we're getting close to
+if i actually plugged a usb type-c
+dongle into my phone and plugged it into
+the wall
+that's absolutely incredible
+and like i said before it is absolutely
+just the tip of the iceberg
+so thanks for watching guys thanks to
+cisco for sponsoring this video if you
+guys disliked it you can hit that button
+but if you liked it hit like get
+subscribed or maybe consider checking
+out where to buy the stuff we featured
+especially if you're a small business
+owner at the link in the video
+description also down there is our merch
+store which has cool shirts like the one
+i'm wearing as well as our community
+forum which you should totally join

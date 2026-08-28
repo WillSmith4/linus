@@ -1,0 +1,148 @@
+--- Video Title: AMD’s New Laptops: Dumb Name, Wicked Performance - Strix Point Ryzen AI 300 Review ---
+--- Video ID: Z8WKR0VHfJw ---
+--- Language: en ---
+Don't think I've ever seen this before
+AMD is launching a new series of mobile CPUs and the laptop they sent over is fine
+Except that it's limited to about half of the power of all these competing devices
+When you limit power you limit performance and who in their right mind would possibly want to
+Great Scott it wins anyway
+That's right folks it turns out Ryzen AI 300 is so good that AMD took the performance crown
+Anyway, not only that but with a claimed
+32% increase in performance per watt AMD is set to absolutely crush their longtime
+x86 competitor when it comes to efficiency as well
+Of course though x86 is no longer the only Daxon in the wiener dog race a month ago
+Qualcomm came out of absolutely nowhere and absolutely
+embarrassed the rest of the industry with their one-two punch of great battery life and
+performance
+Is Ryzen AI 300 enough to fend off the impending arm invasion? And can I fend off this invasion?
+segways to our sponsor
+Build Redux get into the world of PC gaming the easy way with build Redux pick your games see the performance
+And they'll put everything together for you
+They love doing it and they love you. Check them out using the link below. 
+In front of me is the new Asus Zenbook S16
+Powered by the brand new dear Lord AMD Ryzen AI
+9 hx 370
+Sorry guys. I mean the chip is really good
+But this has to be the worst naming scheme that we've seen in years
+And this is right after we just made an entire video about how AMD is
+Intentionally using their naming schemes to mislead their customers. Almost everything else about it is great though
+It's built on TSMC is near cutting-edge 4 nanometer node
+And we get an extra 4 cores compared to last gen and while the base frequency is just 2 gigahertz
+This little 12 core 24 thread monster can boost up to 5.1 gigahertz
+If the power and thermals of your laptop allow it I bring up power limits here because if you look in front of me
+We've got a MacBook Pro and also three Asus Vivo books featuring the same 50 watt TDP
+But with three different processors now the plan was for us to also get a Vivo book with the Ryzen AI 300
+but we didn't so our Ryzen AI is running at just 28 watts
+So much for our apples to apples showdown and almost this entire review, but then we were like okay
+I mean we know this isn't a fair comparison, but why don't we try it anyway and
+How could this possibly happen?
+Our Ryzen AI 300 easily beats its last generation x86 competitors
+And while Qualcomm appears to still be in the lead here
+You got to remember that Snapdragon chip is running at 50 watts
+To see how much that difference was impacting our test
+we got our hands on a Dell XPS 13 that also has a 28 watt TDP and
+Would you look at that when matched for power these two CPUs are darn near matched for performance as well
+AMD takes a slight lead in multi-core while Qualcomm edges them out in single core
+But neither of these differences are the kind that you would notice in daily usage
+The same can't be said about Apple however whose last gen m3 still manages to gap everyone in single core performance
+I'm really looking forward to m4
+Now keeping in mind the power disparity AMD takes a win in AV1 encoding while Qualcomm edges them out in x264
+in Photoshop AMD once again beats out everyone on Windows only to be promptly put in their place by Apple and
+Adobe Premiere Pro is a similar story
+Just with some of the pages ripped out of the book because our Qualcomm device
+Simply wouldn't open the program helping to make AMD's case that emulation is still no substitute for native x86 hardware
+Of course, these are laptop CPUs
+so for many of you heavy workloads are irrelevant and all that really matters is battery life and
+Hot Smokies as AMD ever improved here too, our Zenbook lasted over 11 hours away from a plug
+Now this isn't a perfect test
+The Zenbook has a bit more raw battery capacity than the Vivo book and the screen isn't the same either
+But those small differences cannot account for the incredible three hour improvement that we see over the last generation
+It doesn't quite close the gap with Qualcomm
+but it puts AMD in the same ballpark as Apple for the first time since the m1 and
+AMD has a very compelling reason why you might
+Overlook any small deficiencies here and it's gaming
+AMD was already in the lead for integrated graphics and I'm talking raw performance features driver support
+It's been a one-wiener race effectively
+But that doesn't mean they can afford to get complacent and they haven't in Ryzen AI 300
+We get their new RDNA 3.5 architecture, which takes AMD from winning gaming to absolutely
+Dominating it. I mean even when our Qualcomm system can launch the game
+Which is about half the time based on our recent test stream
+AMD offers up a difference in animation smoothness and in graphical fidelity that will be obvious to basically anyone
+There is an elephant in the room though a boring
+Boring elephant. You probably noticed that the Ryzen 300 name has AI shoehorned right in the middle of it
+So, how is it at AI?
+Well AMD is very proud that their new NPU or neural processing unit has a whopping
+50 tops that are dedicated to AI acceleration which beats Qualcomm's 45 tops
+neat
+So to test it we fired up UL Procyon and it didn't work
+so we opened up one of Microsoft's new co-pilot plus programs and
+What those aren't supported yet either?
+But don't worry according to AMD's notes Ryzen AI processors work great in the programs you use every day like Amuse
+Hugging face and Agentic
+Now to be clear the inclusion of an NPU is
+Appreciated and programs that you've heard of will surely take advantage of it someday
+It's just that including it right in the middle of the product name makes it seem more important than it is right now
+When it isn't even compatible enough for us to test it, and I hope that this is a trend that stops dead
+I mean they didn't call the last-gen Ryzen AV1 decode 6000 series, and we didn't call this shirt
+Screwdriver 40% polyester now available on lttstore.com. Sorry. I got going on naming again, didn't I?
+I shouldn't because there are other problems too and
+Arguably bigger ones. Out of the gate Ryzen AI 300 has no support for sodimm memory
+That means that not only is there no way to upgrade the RAM on this laptop
+There is no way for any laptop manufacturer like framework, investment disclosure, to design a Ryzen AI 300
+laptop that can be upgraded it is possible that they will change this in the future
+And I really hope they do because I believe it would be an excellent selling point for the platform
+Currently Qualcomm's chips have zero sodimm support and rumors suggest that Intel's upcoming Lunar Lake will be the same
+Meaning you have to pay upfront from all three major processor vendors for all of the memory that you plan to need
+Laptop manufacturers love this kind of thing, but it sucks skunk juice for consumers
+Another thing that sucks on Ryzen AI 300 is Wi-Fi
+AMD unfortunately has partnered with MediaTek who exclusively provides wireless chipsets for their devices and from our experience lately
+They just kind of suck
+multiple members of our team including me have used AMD laptops for work over the last couple of years and
+All of them have noticed problems with Wi-Fi dropouts
+Reconnection issues and just general flakiness this sort of thing is hard to quantify
+So the best we could come up with to put a number to it is we test it how long it takes for each?
+of our devices to reconnect to the same Wi-Fi access point and it turns out the AMD machines took a solid two
+Seconds longer than Intel and Qualcomm which doesn't sound like a whole lot
+but it's just meant to be illustrative of how it's not quite as good of an experience and
+From what I've seen that two seconds is far from the worst
+You might encounter. Another thing that might or might not matter to you is webcam quality
+AMD is doing okay here
+But they are probably a couple of generations away from Snapdragon's superior image signal processing. all of which is pretty minor though
+compared to our last big drawback
+naming
+Again, and I'm going somewhere with this. Right now
+There are only two SKUs in the Ryzen AI 300 series which get 12 and 10 cores respectively
+But in the past this would have been as many as six SKUs with a U suffix for low power
+HS for middle-of-the-road and HX for all-out performance
+This told you at a glance roughly what class of laptop you were looking at
+Well, not anymore now a single processor can be anywhere from 15 to 54 watts of power
+So unless laptop makers start publishing the power limits of the CPUs and their designs
+Your friend's laptop could have access to literally
+3.6 times the power of yours despite both having the exact same name.
+I mean we were very impressed by the capabilities of our power limited chip
+Enough so that we were comfortable reviewing it against higher power chips, and it still did great.
+But we feel this practice is unnecessarily misleading and is an ugly stain on what should otherwise have been a total
+victory lap of a launch for AMD. 
+And there's one last catch the price
+We weren't able to find any perfect apples-to-apples comparisons on price
+but it seems like laptops with AMD's latest and greatest are gonna come with roughly a
+$100 premium over the last gen and you can see that for yourself at the links down below
+This certainly raises some questions about value for AMD with that said though, until Intel actually ships Lunar Lake
+AMD is the only choice for laptops with a proper GPU
+Completely eliminating Qualcomm from the discussion if you need real performance on the go, at least on Windows
+Otherwise Mac books are still really good if you don't game
+little awkward
+kind of like this
+awkward segue
+to our sponsor
+Acronis if you run a business your IT infrastructure is most likely the backbone of your entire company whether you're operating out of one location or
+multiple ones with Acronis cyber protect you can relax knowing that you're covered by cutting-edge backup security and
+disaster recovery technology, 
+All integrated into one platform they boast ultra secure backup and lightning-fast recovery for multi-site environments
+Powered by AI and machine learning to help keep your data safe
+They allow you to manage remote endpoints run vulnerability assessments and handle patch management all from one place
+Plus, with one click self-service recovery anyone can fix IT issues quickly without relying on central IT
+So simplify your business's data protection and cybersecurity while saving the money
+You would have otherwise spent dealing with multiple vendors by checking out Acronis cyber protect using the link in the video description
+if you guys enjoyed this video, why not check out our review of Qualcomm snapdragon X elite, it's
+Real impressive and I gotta say Alex. I am enjoying daily driving it. I've had no issues so far

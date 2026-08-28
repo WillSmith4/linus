@@ -1,0 +1,340 @@
+--- Video Title: I Hope Google Doesn’t Ban Us... - Abusing Unlimited Google Drive ---
+--- Video ID: y2F0wjoKEhg ---
+--- Language: en ---
+just over a year ago we deployed an
+insane solution to our storage problem
+the petabyte project a petabyte of raw
+archival storage i mean that thing is
+freaking awesome we have yet to have any
+problems with it but
+there's still a major issue with this
+deployment it's not geo-redundant at all
+which means that if there were a fire in
+the linus media group warehouse or i
+mean really any kind of natural disaster
+we could potentially lose our entire
+back catalog that is anything that we
+haven't already uploaded to youtube
+so we endeavored to find a way to
+as inexpensively as possible back up the
+entire server that's all
+370 terabytes of currently stored data
+plus
+anything we would want to add in the
+future so that's
+easy enough right
+right
+i think so
+you know what else is easy your move
+over
+to a better chair like the ones from
+noble chairs their icon series real
+leather edition gaming chair was
+designed in germany and inspired by
+luxury car interiors learn more at the
+link below just hope they weren't
+inspired by like the trunk of a luxury
+car because that'd be very uncomfortable
+[Music]
+now there are a lot of different ways
+that we could go about backing up our
+servers some of them easier and some of
+them harder than others but almost all
+of them are going to be limited by one
+thing our internet bandwidth i mean
+don't get me wrong we have a symmetric
+gigabit connection i'm not complaining
+but when you're talking about hundreds
+of terabytes that are already in the
+archive and then up to a couple of
+terabytes a day being added
+things can start to take a while like
+like months a while
+now our first idea was to build
+something locally
+fill it up with data here using our 10
+gigabit network and then ship it off
+site a sort of like
+ah thank you jake oh wow uh petabyte
+project part two now
+this solution wouldn't actually expand
+our storage capacity because it would
+just be an identical server or that is
+to say two servers with the same data on
+it but since our internet service
+provider offers us inexpensive
+co-location it would actually be very
+cost effective from an ongoing
+standpoint
+except for one small problem if we had
+to buy two more decked out 60 drive
+storinators
+we'd be looking at with the drives
+included upwards of 70
+000 us dollars
+so converted to canadian rubles that is
+getting
+dangerously close to six-figure
+territory you can you can take that away
+so
+so that eliminates hard drives you good
+yeah okay just remember lift with your
+back with a twisting jerking motion yeah
+all right thanks working on that so that
+eliminates hard drives
+what about tape storage
+a rack mount tape library like this one
+from hp enterprise only costs about five
+to seven thousand dollars and high
+capacity 12 terabyte lto8 tapes are
+about 160 bucks a piece
+so for over 500 terabytes of
+uncompressed backup capacity
+that's actually looking pretty good by
+comparison but there's the fact that
+we'd need two of them and it looks like
+we're still spending well over 20 000 us
+dollars up front lump sum throw that on
+the black card you know how it is
+so hardware-based solutions
+are not looking too peachy
+uh what what about um
+shoot what's it called it's kind of like
+buzzwordy um
+disruptive uh no blockchain no no
+cloud
+cloud storage you guys were all
+shrieking at us back when we originally
+built petabyte project for not using
+cloud storage for our archive in the
+first place
+so uh
+i think this is where you come in we're
+gonna
+check out some aws here there buddy
+this is glacier so this is like slow
+just start the download
+okay so if we just wanted to back up
+everything we got right now
+terabytes
+1500 a month
+wow plus support you know you need
+support yeah
+1667 so
+if we wanted to store
+the full what is it about 760 terabytes
+that we have like that
+that we could have
+we
+3400 a month i mean i get it i guess
+these guys have to cover
+the upfront costs that they're paying
+for that same hardware and they've got
+you know
+geo-replication and all that kind of
+cool stuff as well but like
+holy balls wait hold on a second
+go go back to that
+no no no
+this is before you even actually pull
+any data out of it okay you have to pay
+to pull data out so let's go the
+cheapest one yeah we want to pull the
+whole thing
+another two grand
+so so this is great so let's say your
+your office burns down and you've got to
+pull all your data out of the cloud you
+get a nice handy dandy build for 2 000
+to add insult to injury that's that's
+the slowest that's the slowest speed so
+let's say let's say you need all of it
+right away real fast
+oh gigabytes oh god
+12 grand no big deal whatever it's fine
+don't worry about it casual right casual
+and the crazy part of this is that other
+enterprise solutions from the likes of
+google microsoft and backblaze
+aren't priced
+that differently
+so
+what are we gonna do i'm not paying
+three to five grand a month to store
+data on tape
+wait
+does does google still have unlimited
+storage well yeah but there's no way
+that's actually unlimited well i mean
+it's got to be that would be false
+advertising wouldn't it be unlimited
+customers with the 10 per user tier
+unlimited cloud storage
+or one terabyte per user if fewer than
+five users so we just get five users
+that's like fifty dollars a month that's
+nothing it can't be unlimited
+i guess we gotta try
+to find out if this loophole is actually
+gonna work we fired up a windows 10 vm
+on our utility on raid server and
+installed a tool called rclone
+so jake's got the unlimited google drive
+account set up and working
+so it should just be a matter of running
+the command
+and
+seeing what happens so maybe start with
+channel super fun channel's super fun
+how big is that
+oh let's see
+that might take a while
+but remember guys this is uh
+over a hundred drives spread across two
+completely separate boxes that are
+networked to each other
+wow this is taking forever i think we
+had i indexed the entire petabyte
+project and i think we had almost a
+million files on it
+it took like literally
+i think a couple hours to do but i did
+index the whole thing window stat
+doesn't work it dies it like
+just can't handle that much
+okay
+so should we see how it's going here
+oh it's it's not going at all what the
+heck
+what oh
+there's a limit
+so you were right
+yeah it is limited it's limited but it's
+limited in a way that the advertising's
+not false so it's
+unlimited data yeah as long as it's 750
+gigs per day uploaded yeah as it turns
+out google saw bastards like us coming a
+mile away
+and
+it looks like if you don't want to have
+your upload cut off
+you're only able to do 750 gigs a day
+otherwise you have to wait an additional
+24 hours for an upload ban to pass
+so
+what we would have to do then is slow
+our uploads to just around
+eight megabytes a second which would
+mean that our current 370 terabytes
+would uh
+you got that calculator handy
+370 terabytes so
+would take about two years
+so while google hasn't limited our
+uploads they have effectively made it
+completely impractical for us to abuse
+their system this way i guess that makes
+sense
+oh wait nope
+we're not defeated yet
+new plan so
+you're actually required to pay for a
+minimum of five g suite accounts in
+order to unlock that unlimited storage
+tier
+but
+that got us thinking and actually i'm
+gonna give jake full credit for this
+idea
+what if we used that limitation to our
+advantage
+check this out so
+it turns out that the 750 gig per day
+upload cap
+is per each one of our users here so by
+just adding a couple more accounts uh
+user six here and mr jake tybee
+we can actually end up even if we limit
+each account to not go over 750 kids a
+day we can still end up maxing out our
+upload speed to drive at about 40 to 45
+megabytes a second now
+it's not the prettiest solution
+but this has been going for a week and
+each one of our instances here has now
+done about four terabytes of data
+yeah it's a lot of data it's a lot of
+data
+so conclusion time then i guess i mean
+for now there's there's no guarantee
+whatsoever that google
+isn't gonna shut down this workaround
+and there's a fair number of googlers
+out there i think that watch our videos
+so
+us making this video sort of increases
+our chances but
+for now
+at
+zero upfront cost and seventy dollars a
+month for our seven g suite accounts
+that's less than a thousand dollars a
+year we have got what is quite literally
+the least expensive multi-terabyte
+backup solution
+that you could have
+we're basically terrible people i'm okay
+with it though
+i can live with myself
+on the plus side though this supports
+encryption on upload and download and
+there are no fees for pulling the data
+down in the event of some kind of a
+disaster i mean who knows how fast it's
+gonna be that helps me sleep better at
+night
+so there you go we're pretty happy even
+if anyone watching at google uh isn't
+hi our youtube rep i don't know if i'm
+supposed to tell people your name oh
+yeah
+probably don't
+ting is the mobile carrier that's
+focused on customer service and customer
+satisfaction when you call ting you
+don't speak to a robot you get put
+through directly to a person who can
+help you and you don't pay extra for the
+privilege the average ting bill is just
+23 bucks a month per device and they've
+got cheaper data rates than ever it's
+now just ten dollars a gig beyond the
+first gig so go try out their savings
+calculator over at
+linus2018.ting.com if it turns out
+you'll save on ting they'll actually
+cover 25 of your cancellation fee for
+your existing contract up to 75
+and using our link that's
+linus2018.ting.com
+you can get 25 bucks in service credit
+or towards a new device go check it out
+at the link in the video description so
+thanks for watching guys if you work for
+google well you know what to do but if
+the video was awesome get subscribed hit
+that like button or check out the link
+to where to buy the stuff we featured in
+the video description also linked in the
+description oh i guess if you're a
+google shareholder you're probably not
+stoked on this either also linked in the
+description is our merch store which has
+cool shirts like uh
+neither of the ones i'm wearing do you
+have an ltt shirt that thing like this
+one
+cool shirts like this one and our
+community forum which you should totally
+join

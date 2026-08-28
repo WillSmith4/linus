@@ -1,0 +1,495 @@
+--- Video Title: This is NOT a normal power supply... - ATX 12VO ---
+--- Video ID: heyGtgdfN7A ---
+--- Language: en ---
+- You know, what's crazy
+if you think about it.
+Even going back 20 years,
+whether we're talking 20
+pin versus 24 pin ATX,
+or four versus eight pin CPU connectors.
+Motherboards and power supplies,
+have been mostly interchangeable.
+You just left some pins unpopulated
+or had the extras hanging off the side,
+and the system would limp
+along as best as it could.
+Well, today, that all changes.
+As far as I can tell, I am
+the first to go hands on,
+with the brand new ATX12VO standard.
+Now, this looks perfectly
+normal at first glance,
+but wait,
+what about this?
+Gone, is the 24 pin connector.
+Gone, is the five volt rail.
+Gone, is the 3.3 volt rail.
+They're not there!
+This will not work with your motherboard.
+But why though Linus?
+Why do you wait so long to
+tell us about your sponsor?
+Like GlassWire.
+With GlassWire, you can instantly see
+your current and past network activity,
+detect malware and block
+badly behaving apps on your PC
+or Android device.
+Use offer code Linus to
+get 25% off GlassWire,
+at the link below.
+(bright upbeat music)
+We don't have much in
+the way of packaging,
+these are not retail units,
+actually, either of them.
+But, we're gonna do our
+best to un-box this thing.
+So, perfectly normal looking in every way,
+except if you look really closely.
+All we've got is 12 volts
+and 12 volts standby.
+None of the other typical rails
+that you'd find on a power supply.
+Also the cabling harness,
+has some extra little surprises for us.
+Replacing our 24 pin
+connector, is this right here.
+So it's like a 10 pin brick,
+but there's actually only
+nine conductors in it
+for whatever reason that would be.
+We've got a four plus four pin,
+so the 12 volt CPU connector remains.
+In fact, this unit has yup,
+here we go, two of them.
+There's another one of those.
+We've got a handful of
+six pin and six plus twos
+for our graphics cards.
+And then the other notable omission,
+is where's all the SATA
+and Molex connectors?
+Well, we do have one lead,
+that's got a SATA and then two Molexes.
+But if you look, the 3.3 volt
+and five volt conductors,
+aren't there.
+So, they're just 12 volt,
+which means whatever
+you're powering with these,
+would have to not require
+any five volt power.
+So for example, if you
+had a fan controller
+or like a front panel thing on your case,
+that used to say the connector,
+but only needed 12 volt power,
+you can use it for this.
+So it's mechanically compatible,
+but not necessarily
+electrically compatible,
+with every device that it would plug into.
+There's gonna be some
+headache and heartache,
+in this transition.
+Now that's curious, one of these six pins,
+is keyed the same as a
+PCI express connector,
+which would lead me to believe
+that it delivers the same voltages,
+but it's not labeled PCIe,
+which I have to wonder
+is that intentional,
+Is it intended to be used...
+It is, how interesting!
+Let's take a look at the motherboard.
+This is the ASRock Z490
+Phantom Gaming 4SR.
+And to my knowledge, this is
+the only ATX12VO motherboard,
+that's actually in existence right now
+outside of just a lab somewhere.
+ASRock worked with Intel
+to develop this thing,
+and other than the ATX12VO
+portion of the board,
+flab look at in a moment here,
+it's pretty normal looking.
+So you got your LGA 1200
+socket, dual channel memory,
+you got your BRM cooling,
+you got your dual PCIe x16
+slot, all that normal stuff.
+But here, up here,
+this is where things get spicy.
+So, that's where that
+10 pin connector goes.
+This is called the ATX12VO connector,
+and then that second six pin,
+that is otherwise identical
+to PCI express six pin,
+is apparently called, ATX Board Power 2.
+And then these are fascinating.
+So just like we saw on the Mac pro,
+where if you wanted to
+plug in a SATA drive,
+you actually had to plug
+off of the motherboard
+in order to deliver power to it.
+Well, we're seeing exactly
+the same thing here.
+So these are SATA of power
+connector one and two.
+Remember what I said about
+that SATA power connector
+on the power supply.
+It doesn't have all the conductors in it.
+So, we actually need to take
+12 volt into the motherboard,
+use this DC to DC conversion circuitry,
+and then come out here,
+in order to properly
+power up a SATA drive.
+Before you ask where
+you can buy it though,
+this motherboard is not intended
+for sales in the regular channel.
+And it's actually for system integrators,
+who want to be among the first
+to adopt this new standard.
+Let's talk about why,
+but first, some background.
+- [Man] I don't wanna learn!
+- Too bad. At a very basic
+level, a computer power supply,
+converts the AC or alternating
+current from your wall
+into the DC or direct current,
+that the integrated circuits
+in your PC need to operate.
+A CPU's logic gates
+wouldn't work very well,
+if the electrons were
+flowing first one way,
+then the other, 60 times a second.
+The harder part of a power supply's job,
+is that it needs to
+simultaneously do this,
+multiple times over.
+Supplying a variety of different voltages,
+to the various parts of your system.
+And, it needs to output
+within very tight tolerances,
+to avoid unnecessary wear and tear.
+Think about how your houselights
+might dim a little bit,
+when you fire up your clothes dryer.
+That ain't ideal for
+sensitive electronics.
+So a good power supply
+provides steady, clean power
+to for example, your graphics card,
+whether your CPU is
+sitting there doing nothing
+or just spinning up a
+big rendering project.
+The final challenge for a power supply,
+is that it needs to do
+all of this efficiently.
+Not only does any wasted
+energy get converted to heat,
+making your PC run hotter and louder,
+due to the extra cooling requirements,
+It also just plain wastes energy,
+putting more strain on
+the electrical grid,
+and adding more pollution
+to the environment,
+with no real benefit whatsoever.
+So on the one hand, it's
+great that we've enjoyed
+this period of unprecedented
+intergenerational compatibility,
+because the evolutions
+of the ATX standard,
+have been mostly geared
+around delivering more juice,
+to keep up with evermore
+power-hungry hardware.
+But on the other hand, meanwhile,
+the rest of the world has
+been barreling towards
+an energy consumption crisis
+of humanity threatening proportions.
+And industries like utilities,
+transportation, HVAC,
+and consumer electronics,
+have been under pressure
+from regulatory bodies,
+to ever more aggressive
+energy efficiency targets.
+So that, is what's
+driving the new standard
+that we're looking at here.
+Now, to be clear, it's not
+like computer power supplies,
+haven't gotten more efficient.
+80 Plus marketing has been great,
+for raising consumer awareness
+of power supply efficiency.
+But, something you probably don't know,
+is that a basic 80 Plus
+certified power supply,
+is only required to hit 80%
+efficiency, at 20% load or more.
+Which only really happens
+when you're actually doing
+something with your computer.
+Let's take this machine for example.
+It's got a 650 watt power supply,
+and sitting here at the Windows desktop,
+it's sucking back anywhere
+between 60 and 80 Watts.
+That's only about 9%.
+At these kinds of loads,
+according to Intel,
+we could be looking at as
+low as 50 to 60% efficiency.
+Let's swap out the power
+supply and motherboard,
+with our new ATX12VO
+setup and see how it goes.
+I actually have not tried
+this so, good luck everybody.
+Now, I may have put myself at
+a bit of a disadvantage here,
+because, the lower you go in
+terms of power consumption,
+the less efficient a
+conventional power supply is.
+So, the fact that I even have
+a discrete graphics card in here,
+means that we might not
+see as extreme improvement
+as we would if we were
+running say, onboard graphics.
+Things like RGB lights on the memory,
+are also going to contribute to that.
+I do still wanna give it a crack though,
+given that this motherboard
+that we're trying out here,
+is marketed as, I mean,
+gaming is right in the name,
+and it would be pretty
+typical for a gamer,
+to not at least have some manner
+of discrete graphics card in their system.
+My muscle memory was like, I'm
+hooking up a new motherboard,
+I'm gonna put in my...
+(laughing loudly)
+So I hook up the new power supply.
+I've seen articles about this,
+but I'm pretty sure I'm the first one
+to actually hook one up outside of a lab.
+The fact that we have so many pins,
+I mean, it's 10 plus six, this is 16 pins.
+It sort of raises the question,
+why didn't they just do like,
+two eight pin connectors,
+which we already have?
+And if they didn't wanna reuse
+connectors we already have,
+why did they use a PCIe six pin?
+That seems like if part
+of the goal was to reduce
+the bulk of the connectors,
+then, mission not accomplished.
+'Cause, it's like very similar.
+Oh, is that it?
+Wait, are we ready?
+ATX12VO.
+Here we go, ladies and gentlemen,
+I'm rooting for you ATX12VO.
+Oh, excellent. Date and time not set,
+who cares?
+This is huge,
+I was not expecting this.
+- [David] Holy crap!
+- [Linus] Right?
+That's actually way better
+than I was expecting.
+You know what the crazy part of this is?
+I was just guessing at what
+kind of grade of efficiency
+power supply this was.
+If you Google this part number,
+literally zero Google
+results come up, nothing.
+So I was just guessing
+650, I know it's 650 watt,
+but I was guessing GD,
+was gonna mean that they were targeting
+kind of 80 Plus Gold-ish efficiency.
+So that's why we picked an
+80 Plus Gold power supply.
+So this is a Seasonic FOCUS
+Gold, to compare it to.
+And even though we've got a
+graphics card and everything,
+we just cut our idle power consumption,
+literally in half, less than half.
+- [David] What about like rendering?
+- I'm really glad you asked.
+So, these changes are really focused on
+idle power consumption.
+And once you reach the wheelhouse,
+of a conventional power supply,
+which is typically around 50% load,
+the advantages pretty much disappear.
+So, that was why I didn't
+do like a heavy load test
+before and after, I'm not expecting
+really any savings there.
+So, that raises the question,
+why is this so much better?
+I'm so glad we got this result
+because the rest of the video is scripted
+according to it's better.
+Here's the thing, converting
+from AC to DC power,
+is extremely inefficient.
+And conventional power supplies do it
+multiple times, for the multiple voltages,
+that they need to supply.
+Now, it's actually better to
+go from AC to 12 volt only
+like we're doing here
+and then derive the other
+required DC voltages from that.
+So, Intel figures,
+we should be able to get
+as high as 75% efficiency,
+even at just eight to 10 watts.
+But, Linus you might say,
+some high-end power supplies
+do that already anyway?
+So, to meet upcoming energy
+efficiency standards,
+like top runner from Japan, CEC
+Tier 2, and ENERGY STAR 8.0,
+Intel, and their partners
+went a step further.
+That is why the 12 volt down conversion,
+is taking place here on the motherboard,
+rather than in the power supply.
+Because, the higher the voltage,
+the less conduction loss
+we're gonna need to deal with,
+over the runs of wire that
+go to the motherboard.
+So by having only 12
+volt and 12 volt standby
+coming from the power supply,
+you actually get marginally
+less loss there as well.
+Now, there is an increase in board space
+and you can see here,
+how much is required,
+for not just the voltage conversion,
+but even these extra
+connectors that you need
+for things like, you know, hard drives.
+But, Intel says that from
+the boards that they've seen,
+this is still achievable
+for micro ATX boards.
+Now it'll add some costs
+on the motherboard side,
+but you should end up saving some costs
+on the power supply side,
+and it should end up being
+about a wash for the consumer.
+So, it works,
+now what?
+For most people, nothing.
+At the moment,
+this standard is poised
+to play a much bigger role
+in system integrated machines,
+that are targeting government,
+or other institutions that
+have efficiency targets to hit,
+while the 24 Pins standard,
+still makes up for its inefficiency,
+with the convenience of forward
+and backwards compatibility
+for enthusiasts.
+In the longterm though, who knows?
+It might end up being big success
+like the EPS eight pin CPU connector,
+that was ultimately adopted by AMD
+as processor power consumption
+exploded in the early knots,
+or it might be a crushing
+failure like BTX,
+which incidentally was
+also an Intel standard
+that started out as a
+system integrator only play.
+Speaking of play,
+(drumbeat rolling)
+play me off to the, whatever, sponsor.
+Thanks to Squarespace for
+sponsoring today's video.
+You may have heard of Squarespace,
+it's the easy way to make
+a website in minutes.
+Squarespace is a leader in website design,
+and they're all in one platform,
+allows you to do everything.
+From designing your website,
+to creating copy, uploading rich media
+and you can even buy
+domains through Squarespace,
+and create email campaigns.
+It can do all kinds of stuff now,
+compared to when we first started
+with our Squarespace sponsorships,
+they have so much functionality.
+You can make any website.
+From a personal portfolio,
+to a resume, to fan fiction,
+or even shopping.
+They've got analytics tools,
+to help you track how
+your website is doing
+and find all the weak areas
+to make sure you've got
+to stay stream of traffic.
+And, it's super easy to use.
+Both our Linus Media Group
+and LTX EXFIL websites,
+were built quickly using Squarespace.
+And if you ever do get
+stuck making a website,
+they've got a 24/7 support team
+that's ready to help you out.
+So go to squarespace.com/LTT
+for a free trial,
+and when you're ready to launch,
+you can get 10% off today.
+If you guys enjoy these kinds
+of tech, you're deep dives,
+and you're looking for
+something else to watch,
+maybe check out our new
+one-X server rollout.
+We collabed with Wendell on that one.
+And it goes into sort of why an SSD
+can be too fast for your computer,
+and actually cause all kinds of stability
+and data corruption issues.
+Oh, I never mentioned LTTstore.com,
+go check that out too.

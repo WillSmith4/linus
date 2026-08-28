@@ -1,0 +1,616 @@
+--- Video Title: Can We Fix It? - Server Upgrade Vlog 2019 Pt 2 ---
+--- Video ID: C7CBOVB4o44 ---
+--- Language: en ---
+wait what it works
+check it out google
+track trips
+what do you think he changed can you
+hear anything from him
+speed test is good okay let's pretend
+like it's not
+working it's still not working
+okay
+just kidding it works
+all i did was unplug it and replug it
+that's weird
+so
+what would not work right now
+well wi-fi doesn't work what else does
+not work guest wifi i mean guest wi-fi
+should work so here's a question for you
+guys do you want to go for like another
+two hours and possibly be done that's
+what i would say
+we can get dinner
+[Music]
+dinner okay
+game plan time it's game plan time i got
+my lovely assistant here's a pencil i
+would use a pencil no okay so stuff to
+do what is okay what's not working do we
+know wi-fi is working no idea guest
+wi-fi guest wi-fi fix vlans set up
+monitoring for network devices and
+servers um right isn't this episode
+brought to you by pulseway pulseway is a
+real-time remote monitoring and
+management software that allows you to
+manage and monitor from one app
+compatible machines that run windows mac
+os or linux you can get access to
+real-time status reports system
+resources logged in users network
+performance windows updates and more and
+you can fix problems on the go by
+sending commands from any mobile device
+we gotta install that replacement part
+in the ups where is that uh yeah about
+that what they didn't respond to me i
+thought you said it was out here
+yesterday when i asked you about it what
+no you didn't you didn't ask me at all
+i think the footage we'll find that i in
+fact did
+[Music]
+i contacted eaton yeah um it was the u.s
+department so they were like oh well you
+need to talk to the canadian department
+contacted them radio silence okay well
+we need to just get it from the u.s guys
+then just provide them a u.s address u.s
+card whatever it takes we just need to
+whatever
+well then call him back again don't tell
+him you're in canada that's like what
+we're doing this weekend well i mean the
+module's easy to replace
+pass through 10 gigabit steam cache we
+need to get the dumping ground set up to
+delete files older than 100 days is the
+mac mini done it's going up today
+okay yeah we're using a mac mini for
+wiping sd cards we're not just wiping
+the sd cards we also need the 10 gig
+connectivity in order to okay all right
+i'm going to start by installing servers
+because i think we're kind of at that
+stage now okay here i'm going to get a
+colored sharpie not to write on linus so
+uh i can just put this on your desk
+right
+no is that not a thing no brandon
+already said this is fine we just have
+another monitor here so that can be a
+problem if i just
+that wasn't me david why do you drop
+that so from time to time we have issues
+with the ingest softwares that are
+available on pc or there are human
+errors that come in and interrupt our
+backups so a lot of more reputable i
+don't know if they're better we haven't
+tried them yet but a lot of ingest
+solutions are available for mac because
+a lot of productions use mac we're also
+going to experiment with using a
+dedicated station as our wiping station
+for cards in addition to transferring
+the data wherever it's supposed to go
+you will also take your card out and
+anytime it's time to wipe a card you
+must do it in the dedicated wiping
+station including a full copy that way
+in the event that the initial ingest
+didn't work theoretically there should
+be at least two copies of the file
+somewhere
+so that's why we're doing this
+here's the thing i've plugged in all the
+ethernet cables from the patch panel so
+these are all the ones where like i know
+what they are but a lot of this stuff
+that's just hanging into the room is not
+labeled this is not even terminated oh
+god
+my boy mickey mouse he's a good guy
+really weird cable don't know why people
+use it i guess it's for things that need
+to be small wow this is actually way too
+long
+hey linus yeah do you have a do you have
+an eta on uh when we're gonna have the
+servers back up why
+oh my god we have to upload today's
+video don't we yeah oh my god
+oh
+damn it you guys
+kind of got other stuff to do
+one thing i'm pleased about though is
+that i get to move wanik
+to be oriented correctly
+above
+ruskin
+[Music]
+that's fine i got this
+no i got this
+lifter
+it's a common task in many workplaces
+yet many employers may not be aware of
+how to reduce the risk associated with
+lifting bending
+while lifting can result in back pain
+back injuries are painful and can be
+debilitating
+[Applause]
+not gonna lie i grabbed this monitor
+looked at the back of it and was like
+that's displayport it wasn't displayport
+it was hdmi so i went and grabbed a
+type-c to hdmi adapter but there's just
+hdmi on the back of the mac mini you
+know why am i doing all this work i
+don't know i should just give up i'm
+gonna go get a keyboard now so far i am
+not getting a signal out of it
+it should at least know that it's
+plugged in unless it just came oh my god
+okay and that is why you do screw in vga
+shut up anthony i want to see z drive
+show me z drive show me there it is oh
+god it's full you can't even ingest to
+this
+so i needed a keyboard right i'm like
+yeah let's get some nice logitech
+goodness
+you know when you're clicky clacking
+this is not a logitech keyboard what is
+that doing in there this is a cooler
+master keyboard so connected to the
+guest wi-fi we've got no no ip no
+internet no nothing so right now it's
+not working let's see if we can figure
+out the easier way to do guest wi-fi
+handling heavy loads
+repeating the same motions can also
+increase the risk of injury
+i made a screen protector well it's not
+really a screen protector it's more like
+a case
+for the mac mini with painters tape this
+is very nice artisanal
+painters tape definitely not from home
+depot
+so the goal of this is that i can
+put that on top of there well bam she's
+done
+i got a little excited okay
+maybe you are a mac os guy
+wow
+hey look we got a pulse away
+notification
+says that wanik server is back online
+yeah neat huh yeah so now we just need
+to install it on all the servers yes
+all right here is very fine yeah yeah
+so much hair for me
+i need a haircut that's why
+jake
+can you find something useful to do you
+made a list i'm waiting for you you made
+a list go check it twice i can put this
+in on my own oh my gosh um change all
+default passwords i don't know how what
+passwords need to be changed i don't
+know any of the ips and stuff
+you could ask
+hey what's the eyepiece just stop
+yanking it i like yanking things okay
+here just
+he david is uncomfortable did you hear
+that
+that's a shame
+this is awful yeah you are pretty
+awesome who installed this a company you
+probably paid thousands of dollars to
+can you imagine like the way they must
+have to have those kinds of
+conversations on like a porn set like
+hey if you could just like you know jam
+your knee over there then we'll be able
+to you know see the you know the action
+better uh so today's video apparently it
+needs to be reposted to youtube but it
+is not currently on the server because
+it's been pushed back a lot so it's on
+the vault oh god so when does this have
+to go up noon what time is it uh 11 42
+oh my god okay well then we need to get
+the vault back up don't we since when
+are they are you sure it's on the vault
+i don't know why don't we look at wanak
+look i don't know can i just have the
+transcode server oh where's the nail i'm
+gonna put this hold on i need the nail
+the what nailed it
+that looks dangerous as heck
+it should be fine
+just get it in it's not going here stick
+it in the hole oh and then we just push
+it in and it does this thing
+maybe
+no no it's stuck on that okay
+okay you're pushing me back yeah can you
+change the angle a little bit like yeah
+that way yeah there we go okay now try
+just ram it in there until it goes until
+she shoots i love it hey linus
+you uh disconnected the wi-fi
+like the whole like now yeah like i
+don't have access to the network let
+alone the internet like and it just went
+down now like around the time you got
+this back up what the hell
+here i'll plug it into 21. okay so this
+is working all right so there's a little
+trick to booting the vault
+when booting press escape then after 90
+second timeout control d immediately you
+have to do that because there's kind of
+a glitch
+if you have 60 drives in it it like
+times out while it's trying to detect
+them all and then the os fails to boot
+are you excited to install pulse way on
+this they have a center west client yeah
+oh cool regular linux
+is pretty bare bones just in case you
+wanted all your packages to be out of
+date hit up centos i need to get access
+to that neck air switch it's not coming
+up i've removed the vlans
+that shouldn't have caused any problems
+but it did
+so you have to plug into it directly
+yeah i think so okay
+okay so here's the thing the discs are
+showing up but the the screen on the
+front says okay
+0 out of 32 0 out of 28. isn't it
+supposed to say 32 out of 32 all we did
+was reboot it and redo our entire
+network that's more than it showed
+before yeah it's like 4 out of 10
+working wait hold up hold up just give
+it a sec why is this empty
+what the you're the man brad
+okay guys
+you man steve help you guys you man
+steve you're the man so steve
+you're the man
+we need a poe injector which i think is
+past jake here
+just actually where do we keep the poe
+injectors i don't know
+there's probably a like a box of them
+somewhere ha ha what you found one yeah
+oh nice no that thing's not gonna have
+one you ain't the man linus so remember
+that stupid network stupid video
+monitoring proprietary stupid box it's
+not a standard one you i can't even
+screw it into the rack so it's just
+gonna like
+sit here i guess
+but now this switch is not working we
+factory reset it we can't manage it with
+the cloud where is the cloud key oh the
+cloud key's down here
+this isn't even lit
+no wonder he can't access the cloud key
+the good news though the vault
+and the transcode machine are 10 out of
+10 working right now small victories
+so we have the factory reset again
+this time we reset the cloud key as well
+uh so
+what is the default path oh
+what
+okay so installing pulseway is actually
+really really damn easy you go to their
+website you click downloads we're on
+windows so we're gonna take the windows
+64-bit it's gonna download we're gonna
+click on it and bam it's gonna install
+look at that bam i needed like five more
+clicks than i said but there you go well
+bam
+did it work all those those camera
+movements i go crazy because she look
+like a flower and she sting like a bee
+shaban
+one hour and 45 minutes that up time
+minty bud well i mean that was on
+purpose that water cooled server yeah
+that's pretty dank temperatures
+heck yeah brother wait we can chat with
+the person
+hold up what
+sup
+bro
+so we can run it in vms as well then
+yeah we could know if a particular vm
+goes down okay so we need to get then we
+need to get albion in here and get all
+of our vm's pulse weight up oh we need
+to do the 10 gigabit so do we have the
+cards already theoretically there's
+okay let's figure that out okay so
+here's what we're gonna do we're gonna
+just lift it up a bit and then just kick
+the card out rather than trying to like
+like bring it down okay
+i don't think that was necessarily any
+easier but sure that's how did i pick
+this side i don't know so this has so
+many hard drives
+i was like shoddy shoddy that yeah go
+for it can you imagine we dropped this
+out oh oh yeah oh yeah put it in there
+oh stick it in
+it's so tight oh my gosh hold on hold on
+this dongle is in my way here
+we're gonna yeah we're gonna wait just
+wait uh that seems to be in go for it oh
+yeah you thick girl boy whatever she is
+he is i don't know whatever it's a big
+server
+it was hard and then it was easy this
+one's special this one's deeper than all
+the other servers
+was i wrong when i said she's a thick
+girl no
+we didn't cheap out on the thickness
+it's so slow why do i pay you am i
+missing one of the cables for this one i
+don't know
+okay so we're back on the bare metal
+export i'm going to set up a couple
+notifications here so we know what's
+going on with this thing yeah it'd be
+good to know if adobe media encoder is
+closed can we do that if it's closed
+whoa oh that's all priority elevated but
+it might go not responding while it's
+encoding yeah all right sure let's do
+critical why not yeah can we here maybe
+is this done can i just close this
+it's not doing anything right you would
+know right
+david paul's way critical adobe media
+encoder stopped on computer bm export it
+works oh really that's awesome yeah
+let's see what other servers we can put
+this on if there's any oh we can put it
+on clover uh choose your keyboard layout
+it says reset your pc or see advanced
+options uh
+uh
+uh
+i'm just gonna click turn off your pc it
+was in startup recovery mode oh really
+here i'm gonna try to turn it on again
+this is the backup one right yeah okay
+so silver has nothing important on it
+except everything pulse way
+monitors our servers
+so we know if they die
+because that's unfortunate when that
+happens
+okay so obviously the install of pulse
+away on linux is a little bit different
+so that's gonna vary between you know
+ubuntu or centos or whatever you're
+gonna have to change how you go with the
+initial install but that's on their
+website that's easy to do once we do
+have it installed though we just wanna
+go into etc pulse way cd etc pulse way
+now that we're in there we can see that
+there's a sample config file so all you
+have to do is copy the sample config
+file remove the sample bit and then now
+you can edit the config and enter all
+your information so once we enter our
+username and password it's obviously
+going to encrypt the password and then
+inside this config file you can go ahead
+and enable all the things like we did on
+windows just in a text file instead of a
+gui this isn't a great example of how
+easy pulse wasn't to install because
+slackware which is what unraid runs on
+and what our server here runs on is a
+little more complicated than most linux
+distros most of the time on linux is
+really easy you go that config file you
+start the service and you're done so
+this is a bad example anyways it's
+working now you can see start pulse way
+damon
+so i figured out why clover's not
+booting it looks like the cmos battery
+is dead to give you some idea how
+pantone head ridiculous super micro's
+bios crap can be sometimes i had to take
+pictures of all the configuration pages
+on this stupid thing because like s sata
+versus sata and which one is is which is
+actually different from one of our super
+micro machines to another so i just need
+to make sure that these all
+match
+so stupid
+because we factor reset the cloud key
+yeah we no longer have ownership of uh
+the aps
+so we need to adopt them do you know the
+password for those no as far as i know
+we never had one
+let's just let's just
+blow up everything yeah blow it up
+is there even space in there yeah i
+don't what does s say don't think like
+google s sata it's just gonna be like
+did you mean sata no it's just a super
+micro thing it just means the non
+chipset controlled say the controller
+yeah except that sometimes it
+doesn't do you like pina coladas
+you don't drink do you like pina coladas
+they're all right mojitos
+uh better than pina coladas i just
+really really want to go home whoa hold
+on a second there why are those
+configured to be non-raid disks did we
+lose our raid setting what the
+okay so now that we've added a 10 gig
+card to the steam cache and it actually
+shows up you can see in here we got
+wired connection one which is our
+regular virtualized network adapter and
+then we have the pass through a quantity
+a 10 gigabit which is awesome now we
+actually have to set the ips
+apparently i can't have ipv4 disabled
+that doesn't make sense
+hopefully potentially
+theoretically it should just start back
+up
+and we'll be using our 10 gig nick
+okay it looks like this might have not
+worked so that's cool i never got a
+different ip maybe
+what is the problem
+why can't i connect
+i blame you david
+yeah
+so i've hold the last of the extra
+cables out of this room
+and i am pretty much ready to just
+oh i guess
+there's never mind hold on
+jake is still working on the steam cache
+over there maybe he has an update for us
+maybe we can do a test on it i have no
+update everything's
+i'm going to my desktop
+[Music]
+well i mean we're doing it stupid but
+like at the same time
+there's nothing preventing anything from
+working at this point like it's all just
+one big network nothing is segregated
+everything should be communicating but
+it's not
+i don't know what to tell you that
+switch only has a single connection to
+the dell switch that's it what about for
+the netgear it doesn't have a connection
+to the netgear switch everything goes
+through the dell did we set the subnet
+on this properly i don't think we did
+possible that we didn't i bet you that's
+what it is that's if anything i've
+learned in the last three years it's
+almost always user error
+so was it user error that you came to be
+wow jesus christ
+yourself
+hell yeah it's not set oh my god if this
+works again dude do you know how many
+points i am above you right now like
+holy sh so it was the subnet thing
+yeah so how many other devices on our
+network are going to be worked like that
+like what about the did we change the
+access points are all the switches
+updated with this new subnet
+yes are there any um vms that aren't
+updated
+oh yeah like all of them well yeah so we
+should probably get on that
+other than this one okay so what we have
+left to do we got to fix the cameras
+that's in progress they're going to do
+that fix the key cards they're going to
+do that but i'm going to go fix some
+subnets on things
+which is super boring so you probably
+won't see me doing that
+what
+what what is it i'm saying i'm gonna go
+do this but it's gonna be super boring
+so we're probably not gonna film it oh
+oh sh did you just poe your computer i
+think so
+that's hilarious you know that's not
+like actually funny right it's like kind
+of fun it's like actually being not
+funny
+like if we just destroyed a laptop
+that's worth like over a thousand
+dollars it's not funny why are you
+laughing it's kind of funny no it's
+actually not i remember these being kind
+of unintuitive to figure out but i've
+never heard of them frying something can
+we plug the amazi injector can we plug
+it into the switch like in a non-poe
+port like in the nectar switch or
+something
+sure okay
+so plugging into the camera directly
+okay okay we're in so okay so now what
+okay so what i can do is make sure that
+it's on the right network now we can try
+plugging it back in and see if that
+works fine hold on router gateway that's
+not right
+well i mean that's what the other ones
+were set too too okay so move it over
+so here's our ghetto solution to
+poe inject connect to the camera
+anyway we shouldn't have to do that
+it's plugged into a poe switch we just i
+don't
+okay so you replugged it into the uh
+yeah
+okay so let's hit it again yeah and it's
+working it's up okay so what we just
+need to do that one at a time for all
+the remaining ones
+what a pain in the ass
+okay well
+it's not perfect
+but
+all the servers are back up and running
+performance looks fine
+the steam cache is working which it
+wasn't before
+we have enough 10 gig ports for everyone
+upstairs
+and we finally have monitoring running
+on our servers
+so it's not a total loss it's just
+really not as much as we wanted to
+accomplish
+but at 6 30 on sunday
+like we can't be tearing things apart
+now and have things not be at least sort
+of functional and people come in in the
+morning so we just got to clean up and
+uh
+try to go to sleep tonight without just
+like having
+visions of ip addresses
+hammering our brains

@@ -1,0 +1,289 @@
+--- Video Title: It’s Time to Commit to Linux…But which one? ---
+--- Video ID: qZ7OjpjGVGs ---
+--- Language: en ---
+Do you, Joe Gamer, take Linux to be your
+lawfully wedded operating system to have
+[music] and to have
+>> I object! She's no operating SYSTEM,
+SHE'S A KERNEL!
+>> [screaming]
+>> YEAH, THAT'S ME.
+>> OKAY, but jokes aside, there is a common
+misconception that Linux is an operating
+system when in truth, it's just one part
+of a modern desktop operating system.
+Specifically, it is [music] the kernel.
+The kernel is an important part. It's
+responsible for managing resources and
+communication between the operating
+system and [music] your physical
+hardware, but you are going to need
+other key components. Thankfully, you
+don't need to worry about that though.
+Some fine gentleman or lady, probably
+with a severe caffeine dependency,
+already found everything you need, made
+sure it works together, and then bundled
+it for convenient distribution. Hence,
+why we call Linux operating systems
+>> [music]
+>> distributions or distros for short.
+>> Distros, plural you say?
+>> I do. The beauty of open source is that
+anyone with an idea is welcome to create
+their own flavor of Linux that they feel
+is best, which has resulted in a lot of
+choice for users. Some distributions
+prioritize cutting-edge features and
+performance, while others prefer to
+prioritize stability. Some of them aim
+to be intuitive for PC or Mac refugees,
+while others seek to create something
+entirely new. Some are focused on what
+works best for developers, while others
+are laser focused on gamers, which is
+all great, but it can create a bit of
+choice paralysis, especially for new
+users. I mean, unless you're willing to
+test drive every distro, how can you
+know which one is the best? Well,
+conveniently, most Linux distributions
+support live booting, a way [music] to
+try before you buy, running them
+directly off of a piece of removable
+media like a USB thumb drive. We
+strongly recommend doing so, but if
+you're just a gamer who just wants to
+press start on your games and press
+play. That's still a fair bit of hassle.
+So, if you don't feel like doing that,
+we did the work for you benchmarking
+many of the most popular gaming
+distributions to see just how much
+performance you can expect to gain from
+cutting-edge configurations, or in some
+cases, how much you might expect to lose
+from more conservative choices.
+>> [music]
+>> One thing you won't lose out on, should
+you decide to watch on, is this segway
+to our sponsor, WhisperFlow. It's
+voice-to-text that works in every app on
+every device. Wherever you can type,
+WhisperFlow works. All you have to do is
+yap, and WhisperFlow will format
+everything into a clean and sendable
+message. Learn more at the link below.
+For our test, we settled on chimeraOS,
+Nobara Linux Bazzite, Pop!_OS, Garuda,
+and Pico OS.
+Yes, yes, I can already hear you typing,
+"What about what about X?" But, between
+picking these and testing them, the
+popular list changed, and by the time
+you're watching this, I'm sure it will
+have changed yet again. [music]
+LTT Store is like this, too. Yesterday,
+there was no True Spec cables in stock,
+and now they're super popular and flying
+off the shelves. Get yours today,
+lttstore.com. Anyway,
+>> [music]
+>> the exact distros are not the point
+here, but instead, we want to educate
+newcomers about distros in general to
+hopefully remove some of that decision
+paralysis that often occurs. With that
+in mind, then, here's a convenient
+little table that outlines some of the
+key differences between our selected
+flavors, or should I say, subflavors.
+All six of these distros are derived
+from one or another of the big distros
+>> [music]
+>> that each come with their own pros and
+cons. But, the main one, from a general
+gamer's perspective, has got to be
+third-party app support. Some app
+developers might only officially supply
+a .deb installation package. That's
+going to work really well on Ubuntu or
+Debian, which are closely related. Other
+developers might opt for RPM files,
+which Fedora can use out of the box.
+None of this is going to be a
+deal-breaker. It just might be a little
+bit more work to get your favorite
+applications working. As for your
+desktop environment, this dictates how
+the OS looks and [music] feels. Most use
+some version of KDE Plasma, which
+personally I quite [music] like. It
+feels very familiar to Windows users,
+while also bringing along some nice
+common sense improvements.
+>> [music]
+>> The key things to watch out for then, in
+terms of performance, are the kernel
+version and the Mesa version. Newer
+kernels will bring better support for
+modern hardware and often better
+performance. While older kernels can
+offer the stability and security that
+only comes with long-term validation out
+in the field. As for Mesa, it provides
+the Vulcan drivers that your graphics
+card uses. So, if you're running Windows
+games, Proton, which you might have
+heard of before, translates DirectX
+calls into Vulcan and Mesa takes those
+calls and turns them into work the GPU
+can actually execute. Basically, the
+newer your Mesa, the faster and smoother
+you can run Windows-native games on your
+Linux machine. But, how much difference
+is there then? To find out, we put
+together a test bench with a Sapphire
+Radeon 9600 XT and normalized on the
+same major version of Mesa, then ran
+four different games that each use very
+different game engines.
+All of them are well-supported titles
+with a gold or better rating on
+ProtonDB.
+Starting with Cyberpunk, none of our
+distributions aren't pacing each other
+and the RX 9600 XT is performing about
+like we'd expect based on similar
+testing that the Labs team ran in the
+past.
+Black Myth Wukong yields a similar
+result with everybody neck and neck,
+except Garuda, who inexplicably managed
+a measurable lead in the 1% lows. And
+you might think, "Sure, that's only a
+four-frame difference." But, that's 17%
+more. And this is especially surprising
+given that in our first round of testing
+for this video, we actually found that
+Garuda lagged behind other popular
+distros.
+More on that later. Moving on to Doom:
+the Dark Ages. Once again, everyone's
+performing the same, but then in Forza
+Horizon 5, things get weird. The
+averages are very consistent from one
+distro to the next and from one run to
+the next, but we observed wild variance
+in the 1% lows. This was the case across
+all distros. [music]
+So, here's the results, but it's worth
+noting that from one reboot to the next,
+we saw these positions change more than
+the rule book for real F1 changes. To be
+clear, I don't think this is going to be
+a long-term problem and I expect Linux
+gaming to continue improving at a
+remarkable pace. It's just a great
+reminder that you want to always keep
+applying your updates. Even during the
+creation of this video, we encountered a
+great example of why that's so
+important. In Lab's first round of
+testing in April, they normalized on the
+25.0 major version of Mesa and Garuda
+was underperforming across the board.
+This was pretty confusing, so to
+diagnose it, we reinstalled the system
+using the XFCE only to get the same
+result again with both. After some more
+digging then, we found that the super
+customized and heavy desktop environment
+was impacting performance.
+>> [music]
+>> We modified our Garuda installation then
+to use the Casio S kernel and XFCE
+desktop environment and all of a sudden
+the performance matched our other
+distros when using the same Mesa
+version. Now, we fast forward just a few
+weeks and many updates and Garuda is not
+only performing alongside the other
+distros, but we found one case where it
+was even faster, which goes to show
+guys, the kernel, drivers, Proton, all
+of it is getting constantly and you
+should let those updates roll. So, with
+that in mind then, we're ready for our
+recommendations and
+surprise,
+they're going to be Casio S and Basalt.
+With that said, this isn't down to
+performance and the others are all worth
+trying for gamers to see if you like
+some of their creature comforts. Maybe
+use a live boot drive like I suggested
+before. Uh, with one exception actually,
+we're not going [music] to recommend
+Garuda. While its performance is on par,
+we found that it's out-of-the-box
+configuration of the Zen kernel and
+Dragonized desktop environment could
+impact performance before, and while
+this can be rectified with Garuda,
+allowing kernel and desktop environment
+swapping without even arcane shell
+commands, it's still not the most
+beginner-friendly solution compared to
+some of the more turn-key distros that
+we highlighted today. By the way,
+something this video skims over is the
+installation and day-to-day experience
+aspect for these distros. And for that,
+I'd strongly recommend heading over to
+lttlabs.com
+to read the companion [music] article.
+I'd also recommend checking out the
+segway.
+To our sponsor,
+>> WhisperFlow. Do you think it took more
+time to write this script or read it?
+Obviously, reading it, right? Because
+talking is just faster than typing.
+WhisperFlow is a voice-to-text tool that
+works with all your devices and just
+about any platform you can think of.
+That can be the usual messaging apps
+like iMessage, Messenger, Gmail, or it
+can take on longer, more daunting
+strings of text. See, while writing
+scripts, notes, or punching something
+into ChatGPT. One of the cooler things
+WhisperFlow does is it can actually
+recognize the workspace you're using.
+So, if you need to send a message to
+someone using Slack, it can actually
+spell less common names accurately. And
+on top of that, it will build its own
+custom dictionary. So, if you work on,
+say, the business team at LMG and you're
+writing the script, it can learn that
+WhisperFlow is spelled w i s p r and
+learns there's no h in there. Unlike
+standard native dictation, WhisperFlow
+isn't just faster, but you're going to
+see increased accuracy, especially in
+those longer notes and messages. Just
+talk like you always do, and WhisperFlow
+does the rest. Speed up any talk in your
+life by switching to talking with
+WhisperFlow and get 1 month of
+WhisperFlow Pro for free with our link
+below.
+>> If you guys enjoyed this video, maybe
+check out our recent 30-day Linux
+Challenge. I don't want to spoil too
+much about it, but uh
+more than one of the Linux challengers
+>> [music]
+>> ended up staying on it.

@@ -1,0 +1,5322 @@
+--- Video Title: ULTIMATE RGB PC Tech Support Challenge!! ---
+--- Video ID: zmyenrDrDC8 ---
+--- Language: en ---
+welcome ladies and gentlemen to the tech
+support challenge rgb edition i am
+extremely excited to be bringing this to
+you today sponsored by intel with the
+help of several of our tech youtuber
+community members so co-hosting the
+stream with me today is the one the only
+dmitry
+from hardware canucks ah dimitri
+what an intro i love it
+yeah exactly oh man we're gonna get the
+timing we're gonna we're gonna work on
+getting the timing right he's in like
+bulgaria or something like that so
+there we go that's right
+not something like that you got it right
+but we're doing our best with it and our
+contestants today who will be competing
+to see who can troubleshoot their rgb
+gaming system not just the fastest but
+also the best
+the one and only christopher yee
+and the one and only toasty bros well
+it's not really
+one and only there's two of them it's
+jack and matt versus chris and you might
+say to yourself gee linus that doesn't
+make a whole lot of sense two versus one
+that's not really fair
+except for one thing oh they apparently
+can't hear dimitri guys
+please fix it please fix it oh no
+we have got
+a solution to that problem the toasty
+bros will be going at this tag team
+style so it's only one versus one at a
+time they will definitely be able to
+apply two brains to our challenge today
+so i want to run through the rules real
+quick here for you guys first of all we
+learned our lesson last time when it was
+steve from gamersnexus versus jay's two
+cents we will not be allowing bios or
+cmos clearing on the motherboards if
+there are issues with the configuration
+you are going to have to solve them also
+you may only use computer hardware that
+we have provided for the competition
+within the care package uh and my
+contestants can hear me right now right
+i certainly hope so within your care
+package you will have all of the they
+what they can't hear us right now why
+not
+we haven't brought them in yet can you
+bring them in please
+all right
+time to run through the competition
+rules with you guys are you ready
+great i noticed that in the pre-stream
+you guys kind of like got started there
+so you've gone back to not having
+started yet correct
+i i've yeah
+rule number one don't touch the computer
+until the judges say it's okay to touch
+the computer
+rule number two
+no bios resets or clearing cmos if you
+guys watched the last competition you'll
+have been aware that steve found a bit
+of a shortcut to some of our bios
+configuration sabotage by simply
+resetting it if you do that you can
+still complete the competition but there
+will be a large penalty and i'll say
+this much it's not
+worth it
+next rule you may only use the hardware
+that we have provided to you for the
+competition if you need to fix or change
+out parts have provided all the spares
+that you may
+or may not need so just because we
+provided a spare doesn't mean that you
+actually need it
+i mean i hope this goes without saying
+no stream peeking you
+guys no stream peaking at all
+dimitri dimitri would you ever stream
+peak
+never of course not so our contestants
+aren't allowed to either we have to all
+hold ourselves to the same standard as
+dimitri
+furthermore but you can access the
+internet to help identify and search for
+your problems so just be smart about
+that
+but you may be also required to download
+some assets
+programs and et cetera during the
+competition so having an internet
+connection
+uh uh is uh quite required for this
+challenge yep but what if they need some
+help dimitri what can we do
+well we got three tech tips i mean you
+got the the only tech
+guy right here so we have three tech
+tips available uh from both uh linus and
+myself so you can ask for a hint or if
+the hosts ask you to give will count
+that one
+of your tech tips out of the three so
+keep that in mind all right i'm gonna
+let you guys get started now but keep
+your ears peeled because we're gonna be
+running through what exactly your
+objectives are today and a three two one
+go
+oh all right make sure that that tiny
+delay there was awesome this is so good
+so here are the goals goal number one
+it's worth five points
+do not exceed a maximum cpu temperature
+of 55 degrees while running the blender
+tests bmw 27 classroom and fishy cat in
+succession
+i pretty much guarantee you the
+computers will not
+can you cut them i pretty much guarantee
+you the computers will not hit this mark
+out of the box
+what's goal number two dimitri you have
+to achieve uh each computer specified
+minimum score in nugent super with the
+default four key optimized settings so
+there's two scores for toasty bros pc
+and the christopher's pc so it's good
+that they have those uh scores on hand
+that way they can they can see if
+something is wrong with the pc after
+they run this benchmark in particular
+now guys you might look at these scores
+and think uh gee
+it's kind of weird that toasty bros has
+to hit a higher score well there are
+slight differences between one piece of
+hardware and another even within the
+same
+product lineup and model so we actually
+made sure to test exactly the
+configurations that we sent to them so
+we know how are they how they're
+supposed to perform
+if they are working correctly
+goal number three is to
+configure and create a cohesive theme
+utilizing the rgb capable components in
+the case and the else led screen on the
+case itself
+watch it really excited to see that me
+too
+watch out though because a variety of
+rgb software is available to you already
+on the computer so you shouldn't need to
+download anything
+but
+there will be a penalty for installing
+unnecessary rgb software
+finally
+goal number four dmitri what do we got
+so we gotta install the rtx quake 2 demo
+uh on the two and a half inch ssd that
+is in the system and get the second
+checkpoint get to the second checkpoint
+section on the medium settings or if
+you're using on the nightmare settings
+for some bonus points and if you have
+some crazy fps skill now you have to get
+to the second checkpoint uh there's a
+hatch that you drop into and it
+initiates a loading screen so that is
+the goal number four with the rtx quake
+2 demo
+all right the only other bonus points
+available are if you are the first to
+finish
+you get three bonus points
+and you get uh three additional points
+if you change the difficulty to
+nightmare if you dare in that quake demo
+you could run it on medium
+but nightmare will get you those three
+extra points all right so
+chase drop me in with just dimitri so we
+can deliberate for a second here
+what do you think is going to be the
+most challenging part of this
+troubleshooting competition
+we gotta troubleshoot our own stuff
+it all fits within the theme
+of the competition
+i think by far the hardest part is gonna
+be the rgb i mean just to give the
+audience some idea of what these guys
+are up against there's about
+about 15 to 20 problems with the systems
+things like case fans being plugged into
+the incorrect controller modules a pull
+pull configuration on the fans things
+like that but i expect them to get all
+that stuff especially if they did their
+homework and they watched the last texas
+challenge
+where they could run into real trouble
+though is
+rgb i mean frankly you've done rgb
+builds before yeah like i can tell just
+from the look on your face
+rgb between the hardware and the cables
+all over the place and the software it's
+a nightmare
+oh my god it's
+it's such a nightmare especially because
+what you've done for this challenge it
+has been very cleverly to introduce as
+many brands into the equation as
+possible because each brand has their
+own software and sometimes hardware
+works with different software
+configurations but in this instance
+there's just so many brands into which
+you have to download their own specific
+rgb suite and play around with that and
+so i'm curious to see how they approach
+this uh sort of software equation and if
+they can actually figure out
+to to get everything working correctly
+because sometimes
+rgb man it doesn't play out as you as
+you want it to my gosh no i've got a
+weird issue with uh my kids pc actually
+where corsair i think supports a maximum
+of six strips or fans off of a single
+port
+and then the uh the sixth one only
+illuminates like a third of the way
+across and i was like oh i must just
+have a defective strip or something like
+that so i switched it with the fifth one
+and that didn't fix it and i was just
+like
+what oh man
+no idea what's going on
+um yeah plus plus in the software you
+have to select a particular product into
+which the the items are plugged into the
+like the port on the the hub for example
+so if you don't set that correctly the
+rgb controller doesn't know what is
+plugged into it so you could have so
+many issues not realizing that you just
+have to select a proper item in the drop
+down menu you know
+all right so let's talk through the
+systems that these guys are
+troubleshooting it looks like chris
+has gone for i actually i didn't have
+his feed for a little bit there has he
+already figured out the thermal compound
+issue
+i think he's working on it seems to be
+working on it so one of the problems is
+they're not going to be able to hit
+those target cpu temps if they do not
+reapply their thermal paste so chris is
+at least it looks like he's trying to
+pull off his cpu cooler and matt from
+the toasty bros
+is already pulling out his power supply
+box ooh interesting
+now he would have yeah go ahead
+i was just going to say that looking at
+the
+them trying to
+that get get that initial understanding
+of the system is
+just like so painful because of all the
+cables that are related to the rgb but
+it also seems like
+none of them are approaching it from
+you know what what jay and steve did of
+like trying to go from bare bones of
+like deconstruct the system and figuring
+out what's happening from ground zero
+whereas here both of them i feel like
+are stuck in that
+cabling mess that they have to go around
+in order to like reach components and
+figure out if there's
+a slot or something to do with the cpu
+it's kind of overwhelming because it's
+one thing to be trying to troubleshoot
+something it's another to be trying to
+troubleshoot something with a time limit
+and it's quite another when you don't
+have easy access to what you're trying
+to do and if i was them
+in an rgb system i would actually be
+more afraid to just
+unplug everything and start over because
+going back and trying to like
+trace all those cables back to where
+they originate
+it's like it's a daunting task oh
+interesting christopher
+is popping all of his memory modules
+right now so
+something that you can't tell just by
+looking at this is we are only running
+to my knowledge uh we are only running
+um
+brand and lighting kit are installed
+yeah we're only actually running two
+memory modules and two of them are just
+like lighting blanks so the memory is
+running in single channel mode but that
+would only be obvious if they pull out
+all the sticks and see which ones are
+real sticks and which ones are just
+lighting at least that is in my
+troubleshooting list chase but those
+look like corsair memory modules and i
+don't believe corsair has blanks
+oh never mind apparently corsair does
+have lighting blanks so ho ho he's
+checking he's checking but look
+christopher has all them out and he's uh
+i think he has found the two blanks and
+he or at least he's repopulating the one
+that he thinks is the real memory back
+into the motherboard
+but
+you wow i'm surprised at how quickly i
+didn't even know there were blanks to be
+honest is interesting this is awesome
+uh chase can you patch us through to
+christopher i'd like to talk to him
+about what he's doing right now oh wait
+he's populating them all
+christopher can you tell us what you're
+working on right now you just popped all
+your memory out and you're putting it
+back in what's the deal with that
+i'm just very scared so i know that this
+is supposed to be
+like
+some enthusiasts put it together and
+then potentially you know it's a mistake
+that they made
+but uh
+since i know that you guys are the one
+that messed with it i'm like hyper
+paranoid i'm thinking you like put tape
+underneath the ram sticks or something
+oh okay so when you were going through
+the ram um
+you were just like you were just
+checking for tape and stuff like that
+i know that's not a normal thing to
+check for but i was also just checking
+to see if there was anything fishy going
+on i don't sure think i saw something
+but if i did oh my
+what is this rat's nest what did you
+guys do back here
+well it's not really a question of what
+we did and more a question of what we
+didn't do
+oh my god
+do you recognize everything
+you have like every product that you
+need for rgb cables why
+this is so funny to watch um i feel so
+good to be on this side of the the
+show that's this
+is so close
+oh man yeah it's uh well you know what
+good luck good luck chris uh we're gonna
+pop in with the toasty bros and see how
+they're doing
+[Laughter]
+hey
+jack and matt how you guys doing
+hey
+we're doing all right
+all right so matt do you want to walk me
+through what you've been doing so far
+you've managed to lay the computer onto
+its side i saw you go and get the power
+supply box what are you doing with that
+so for originally i was looking inside
+the power supply box because one of the
+uh fan hubs was molex for some reason
+was seeing if there was any extra cable
+that i could add to that just use that
+fan hub um and now we're trying to see
+uh what we want to do for unscrewing
+this uh fan from here so we can change
+the fan orientation on this case okay
+why do you want to change the fan
+orientation exactly i thought i thought
+we did a great job on the fan
+orientation it feels oh oh yeah it's
+really good but i think i can do
+something slightly better so i had a
+serious question did you build this
+linus
+i did not i did not i cannot take credit
+for this masterpiece
+oh
+what it is very beautiful
+what problems do you feel like you have
+identified so far
+um we did notice that there was very
+lackluster thermal paste on the cpu and
+we feel like in terms of uh temperature
+control that's probably one and also the
+fan orientation
+and then we just realized there's too
+much rgb selection which we kind of hate
+you for that but
+we're working on figuring this out it's
+a hilarious thing to observe the fixed
+card was forgotten
+uh i believe the graphics cards were
+shipped separately from the systems just
+to ensure that they were not damaged
+they were like
+oh okay i thought maybe you guys forgot
+or i mean not forgotten but i thought
+you purposely didn't put them in
+no these are these are ball and stuff
+off the bottom
+can we go back to just me and dimitri
+so one of the things we felt was
+necessary was to ship the systems with
+the graphics cards
+separately in their own box because the
+last thing you want is an rtx 3080
+coming loose and banging around inside
+the computer like they're so they're so
+precious few of them that exist at this
+point that uh
+i don't want to be that's a smart thing
+to do for sure but plus i think that
+also
+given the challenge uh circumstance i
+think they're all very skeptical about
+what's shipped with the system and
+what's where so that they they can
+approach it but the thing is i'm not not
+seeing any strategy from them trying to
+approach it from figuring out something
+that's wrong with the cpu it almost
+seems like it's a bit of a sporadic
+system of trying to figure out what's
+happening with the fans first and then
+move on to the next thing that is
+clearly visible to your eyes but i don't
+know do you see any any strategies that
+they're implementing i don't i don't see
+i don't think so honestly it looks very
+haphazard to me let's walk through the
+systems that they're that they're
+working on so they're all equipped with
+the core i7 10 700 k this stream is of
+course brought to you by intel and we're
+gonna have full details for the big
+giveaway in just a moment for cooling
+they're both using nzxt kraken z73s
+so these are triple 120 millimeter
+all-in-one liquid coolers they're
+running asrock h470 steel legend
+motherboards with corsair vengeance rgb
+pro memory and of course
+it's 16 gigs of memory in a two by eight
+gig configuration so
+chris didn't appear to notice this but
+two of those modules are actually just
+rgb lighting blanks and not memory so
+we'll see if no he figures that out i've
+never i've never seen a memory blank now
+what happens if he turns the system on
+will the system post with the blanks
+installed it will it'll post but whether
+he's running in single or dual channel
+configuration as far as i can tell is
+now just
+a lottery
+right because you have to like feel
+which one is the the heavy one or which
+one's the lighter blank and you have to
+space them out accordingly and if you're
+feeling
+like yeah you must be really lucky
+but right i mean you weren't even
+familiar with the concept of these rgb
+blank modules so there's a solid chance
+that our competitors are not familiar
+with them they're the kind of thing that
+no actual customer would ever buy like
+i'm not going to spend that like they're
+not even cheap it's like 50 bucks it's
+50 bucks and the memory itself was 80.
+if i'm gonna spend another 50 dollars
+i'm just going to get more memory right
+like it's ridiculous
+so most people would never have any
+reason to use these things so it's quite
+possible they just have no idea that
+they exist
+well i'm i'm excited to see if the
+toasty bros eventually get to the memory
+and they can maybe figure it out because
+so far
+we've seen that christopher is in a bit
+of a trouble i mean like he has
+reinstalled them but maybe he got lucky
+and got them in dual channel maybe he
+did we'll see now to make life even more
+difficult not all of the rgb in these
+systems is the simple kind of rgb and i
+say i say simple kind of loosely here i
+consider simple rgb to be the kind where
+you've got an rgb controller that you
+install in your case you power it
+there's a software that runs that rgb
+controller and then you just kind of
+plug everything into it like a hub so
+you know led strips and case fans and
+stuff like that some of the most
+complicated rgb to deal with is the kind
+that's built into a product that
+requires its own software ecosystem or
+if you're lucky happens to have
+compatibility with the software
+ecosystem that you know your motherboard
+happens to already use so that's where a
+couple of these are going to come in so
+for storage both of the systems have two
+ssds one pci express ssd so that one
+goes in one of the expansion slots and
+then one sata ssd both of them are rgb
+one from aorus and one from team group
+who then the video card of course has
+its own rgb the case has its own rgb
+it's an in-wind 309 and the corsair rm
+750 watt power supply is i think the one
+thing in this system that does not have
+any rgb lighting
+i think so that must be the only the
+only component but then a curveball in
+there with the two sets of fans and so
+we have the thermaltake ring plus tt at
+120 mm
+100 percent
+and if these guys are still figuring out
+like
+reorienting fans
+oh boy we are going to be in for a
+pretty rough ride why don't we check in
+with chris and see how he's doing
+wait no
+we should give the giveaway we should
+give the giveaway details right
+is it time
+let's do it okay so hold on a second
+big thank you to intel for sponsoring
+today's pc tech support challenge their
+core i9 10 900 processor
+excuse me core i900k processor is a high
+powered cpu 10 core it's great for
+gaming and all sorts of things and it
+can be equipped with a cooler master
+master liquid ml360 sub zero that's
+right sub
+ambient cooler to get the absolute most
+out of it if you are overclocking that's
+right my friends and get this
+you can enter our giveaway with intel on
+twitter for a chance to win one of 200
+special edition core i9 10 900k
+processors plus a cryo cooler from
+cooler master that's right and it is not
+just a regular core i9 10 900 k it is a
+golden sample these were hand picked by
+intel as the absolute best that their
+silicon is capable of and we've actually
+tested them and found that in the real
+world we were able to get single and two
+core clock speeds as high as 4.7 4.8
+gigahertz for real-world gaming
+performance gains with this sub-ambient
+cooler it's a pretty sweet system uh
+they are definitely doing a lot of work
+on the software to enable this well not
+just software like the firmware the
+software the hardware it all comes
+together it's uh it's it's pretty darn
+cool watching a cpu
+just drop down within a matter of like
+five to ten seconds to zero degrees is
+something else all you gotta do is
+follow at intel tech on twitter and
+retweet their sweepstakes tweet for a
+chance to win we're gonna have the link
+in the video description the giveaway
+closes in one week on december 1st 12
+well okay 11 59 p.m i was going to say
+12 a.m but i don't want you to miss it
+by a minute 11 59 p.m eastern time
+december 1st it's available to residents
+of usa uk and canada we are sorry we
+couldn't make it available for more of
+you but unfortunately the laws around
+international giveaways make them very
+very complicated so guys go check that
+out down below all right let's drop in
+with chris and see how he's doing
+chris
+you what you're you're
+you're on you're on tinder here man
+chris chris are you just you just
+swiping on tinder just checking your
+profile
+oh got it got it got it um
+that's an asrock board so your general
+oh wait oh if he doesn't want a tech tip
+i'm not supposed to help him right
+yeah these are supposed to be asrock
+aren't they
+are they asus
+oh
+chase my parts list is wrong
+oh okay well that makes more sense
+because i was actually noticing that we
+equipped the systems with 3 600
+megahertz ram and i was like why did we
+put that on an h470 steel legend which
+is what's in my uh my configuration list
+all right that makes more sense well
+that's even better on asus the power led
+is with the uh positive side facing
+towards the rear i o and it's right uh
+it's in line with the power switch which
+i believe is on the top
+so there's your free
+there's your free tech tip
+free tech tip that one doesn't count
+everyone gets one
+okay
+uh yeah i can hear you dimitri
+oh i see apparently the audio is just
+plain gone
+okay
+all right guys we're aware that there's
+a couple of audio issues we're getting
+it sorted out christopher has noticed
+that we swapped around some of the front
+panel connectors that is always one of
+the most common errors that you'll see
+novice builders make that's good though
+he's got that crossed off his list so
+the front panel power and reset
+connectors were switched around it's a
+little bit finicky to get in there and
+fix it but now that he's identified it
+he should have that solved in the next
+probably
+yeah i don't know he does seem to be
+going pretty slowly here let's say uh
+10 to 30 seconds
+oh right so
+uh chase can you drop us in on the
+toasty bros please
+all right how are you guys doing
+what do you feel you have identified so
+far as a problem
+uh actually hold on hold on one second
+apparently we are still having a bit of
+an issue with audio coming through to
+the stream
+the scene is up body is coming in obs
+the levels are there
+um you should take lead on the stream
+until we can get this audio situation
+figured out
+all right so apparently they've only got
+audio from me for the time being uh the
+good news is that you can tell me what
+you're working on and i would be more
+than happy to explain it to the viewers
+so it hit me matt
+what do you
+okay
+all right
+all right so
+matt's plan then is he's going to go
+ahead keep fixing the fan orientation
+since you know something he's gonna have
+to deal with eventually anyway
+then go ahead and throw the
+uh through the gpu into the system
+try to fire it up and see if there are
+any other problems
+one of
+one of the things that they could do
+especially because we are very far away
+and we only have kind of a grainy video
+feed to look at their work with is just
+install the fans with you know half of
+the screws but uh apparently they
+didn't think of that so uh
+[Laughter]
+matt did you did you put all the screws
+back in
+okay
+okay so now now you're cheating now
+you're cheating
+it gets more stressful by the day
+squeezy peas and easy lemon all right
+that's it you're gonna try getting the
+fans plugged in
+yeah yep
+what's your strategy i'm like back
+no it just finished just now
+okay well
+no it doesn't anymore there's a delay
+all right
+so are we live is is that him nzxt
+cooler still there cool can you drop me
+and dimitri into a chat please we should
+have done we should
+all right so why don't we have a quick
+look through all the things that they
+have to troubleshoot here dimitri
+and let's do it
+and see what we think they have figured
+out and what they have not
+so
+so far well they've managed the case
+fans
+the case fans i guess that was like the
+most obvious one but it looks like on
+the toasty post side is like they're
+kind of stuck up on the the whole molex
+connection that's why they keep taking
+out the power supply and figuring out
+the wiring which i think
+i mean you you you called it like the
+wiring on the rgb stuff is just going to
+be such an extra challenge and it seems
+like at least they figured out the fans
+but not the wiring yet they might not
+even need
+whichever rgb controller module
+uses a molex connector like they haven't
+even looked at the products to determine
+which of these rgb controllers they need
+so what else we got here uh one of the
+gpu eight pin uh cables is damaged and
+will not allow the gpu to run at full
+power so they're going to have to figure
+that out uh but as far as i can whenever
+they install the gpu yeah whenever they
+get around to that so as far as i can
+tell the toasty bros are the only ones
+that have actually pulled out their
+power supply box but have not gotten as
+far as you know removing any cables from
+it or anything like that
+case case fans are plugged into the
+incorrect controller modules but other
+than changing the orientation i don't
+think i've really seen them change
+anything
+oh sata cables for the two and a half
+inch ssds are not plugged into the
+motherboard but instead into one another
+they have not gotten to that yet uh yeah
+but where are the ssds are they just in
+the back of the case somewhere behind
+the motherboard tray
+one of the ssds is installed in the case
+but the other one was removed for
+shipping so they're going to have to go
+through their hardware and find that ssd
+so that's the pci express one and that's
+the one that the operating system is
+actually installed on there's no way
+they're going to be able to boot this
+system until they've installed it
+right
+and then
+yeah go ahead
+well then there's also the the the boot
+drive is not
+set as a boot drive once once they
+actually have them plugged in so they
+have to do some bios work
+but it also
+seems like there's a bunch of other
+things in the bios that uh have have
+been you've guys been tickering with
+like disabled cores and hyper threading
+but i wonder which cores have been
+disabled do you know how many
+uh i'm not actually sure all i know is
+that if they don't figure that out and
+enable all the cores there is absolutely
+no way that they are going to hit that
+target score in unigen's superposition
+i guess one of the easiest ones in the
+bios would be to enable xmp like if you
+don't see it enabled you just
+select that but this disable lan and the
+internet that might be one of those
+things that not
+like i've never touched but it's
+definitely one of the things that i will
+be looking at in the bios based on the
+first part and there was a lot of things
+that even i learned
+over the first challenge of like trying
+to figure out what needs to happen as
+well now something i learned a long time
+ago so you can you can see right now
+jack is installing his graphics card one
+of the things i learned a long time ago
+is your graphics card should be the
+absolute last thing that you do because
+it tends to get in the way
+so chris already identified that the
+front panel connectors were not
+installed correctly
+to my knowledge jack and matt haven't
+done that yet so if they go and they put
+that graphics card in
+it's going to be harder to see what
+they're doing and they're probably just
+going to have to pull it right back out
+when they have to go ahead and swap out
+those tiny little connectors
+absolutely and also another thing is
+that because they're we can see this
+them tag teaming this as an advantage
+but it almost
+isn't the disadvantage because once one
+of the one of them leaves the other one
+has to kind of replace him but
+if they're not working in
+synchronization they might be trying to
+like fix the same thing or kind of
+lose track of what has been already
+looked at and
+i
+i don't know i don't see i don't see a
+strategy but
+we'll see i want to drop in on chris for
+a little bit here and figure out what
+the hey hey he's doing
+hi chris hey chris yeah what's up what
+are you doing bud
+uh so right now i'm just trying to make
+sure that our all the rgb goes in the
+right spot but i'm noticing some of
+these molex
+cables are a little bent and i don't
+want to force them in there because i've
+broken things like this before
+trying to try them out okay
+do you have a strategy on like trying to
+figure out what
+what is what because of all the rgb
+components or so you have like mapped it
+in your head so i mean this is what i
+understand all rgb products you know if
+they're smart rgb most of them go into
+usb 2.0 slots that's why we have the n60
+usb hub so that it can all be plugged
+into this and then this goes into the
+motherboard because the motherboard
+doesn't have enough usb 2.0 slots
+and i'm very
+now concerned about if i have enough
+sata
+power from
+the power supply because i don't see
+another cable unless i'm just blind
+but i have an idea
+and i've also never so here's the thing
+these t-force deltas super pretty ssds
+i'd love to have one first time i did
+one i think i plugged it into a 12 volt
+and fried it so i don't know if i don't
+know if i plugged it to a five volt or
+12 volt but like that's probably gonna
+be one of my tips because i don't want
+to fry this uh
+but that's later uh
+yeah so that's my plan
+how are you guys doing oh we're great
+i do have one i don't consider this one
+of your tech tips but i do have one
+little hint for you um if you don't have
+enough cables um did you check if that's
+a modular power supply
+it it is a modular power supply wow
+interesting
+hmm
+did you put it in the box i have to go
+to the box well i
+i didn't put it anywhere i mean i wasn't
+responsible for any of this
+i see passing the plane smart man
+but look at it seems like you've
+unpacked everything and packed it all
+the way for space
+concerns or you just maybe perhaps
+not thinking you'd need to go back into
+the box again
+you guys are playing mind games i don't
+know i'm gonna search this whole damn
+box i don't know where it is all right
+well we're gonna leave you to it and
+we're gonna drop in on the toasty bros
+uh have fun okay
+thank you
+okay chris found his cable mod cables
+that's good the graphics card the bottom
+fans are not spinning okay well i'm
+gonna just see if we
+hey jack i just wanted to say i really
+like what you guys did with the front
+panel there
+that looks fantastic yeah well you said
+to have a cohesive yeah you said a
+cohesive theme and so yeah your front
+logo actually matches my ltt boxers that
+you can go to ltt you know dot com so
+yeah yeah ltt dot com good plug come on
+now come on now we even we even got it
+on the front panel exact name
+did you see the front panel it's
+animated ltd store it's yup
+ltt store right store.com
+where would ltt.com take me then that's
+the real question i
+i don't know where ltt.com would take
+you but i
+i'm getting the domain i fear it i fear
+it um
+are we not giving anything uh no not at
+the moment okay
+oh okay
+apparently the audio just cut out again
+i am so sorry guys
+there is
+oh no there is absolutely no explanation
+that i can offer for why this is
+happening we are changing absolutely
+nothing
+in between killing and restarting the
+stream here but our audio is cutting out
+for everyone except me which makes
+absolutely no sense
+um
+one second
+have you guys tried yeah i mean like
+killing discord and restarting it
+um
+oh he's talking okay i was like
+i mean he's getting power
+yeah um oh the audio is fine are people
+just trolling me
+i hate you so much right now youtube
+chat
+wow so much
+that's so bad
+my anger level is like right up here
+right now you know what it's out of the
+frame it's out of the frame you know
+what i'm cutting you off that's it i'm
+only i'm only looking at floatplane chat
+only looking at floatplane chat for the
+rest of the stream i don't know i did
+you did yeah
+there were a few few comments in twitch
+as well that made me think that this is
+like
+stream-wide but maybe they're also just
+trolling as well
+all right so
+yeah do you guys you guys are getting a
+post there or no post or what what's
+your situation so let me through it uh
+yeah i mean well it actually the bios
+reset um on first boot so we know that
+you know like sorry i think it reset
+itself or did something because it
+booted and then instantly shut off and
+then
+it booted again fans ramped up fans ran
+back down which makes me think that it's
+in bios or windows right now but we're
+not getting a display out
+um so i think i'm just gonna return to
+sender and try to get a refund at this
+point that's probably the best option
+try and get a refund
+yeah yeah well given you didn't pay
+through
+yeah given you didn't pay for it it's
+going to be a very uh very small refund
+we're not thinking about it
+oh no
+chase says no returns no exchanges so
+you're gonna have to figure it out
+dang it
+all right we're gonna drop back in with
+chris now
+actually no just the judges just the
+judges please
+yep
+all right dimitri
+man hi linus what do you think is
+holding back the toasty bros here they
+did get the system to light up all the
+fans spun up lights turned on
+but no post what do you think the
+problem is just like you said you know
+the the one of the pcie power cables uh
+is uh defective so
+they must have not forced that while
+plugging them back into the graphics
+card it happens it happens from time to
+time we've seen it
+unless actually they are running in the
+asus motherboard and sometimes if the
+cable is unplugged or is not sending
+power it will actually show you that the
+six or eight pin check your pcie cables
+i'm not sure if they're looking at the
+screen to see if they get that error or
+not well i did see their monitor and it
+looked like it just said no display
+signal so i it doesn't look like they
+got a useful error message but we're
+gonna have to stay tuned and see what
+happens they've just tagged in uh tagged
+in matt so maybe he'll have a little bit
+better luck figuring out why they're
+dealing with a no post situation let's
+drop in on chris here real quick
+fan cable
+ouch that hurt me
+okay when you go back there
+chris you you got some lovely cable
+management there buddy i know right
+you know
+it's like
+what's the saying out of sight out of
+mine
+if you can't see bad cable management
+isn't even really there
+no i i followed the exact same suite so
+talk to us what are you trying to solve
+for right now are you on like a specific
+mission to figure out something first i
+just want to make sure all the rgb works
+uh so i'm pretty sure the thermaltake
+fans will work
+uh i think this is you put thermaltake
+fans on a z73
+um
+uh and i think the corsair fans are all
+gonna work uh yeah that's pretty much it
+i just i just wanna make sure that all
+the rgb was going to work because like i
+said um i think i'm pretty sure this is
+standard in computer building the rgb is
+the most important component because if
+it doesn't look like a gaming pc it's
+not going to play like a gaming pc
+so
+spoken like a true gamertale you know
+yeah but i also noticed yeah like uh
+there was definitely uh
+a little lack of thermal paste um you
+know on the uh
+uh on the cpu
+christopher has caught the bad thermal
+paste application chris you are actually
+doing pretty well here i couldn't help
+noticing though that you don't have a
+graphics card um
+and the because it's one of the boxes
+that's still yeah the uh
+the toasty bros not to put any pressure
+on you or anything but they uh they
+powered up their system already
+is all their rgb working too well i'm
+not gonna you know i don't wanna i can't
+give you any tech tips unless you
+formally request one but uh
+i will say they pressed the power button
+okay so you're saying
+you know a little bit of espionage would
+count as a tech tip i i think i think
+that would count as a tech tip i think
+that would count as a tech tip
+got it okay
+well you know what
+i've seen their live streams i think if
+anything they can be faster than me but
+i don't think that they can be quake on
+nightmare so uh i'll catch up i'll get
+there oh yeah is that your plan what i
+mean
+dang son
+did you just did you just cast that much
+shape i can't even i can't look look at
+this my face
+my face is going all shadowed because of
+all the shade up in this stream
+here linus i'll do i'll do you one
+better how about this
+oh the shade
+oh i love it let's turn this back on
+i may i may request a a actually no i
+will just go ahead let me can i get one
+of those fancy tech tips for uh
+something specific okay all right so uh
+i i've never worked with this case i saw
+it at ces a while ago i think it was the
+last one but uh i don't know what that
+little like
+six pin thing it looks like it it's like
+a mini six pin but from the case
+what is that for
+you
+oh great okay apparently this will not
+cost you a tech tip uh i actually did
+not know the answer to that i've never
+met in this case either it's a non-north
+american plug it doesn't matter you
+don't need it
+oh yeah okay sick
+it's a red herring so uh good job
+identifying it and asking a uh a smart
+question there
+are you putting all four screws in your
+fans
+i mean
+wow listen i'll be real with you i'm
+only doing this because i'm here right
+if this was for a friend he's getting
+two three tops
+okay three is one that i don't know if i
+can abide
+four that's good you're doing it
+properly two okay you're cutting corners
+but three
+who cuts one corner either cut the
+corners or don't cut the corners dude
+these screws are expensive they don't
+just grow trees screws are expensive all
+right
+enough of that let's drop in on the
+toasty bros
+i mean i i gotta say this
+okay there you go geez
+i sometimes do that with radiators but
+with fans come on yeah come on three
+screws
+we'll just try a different one then it
+is the right one now you guys tried to
+fire the system up again how'd that go
+for you matt
+it didn't go very well we were we're
+trying to think like linus right now
+what would he do to make this so
+difficult on us so we're just making
+sure it's actually a 10-700 k and not
+something like older
+um and then we're also we're going to
+try replacing the cpu maybe because
+we're not getting a post and then we're
+just
+hoping it's something hardware related
+i'm going to give you a free tech tip um
+the cpu works and it's compatible
+that's a free technology
+that is don't go too far down that's
+another motherboard though so
+no no no don't worry about that don't
+worry about that
+my spreadsheet was just hadn't been
+updated
+these systems they did work at some
+point before they were
+unworkified
+[Laughter]
+what was your strategy were you gonna
+pull out some some other intel cpu and
+try to put that in and see if that would
+post
+no we were going to use the there was
+another one we thought in the box no
+there is there's a 10700 k in the box
+yeah i don't know i don't know what to
+tell you i'd get the vibe that we need
+to replace either the motherboard cpu i
+mean yeah you can downgrade your
+processor if you want you know that's
+cool
+oh it's the same one yeah yeah okay well
+you can yeah you can swap the cpu if you
+want but yeah i i probably wouldn't i
+probably wouldn't i mean you know let me
+just put it this way okay this is is
+that an actual tech tip this stream is
+brought to you by intel no no this is
+just like uh this is just like uh like a
+um
+a gaming the system you know like uh
+like problem solving workaround tip okay
+this build this stream is brought to you
+by intel was intel gonna have us show a
+dead intel cpu on stream
+probably not see there you go i guess
+not there you go so it's probably so you
+probably gotta work in cpu
+now that's not to say that you know
+every aspect of the hardware is working
+um
+and if you wanted a tech tip you'd have
+to formally request one but uh it might
+help you solve your posting issues
+we we want one we want one give it now
+give us the tech tip please formal
+request okay dmitry you want to field
+this one dimitri can give great tech
+tips guys
+well
+i i will give you a free uh a tech tip
+but uh in regards to which part of your
+process
+give me a little specification
+um so
+we noticed there's an extra motherboard
+and cpu i don't know that's just by
+coincidence and we took out the cpu to
+notice that it is the right cpu and it
+appears to be the right you know z490
+board
+and so
+um
+you know i don't know if that's
+something that we need to figure out but
+i don't know if the board is possibly
+bad or the cpu is possibly well honestly
+the cpu is not bad so i'm gonna take his
+word for it i think that all the
+components on that you know are being
+provided in doubles just uh just in case
+but the systems
+uh should have arrived without any
+issues so you're not
+you're not expected to be swapping out
+the motherboard the the core components
+are not defective
+we don't know anything about the
+interconnects
+between them
+okay
+it's fair i can say that much i can say
+that much
+so chase in fairness once we give the
+toasty bros a tech tip should we also
+give christopher the same tech tip
+um
+i think in the interest of fairness
+chris should get the same tech tip let's
+drop in on chris let's drop in on chris
+okay there we go
+all right
+i think chris all the art oh yes i got
+to tell you something i got to tell you
+something
+yeah what's up
+in at least one way you're going to win
+a moral victory here today because
+the toasty bros were the first to
+request a tech tip
+oh
+i see but because dimitri is a is a
+gracious um gracious overlord
+uh he he and i have conferred and we
+have made the uh
+magnanimous decision
+to grant you the same tech tip that they
+requested
+i see
+which is that they asked if any of the
+double parts that have you you also have
+been supplied with are there for for a
+reason and the tech tip is that all the
+core components that are uh inside your
+system
+should not be defective
+got it so okay if for whatever reason
+your system didn't post uh i wouldn't go
+swapping the motherboard i would
+probably go looking towards
+interconnects rather than core
+components
+got it well then i will ask my my one
+tech tip now
+wait no now you want another tech i just
+gave you a tech tip i just did well you
+said you were giving me a freebie no i
+know i want a paid one
+all right you can have a paid tech tip
+all right hit me okay
+so uh these uh these uh these deltas
+these scds are ssds these uh
+these go into the five volt one right
+because i haven't messed with these
+almost ever so the way to tell is to
+look at your connector
+and if there's a blank
+then it is an addressable rgb 5 volt and
+if there is no blank if there are four
+of them then it goes into a 12 volt
+connector and as you um as you pointed
+out earlier on the stream for those that
+missed it
+if you plug a 5 volt addressable rgb
+component into a 12 volt
+regular rgb header
+you will release the magic blue smoke
+in your in your rgb leds and
+they will no longer function
+yeah yeah we got a little mini fourth of
+july last time i did that yep yep yep
+yep
+i think i think we've all been there i
+fried that delta ssd before
+hey you might have to take off did you
+fry one too i have yeah i did
+wait what are you saying two have you
+one have you fried one as well oh i
+thought chris was saying he fried one or
+was it you i was telling that story yeah
+yeah they you you you both fried one
+that's great
+partners in crime
+all right are you uh
+well it looks like uh chris is just back
+to fan screens how long are you gonna
+spend working on these
+listen man it's extra it's a passive
+income what do you want
+it's not passive you got to do so much
+work people want like specialized
+messages and like
+you know they want one-off picks and if
+they share the pics between each other
+they're gonna know that you didn't give
+them an exclusive one like what if these
+people talk to each other
+run into all your problems
+you're paying for mine though right
+linus like you still you're just you're
+still like running that subscription
+yeah but i just don't feel special
+anymore dude you're like
+it's passive income it's supposed to be
+about engagement
+creation
+spoken like a true content creator right
+smoking like i gotta pay these pills man
+now i noticed that you're putting a lot
+of time into cleaning up your cable
+management that looks a lot better than
+what you started with why
+ah it's not going to be the best but at
+the very least i don't want
+it like hanging over certain parts i
+mean what is it one of the criteria is
+you know make sure you get like a nice
+like color scheme going on are you gonna
+see the colors if i got black spaghetti
+hanging out over every piece of it you
+know what that's fair that's a good
+point that's fair that's a really good
+point i want to drop in on the toasty
+bros i see them doing something here i
+want to
+i want to have a little chit chat little
+chit chat with matt here
+hey it's time for a chit chat with matt
+i noticed you're fishing through your uh
+your cables there what are you what are
+you trying to do there
+um i'm seeing if any of these cable
+extensions are having issues or not
+working i was making sure everything was
+plugged in properly into the right part
+of the power supply i'm tempted to try
+another cpu power connector um it's kind
+of my first guess to see if that will
+get it to post
+are you replacing all the cables
+i i don't think we're going to replace
+all the cables unless we need to um
+but you know what they say do the bare
+minimum
+that's something that they say i'm
+pretty sure someone says that
+i know that somebody out there says that
+yeah my procrastination 201 course i i'm
+pretty sure that was that we had an
+entire like lecture series on that
+wait doing the bare minimum oh you know
+what we actually have a free tech tip
+for you guys
+what is this oh
+uh christopher asked for a tech tip and
+we've decided to share the tech tips
+that each team requests with the other
+team
+his tech tip was asking whether the team
+rgb ssd plugs into a 12 volt or a 5 volt
+connector on the motherboard and the
+answer was unless you guys want to
+challenge this you know what could the
+toasty bros earn a free tech tip by
+knowing the answer to chris's tech tip
+without me telling them okay all right
+which header do you guys think it goes
+into
+it would be five if it's uh for rgb
+right
+well there are two kinds of rgb headers
+five volt and twelve volt
+oh so we'd have to actually look at it
+do you have the ssd i haven't even
+gotten that yet i haven't even looked at
+the actual ssd like rgb how it plugs in
+uh it's running from side of power to
+oh it's out of power then that's 12.
+i would assume
+i don't know i'm just going on
+assumptions i i honestly like i'm
+i'm stupid oh boy okay well you you did
+not win the free tech tip challenge so
+that's fine it's five volt i said both
+answers no no that's not how you would
+have had it right you won 12 volt with a
+sata which which isn't rgb connector
+yeah it's not the rgb connector and also
+the 12 the sata connector has both 12
+volt and 5 volt in fact i believe the
+older ones have 3.3 volt as well so wow
+careful with that one
+yeah
+you saved me there thanks linus
+all right let's jump back to uh
+yeah let's jump back to uh me
+and i'm gonna talk you guys through
+we've got a lot of people asking how
+they can get a chance to win one of the
+core i9 10 900 k
+plus
+thermoelectric cooler combos
+so intel is sponsoring today's stream
+the pc tech support challenge rgb
+edition and they are giving away not one
+not two not three not four not five not
+six not seven not eight not nine not ten
+not eleven not twelve not thirteen not
+fourteen not fifty not sixteen okay
+whatever the point is they are giving
+away two
+hundred core i9 10 900 case to our
+freaking audience and they're even more
+special than that if you guys checked
+out our video recently where we took one
+of their
+golden sample core i9 10 900ks for a
+test drive with a sub ambient chilled
+cooler
+that is exactly what you guys are gonna
+have a chance to win a hand-picked piece
+of intel's finest silicon capable of
+running capable at running capable of
+running at up to four point seven two
+five excuse me five point seven to five
+point see it's a it's such a crazy
+number i like i my my ecc memory flipped
+the bit it was like no that can't be
+right 5.7 to 5.8 gigahertz with a cryo
+cooler with one to two cores which means
+that in lightly threaded applications
+like games you could be running at
+shockingly low temperatures shockingly
+high clock speeds and all it'll cost you
+is
+nothing because you have a chance to win
+to win all you gotta do is
+go follow at intel tech on twitter and
+retweet their sweepstakes tweet for a
+chance to win the link is gonna be in
+the video description the giveaway
+closes at 11 59 eastern time on december
+the 1st and it is available to residents
+of the usa uk and canada again guys we
+are no quebec though oh and no quebec as
+usual sorry quebec you guys look if you
+don't like it you really got to talk to
+your government because that's why it's
+not because
+like
+linus media group and intel don't
+love quebec it's just that there's like
+really really horrible regulations that
+make it so it's
+really really hard to run giveaways
+there
+sorry
+all right
+dimitri
+hey hey that's some fantastic french you
+had there man well done well done uh
+mercy mercy
+okay so
+who's gonna win this man
+i don't know it seems like well
+christopher has boot and everything is
+lighting up
+and more things are lighting up there
+than what those debros are currently
+experiencing and looks like he just
+ripped off a
+uh sticker there that's at number two
+and like i think all the energy he's put
+into cable work has paid off because
+look at the fans at the bottom are
+illuminated both ssds are running yeah
+everything is
+everything is running so far and we'll
+see if he gets actually to post but all
+the rgb is running all the rgb is lit
+which is a big part of the challenge
+today now i wouldn't call it lit af yet
+because i need to see a more cohesive
+color scheme
+but
+that's the first step he's got
+everything illuminated now what i don't
+know is how he is um
+determining if his system is working or
+not here like does he have a monitor
+that it's plugged into like what's going
+is he just like
+is he like okay well that's it the rgb
+is all lit i'm done is it pencils down
+or
+what's his plan here
+i think he's preparing the monitor but
+also it looks like he's about to like
+listen dimitri listen to the system the
+toasty bros are posted they're the posty
+bows postie bros
+we got the toasty bows yeah i think they
+got it oh my gosh let's drop in split
+our bios
+oh what that was a terrible
+hey hey jack yo jack
+looks like you guys have a post
+what's uh what's that you got there you
+got uh i got that the uefi uh biosee
+screenie there how did you do that
+what'd you do
+um so it was uh well here we have the
+culprits right here you guys uh
+this is not one of them what do you mean
+you guys you guys let us guys
+what you people who wha what people
+there was uh we're the good people come
+on man
+there was some splicing that uh had
+happened behind the scenes and i i think
+there's some things that were jumped
+that were not supposed to splicing i
+don't know about no splice what you
+calling me a splicer your mama's a
+splicer
+i don't have to take this
+[Laughter]
+so uh that's fantastic um the bios did
+yeah the bios it did reset itself it
+appears um reset itself i think
+everything not
+yes because i just had to re-enable
+unless you guys never enabled xmp or
+like any type of overclocking which i i
+felt like you would have but
+um
+well i don't know i don't know turned it
+on so many times i don't know what we
+would have or wouldn't done man i mean
+this is yeah yeah yeah hey
+who knows who knows what's enabled or
+disabled in there
+now what what what is your what's the
+first step when you entered the bios
+trying to figure out what are the issues
+like do you have a procedure well um
+i you know normally if it wasn't reset
+uh i would probably look and see like if
+the ram um overclocking profile was like
+way too high
+and i'd just see if there's too much
+voltage going to anything that it
+shouldn't be like the cpu and such sure
+okay
+which i didn't really see so you know
+what i think we're going to try to do is
+this mouse i think we're going to try to
+see if we can maybe boot to one of those
+drives which i don't see popping up at
+the moment oh but your drives aren't
+popping up going forward what the drive
+that you didn't know was
+that
+you haven't looked at yet or
+yeah i just haven't looked at it yeah
+okay hopefully it was plugged in
+honestly you know what uh yeah free tech
+tip maybe you should maybe you should
+look at the look at the drive see you
+later all right let's go talk to
+[Laughter]
+chris is an html signal all right let's
+try
+adding another cable hey chris my dude
+what's up how's it going you seem like
+you're uh seemed like you're having a
+lot of fun over there oh
+wait a minute
+i see a problem i see a problem you got
+you got the the box the box is all lit
+up but the like the flat box it have no
+lights it got no light
+i got the pretty part
+i've yet to do any gaming
+okay
+well i'm trying to figure it out i'm
+pretty i'm pretty sure i've plugged or
+i've pushed in all the power so the cpu
+and the motherboard should be getting
+power
+um yeah oh wait let me see the
+motherboard has a little light on it
+supposed to tell me what that is well
+you know here's the thing i i can't give
+you any free tech tips but what i can do
+is i can re-give you the same tech tip
+would you like the same tech tip again
+like our tech tip refresher course
+okay let me hear that tech tip okay it's
+like tech recursive tech tip okay so we
+got a
+a reminder that all your core components
+work
+right so if for whatever reason it would
+seem like the
+compy no worky um you might want to look
+to the things that that connect all the
+main components
+really it's the cables but i
+let the record show that chris just put
+words in my mouth that my mouth never
+made
+i would have never said those words
+didn't say that you you didn't it's true
+you didn't see i am i am getting old if
+i i thought these were plugged in i
+maybe my fingers i can't feel anymore
+dude i pressed them
+a third time
+none of the core components are
+defective
+yes
+none of the core components are
+defective yes yes none of them are
+defective
+have you tried
+plugging them in and plugging them back
+again
+i did it just now does the cpu need all
+of the that i'm pretty sure it doesn't
+right it's just that the cpu is not what
+might be
+defective
+the cpus
+oh my gosh so the core components we do
+not expect them to be defective
+if i were to look for something
+defective
+i might look at the
+other things
+see you later
+oh my gosh what could this be the other
+things
+oh
+no he's gone
+that was a that was a very clear
+indication of where he should be looking
+but i don't think he got that the
+connection part that was very clear well
+it's clear when you know the answer
+right like all the viewers at home are
+probably sitting there going come on
+chris come on chris
+yeah no but that's the that's the fun
+part of all these challenges oh no oh no
+did his camera operator just oh
+his camera guy gets it
+look at this hello
+hello
+oh no
+oh i guess i guess the camera operator
+is being being loyal of like trying not
+to
+reveal too much respecting respecting
+the integrity of the competition
+respect
+respect to the camera operator man
+i love it
+all right why don't we give the why
+don't we give the viewers an update what
+are all the things that were sabotaged
+so dimitri why don't you walk us through
+the hardware stuff and then i'll pop in
+with the bios and software stuff what is
+wrong with these computers and and we
+should give people an update to as to
+what they've solved so far
+right
+okay so the case fans were plugged into
+incorrect uh controller modules so both
+the the corsair fans and the thermaltake
+fans and i feel like they've figured
+them both out because all the fans were
+running when the the systems posted they
+were in pool and pool configuration
+which uh i think was all the necessary
+like re turning them around uh so both
+of them fixed that one of the eight pin
+gpu connections was sabotaged and that's
+one thing that we're trying to steer
+christopher in the right direction yeah
+the toasty boys figured that out and
+they replaced the cable but it seems
+like they're working on something else
+now they're the poster
+the toasty bros that's right
+the ram and the lighting kit so this is
+one of the most interesting ones i don't
+know if
+neither of them will figure this out but
+there's two uh like dummy ram kits
+installed and two regular ones and they
+have to just make sure they're running a
+dual channel instead of single channel i
+saw jack look at this jack has been in
+the bios i saw him he looked at the main
+screen where they've got the ram
+configuration showing up right on screen
+like that and i could see like it was
+the first thing i saw when i opened it
+up oh oh shoot the the ram sticks are
+showing up um
+they're both in this on the same channel
+this is going to be a problem they're
+not running in dual channel mode he went
+right past it right into like enabling
+xmp without checking for what is
+actually a fundamentally more important
+aspect of his system memory performance
+all right what else is wrong with the
+hardware
+so the boot drive the aorus nvme one has
+the that has the os installed on it it's
+not set as the boot drive and legacy
+mode in the bios i don't even think
+either of them have installed it yet
+nope i don't think they've looped that
+out so
+yeah
+the sata cables for the two and a half
+inch drive are not plugged into the
+motherboard it's actually plugged into
+another sata
+data cable instead there's two drives
+they're just plugged into each other
+right
+it's funny because
+they i guess among all the cable mess
+it's very difficult to figure out what
+is what and uh i think christopher did a
+good job in terms of trying to control
+some of the cable masks in order to
+highlight some of the issues the next
+thing was the poor application of this
+of the thermal paste on the cpu both of
+them caught that straight away the front
+panel power and reset buttons were also
+switched both of them found out quickly
+and i guess the last thing would be the
+case fan curve is always said to be 100
+in a bios so that is something that
+maybe they'll find maybe they won't i
+don't think it'll really affect their
+ability to meet the requirements it just
+means their system is going to be really
+loud and annoying there's some other
+things they're going to have to find in
+the bios we disabled some cores and
+hyper threading we disabled the
+networking
+the toasty bros have already re-enabled
+xmp so they've solved that problem
+but we had applied an unstable overclock
+to the ram actually so they should have
+fixed that when they applied an xmp
+profile so theoretically they should
+have that solved as well once they get
+into windows we remove the drive letters
+in windows drive manager for the
+installed ss typical
+just typical things uh we put the we put
+the system in low power mode which could
+have an impact on performance and no rgb
+configuration software is installed so
+that means that even if they have fixed
+all of their rgb cables and it looks
+like chris has figured that out they
+still have to get the software fired up
+get everything detected by the software
+and put together some kind of cohesive
+theme
+i feel like this challenge is a bit more
+difficult than the first one just
+because
+you have to solve for all the hardware
+issues that kind of overlap versus what
+we saw in part one and i'm sure if
+they've done their homework they would
+have gone exactly photos uh trying to
+see if anything that has to be corrected
+the same way as before but the rgb
+software this is the part that scares me
+even from the observer side because
+we have like what at least five rgb
+components that are different that they
+will have to somehow figure out what to
+download and how to configure yeah
+that's the part i'm scared about i mean
+they're going to need at least i'm going
+to be honest with you i don't actually
+know the minimum number of rgb utilities
+that they need hey chase what is the
+minimum number of utilities that they
+need i'm going to double check
+on that i believe yeah we're going to
+double check that for you guys
+it's either three or four yeah so
+there's the kraken
+yep
+graphics card the case yeah so the msi
+graphics card asus motherboard corsair
+ram
+thermaltake fans
+oh man now sometimes i think it's at
+least six
+some of these uh apparently you can do
+it with three to four because you gotta
+remember too some of these components
+chris is summoning us okay let's drop in
+on chris you got to remember some of
+these components are just using like
+standard connectors like uh an
+addressable rgb connector for example
+okay chris
+what can we do all right do you need it
+i i you gotta tell me man i tried
+swapping the cable i don't the you said
+the core components ain't broke okay so
+what what did you try swapping
+i swapped the uh the cpu cable
+okay and then what is the problem that
+you're having right now what's not
+getting an output
+can't get it to post it's not going to
+the monitor not going to the monitor
+okay so let's go back let's go back in
+time back through the chain you got the
+cameraman i love it the monitor bones
+connected to the display port bone the
+display port bones connected to the gpu
+bone the gpu bones connected to the
+pci express power cable bone
+excuse me oh sorry excuse me i had a
+it's these ones oh have you ever swapped
+the gpu
+thing in my throat there it's uh
+the pci express connector cable bones
+connected to the power supply bone power
+supply bones connected to the power
+cable bone the power cable bones
+connected to the wall outlet bone the
+wall all the bones connected to the
+copper wall wiring bone the copper wall
+wiring bones connected to the electrical
+pedal
+i got it you know computers did
+alright see you later chris
+that's two now
+okay
+so
+he only has one left and all those
+cables were right there beside him this
+entire time oh poor chris you know poor
+chris you know what though that really
+is tough it really is tough the most
+challenging troubleshooting i mean
+you've been through this dimitri right
+the most challenging troubleshooting
+scenarios are when there's more than one
+thing wrong because it's so hard to keep
+track of it all in your brain that you
+feel like you've tried everything but
+sometimes what happens is it's like okay
+i tried this variable
+and then i tried this variable but
+actually it was both of them but now i
+think that i've ruled them both out but
+i haven't ruled out either of them
+it's tough so it's always like that but
+you you bring up a good point of like
+trying to mentally track of what you've
+looked at and in this case he didn't
+even look at the the power on the on the
+graphics card cable so for him it was
+like cpu cable which i'm not sure why he
+went for the cpu immediately and not
+check the 24 pin and the well
+but it's one of those things that it
+just passes your mind you
+you know you
+how how would you know his approach
+would have been fine power connect is
+broken because remember this is a
+motherboard and cpu that actually has
+on-board graphics now if you think back
+to the first uh to the first
+uh tech support challenge
+steve actually posted his system if i
+recall correctly using on-board audio or
+excuse me on board video as a way to
+rule out graphics card problems that is
+an extremely smart troubleshooting step
+as soon as you've got a no-po situation
+and if he had done that chris would have
+actually been on the right track he
+would have pulled the gpu entirely used
+the on-board video to determine whether
+or not there i mean of course we could
+have configured the bios to disable the
+onboard graphics that's that's an evil
+thing we could have done to
+put that down chase that's something we
+can do in the future to make sure that
+troubleshooting step doesn't work if we
+want to get really evil
+um anyway sorry so that would have put
+him on the
+uh that would have put him on the right
+track because then he would have plugged
+in the gpu and gone okay we've got a gpu
+problem so this was troubleshootable he
+just was kind of frantically trying
+things he was focused on the rgb and you
+know what he's not necessarily wrong to
+do that because you cannot complete the
+challenge until you have all your rgb
+lit up and that's a big advantage he has
+over the toasty bros right now even
+though they've posted their system and
+he hasn't
+who are you calling right now
+hit me
+right now right now gosh i want to know
+i want to know who you calling it for
+i think i'm i might have to say toasty
+bros just because they were able to post
+a bit quicker and like find some of the
+some of the
+i guess more nuanced uh challenges and
+like all the errors but it seems like
+they're also they haven't even looked at
+their rgb
+but i know i think they were doing that
+in the beginning of trying to figure out
+what goes into what that's what uh jack
+was doing uh in the beginning trying to
+figure out that all the fans are
+connected into
+place but
+i mean at this point i don't i don't
+know
+it could go in either direction
+do you call anyone which one which one
+would you say is the
+the current person ahead
+it depends so i like chris's approach
+better i think he's been a little bit
+more focused in terms of what he's
+working on he started with okay right
+i'm doing rgb
+now i'm doing hardware now that i can
+see what the heck it is that i'm doing i
+like that but the toasty bros while
+they're taking a bit more of a like
+wild west you know scatter gun oh yeah
+very much
+they are finding the problems
+so
+all right that and they are sort of
+ahead right now
+so chris
+he can win this if he cannot get into
+his own head and get stuck
+he got stuck on that power cable issue
+and it's like he he couldn't see past
+the hint to the to the solution
+whereas and
+i was going to say he has to play it
+smart as well because he only has one
+in the bank that's right i mean
+i feel like the more the more
+challenging part of this uh whole
+competition is actually slightly ahead
+of us with the rgb and like downloading
+everything even though it's uh they have
+to make it look pretty and cohesive but
+i guess we'll see what their subjective
+uh opinions on that plan less unless so
+you mentioned that but something they
+could actually
+oh lttstore.com people are like how is
+he drinking from a water bottle i'm not
+saying lttstore.com okay but one of the
+things they can actually study for in
+this competition is the rgb software
+they can't study for whatever hardware
+curveballs we throw them
+but they could have done research about
+the rgb ecosystems and what's
+intercompatible with what
+for sure and i mean if i i've personally
+worked with every single rgb component
+in the system so
+perhaps they have two and uh yeah once
+you
+kind of work with one thermaltake rgb
+uh suite you know you can do the same
+thing in corsair it might be a slightly
+different ui but all the same it looks
+like we have i thought you know no
+signal no that's just an asus monitor i
+hate that i hate that asus
+guys if you're watching you need to stop
+when you turn on your monitor it should
+not look similar to your motherboard
+post screen because the number of times
+that i've had my hopes lifted only to be
+dashed
+it's too many to count
+it's the worst it's the worst
+now one of the things that i didn't
+really expect to be as big of an
+advantage but i think has been is the
+toasty bros two-on-one
+approach to the competition i thought
+like you said earlier it might end up
+being more problematic than helpful that
+they have to swap in and out all the
+time but it seems like two heads really
+are better than one why don't we drop in
+on them and see what they're what
+they're working on right now
+obvious snippets it looks like they're
+installing case feet
+yeah
+i figured they're done with the
+the fans okay what's chappy mean to us
+wow all right twitch chats
+hey posty bros
+they're back
+oh no you were almost done with the fans
+no
+don't say the fans i wasn't touching the
+fans uh no no no i mean yeah no this is
+totally not the fans that you guys are
+finally finally working on
+and it's not the fans well not back to
+the fans i promise okay all right we're
+gonna get the basics so i wanna hear
+from you guys do you feel like it's been
+an advantage or a disadvantage having to
+tag team in and out of working on the
+system like this
+i mean it's it's not like a serious uh
+disadvantage i don't think it's an
+advantage by any means i mean i i don't
+know maybe having two people like with
+separate mind thoughts or mind
+processing
+shut up
+we have we have great mind thoughts here
+you know the best mind thoughts
+it's all mind thoughts all the time
+yeah
+all right we're gonna see if this thing
+boots real quick and then matt you're
+back in i'm ready but uh how do you feel
+like it's gonna beat this time how do
+you guys decide who goes and when
+it's just mine
+gets stuck
+yeah mind thoughts we have that we have
+that energy we connect via mind okay
+are the bottom fans
+oh okay bottom fans are working okay
+so you've got fans spinning but no rgb
+[Music]
+do you guys know why the bottom face
+would be not important
+do you know why it doesn't have rgb wait
+a minute the rgb is not
+it's not plugged in
+ah it's just not plugged in that is why
+got it okay and you do not have
+jackson you see they're they're there
+they just can't boot to them look they
+are there now yeah system information
+they are
+you just not have windows on them
+question mark
+i don't know do you guys need a tech tip
+is it because
+wait
+wait
+because i'd be happy to remind you
+anyways you'll take a tech tip all right
+okay yeah all right
+all right tech tip um
+i mean who boots off sata anymore anyway
+like what are you a peasant
+so is it because
+the ahci or whatever
+nah dog nah dawg hci that's two hci
+that's pleb that's pleb sata stuff
+you know who boots off sata pleb
+yeah yeah you know you got like this is
+this is a ball and gaming machine you
+got the rtx 2080 you got the you got the
+10 700k overclockable gaming processor
+right you got the one one might say sata
+is never mind
+yeah so there's so there's an m.2
+somewhere
+um it got it's satis like
+sat is like that's lame you know it's
+lame it's lame i mean it's pretty it's
+pretty but
+no substance to it
+there's
+there's m.2 covers one also that i think
+that the
+um graphics card is is over where the
+m.2 slot is
+so
+um
+okay i'm going to give you i'm going to
+give you a half
+i'm going to give you a half a tech tip
+to go along with your previous tech tip
+pci express only the tip yeah nvme nvme
+ssds are available with all sorts of
+interfaces
+there's u.2 there's m.2 there's pcie
+all kinds of different interfaces
+like
+pcie to go into a slot that's one of the
+kinds of interfaces for an nvme ssd
+it's not plugged in then you know what
+so that's why this bracket is not filled
+all right see you later okay so it's in
+one of those boxes all right bye-bye
+nice knowing yeah all right let's drop
+in on chris
+let me try let's drop in on chris chris
+i got some good news for you my man
+okay you look like you could use some
+good news
+you look uh you look francis what what
+what i want what's the good news linus
+the good news did i win the lottery the
+good news is the posty bros as i've been
+calling them
+i'm sure you can imagine why they have
+that nickname the posty bros
+have asked for a tech tip and i would be
+happy to share it with you
+i see oh the postie bros have
+interpreted ah they have interpreted my
+tech tip correctly
+they have found the answer
+um
+the tech tip was that booting from sata
+that's like pleb stuff now you know
+um and then there was oh my gosh
+i tried every cable but the right one
+are you kidding me
+[Applause]
+sorry go ahead i'm listening sometimes
+the cable is not is he posted now i
+actually can't see him
+sorry becca trends he's on my screen
+it's about time he got it oh my god he
+got it ladies and gentlemen
+oh man go ahead so yeah about that uh
+tech tip yeah yeah i'll take that the
+tech tip um so you know sata booting
+from saturn that that's for plebs okay
+and then there was a half a tech tip to
+go along with it and that's the nvme
+drives come in all kinds of flavors you
+got your m.2 you got your u.2 you got
+your pci express you know slotted ones
+you got your slotted ones
+um right so if you were going to try and
+boot your system you might want to
+consider that sata is for plebs okay you
+got a high-speed gaming system here you
+know you don't want to boot that off
+sata
+uh
+so you might want to
+you know and there's lots of different
+lots of different nvmes they're not all
+m.2. that's all i'm trying to say okay
+that's all i'm trying to say
+lioness while i got you here did you
+guys do anything funky in the bio so you
+guys can do that right you know i just
+wanted to remind you of one of the rules
+of the competition you are not allowed
+to perform a bios reset
+oh of course no no i uh
+i'm this if it takes me too long i'm
+this close to taking a little nickel out
+and stuffing it back in
+but i hear you but i think that should
+answer your previous question about uh
+whether or not something is being
+you know has been tinkered right
+you guys
+wait
+did you disable dim slots you guys are
+butt heads oh my god
+when you disabled xmp
+come on man
+what what what what what what i don't
+even know what you're talking about all
+right see you later let me ask you this
+micros
+if you put this gpu at gen 1 i'm going
+to be so mad
+you're just talking about the gen 1 on
+the gpu okay i don't think he's found
+the pcie nvme ssd yet i don't think
+that's in the system no it's not so he's
+going to have to interpret that tech tip
+and go find it and chris has shown that
+he's had a little bit of trouble
+seeing the tech tips through seeing the
+tech through the tips you know
+right yeah i think he's just in his head
+trying to like solve what he's currently
+working on and maybe bypassing the
+little advice that we're throwing his
+way
+uh
+uh what's that chase chris
+out of his box did he but i don't think
+he's put it in the system okay chase
+pointed out to me that chris did
+actually take the nvme ssd out of its
+box
+or like he had the box in his hand but
+he does not appear to have actually
+installed it i don't i don't see
+anything there i want to check in on the
+posty bros though they still have not
+managed to light up those corsair fans
+but they're in windows so that's
+far ahead than what christopher's in add
+another hub that's true but they still
+haven't lit up the corsair fans remember
+this is tech support challenge rgb
+edition not windows edition
+like where else did this go okay we're
+going into the toasty bros right now
+this is so much dry man yes i can't wait
+for like computer troubleshooting to be
+an olympic sport
+i can tell you right now none of the
+five people participating today would be
+competing because you know i would be
+having a lot of trouble with this these
+systems are these are some broken oh hey
+how you guys doing there uh
+i couldn't help noticing you've got uh
+no rgb on your corsair fans what's going
+on with that
+so yeah we have still not plugged in
+that um we were actually thinking about
+and i don't know if this is a bad thing
+for us to do but could we go ahead and
+run the benchmarks to get the scores we
+need to get those points and then go
+back afterwards and do the rgb and cable
+management or is that not okay uh i
+think what you guys need to do is finish
+building your computer and attempt to
+benchmark it and it's finished say it
+i'm afraid
+i can't get around
+he said he thinks he what he thinks we
+need to do is go ahead and finish the
+computer first and then go benchmark it
+yeah and since i'm since i'm in charge
+whatever i think is how it's gonna have
+to be
+well it's not that we can't i mean we
+just uh we were choosing to wait if we
+could because
+what our name is looking like i don't
+know what our times are we don't know
+where christopher e is at quit stalin
+what are you a communist
+hey yeah i have one other question if we
+oh okay stalin good good
+yeah we're rushing we're rushing
+be russian
+all right uh
+well
+i will say this i will say this you guys
+i feel like you've got time
+but don't squander it
+is that fair to be treated yeah is that
+a fair paradigm i would say that works
+thank you all right all right that
+doesn't count as a tech tip you still
+got one tech tip
+all right can we can we drop out dimitri
+yeah
+oh they were talking see you later all
+right dimitri
+linus why are they having so much
+trouble getting these corsair fans lit
+it's not that hard corsair is i mean if
+the if there's anything corsair's good
+at it's slapping their brand name all
+over everything that they make it
+shouldn't be a challenge to find the
+corsair box and connect the corsair
+thing to the corsair box why is this why
+is this still not done
+i think because these fans come with
+that uh
+four pin pwm connection plus that
+additional rgb connection which is
+proprietary for the box and maybe
+in the mid middle of all the cable
+management like they
+have like zip tied something or put them
+away so maybe it's hard to find them in
+the midst of the chaos we can't see the
+back of the system which makes me think
+that it's a huge mess that they can't
+even figure out what is what
+that's that's kind of my hypothesis yeah
+that's fair
+that's fair that's probably it i want to
+check in with actually no i want to uh
+talk through how people uh how people
+win
+uh the competition so
+there are four goals guys the
+competition goals are to keep their cpus
+under the maximum temperature of 55
+degrees while running three consecutive
+blender tests bmw 27 classroom and fishy
+cat they need to achieve each computer's
+specified minimum score in unison
+superposition with the default 4k
+optimized settings and they each have
+their own score based on the exact
+hardware that they are using so we built
+these systems benchmarked them
+broke them and then sent them to them
+they need to configure create and
+configure a cohesive theme for the rgb
+capable components and the case and
+install the quake 2 rtx demo on one of
+the two and a half inch ssds and get to
+the second checkpoint on medium or on
+nightmare to score some bonus points now
+unlike last time it is not just a time
+challenge
+so it's not just who finishes first it's
+who finishes best but you do get a few
+bonus points for having the best time
+back to bets dimitri
+based on how the toasty bros are
+proceeding with their system
+functionality
+but just completely stalled on cable
+management and rgb who are you calling
+now
+i'm still kind of maybe sticking with my
+initial response uh just because they're
+already in windows
+they figured out i guess the
+bios uh all the errors that are in there
+i guess we'll see when they run their
+first benchmark
+um but i will say that i'm hopeful for
+christopher just because once he figures
+out the cable management his rgb is
+already set once he figures out that
+that nvme ssd and he boots into it he
+might have the upper hand in doom
+because uh i mean he was he was bragging
+about his fps skills earlier so
+maybe with those bonus points yeah uh
+you know that's a good point also i mean
+ah i'm gonna have a hard time i'm gonna
+have a if this is a tie i'm gonna have a
+real hard time awarding the toasty bros
+the best score for you know their rgb
+configuration if they don't do something
+about that cable management
+chris is investing significant time into
+making sure that his cables not only are
+plugged into the right places
+but even actually kind of looked decent
+like i'd say the back of chris's machine
+right now looks better than the front
+of a jack and match machine
+yeah you're right well the fact that
+they haven't got the rgb torque for the
+bottom fans is a concern for me but
+in terms of like them cleaning up the
+cables that is definitely
+some something to take note of that's
+going to be a time sync especially
+because cable management is one of the
+times where you can actually make
+additional mistakes like rgb connectors
+in particular the addressable five volt
+five volt rgb connectors are notorious
+for coming popped off of things when
+you're trying to you know cinch your
+cable management tight or whatever the
+case may be
+let's go ahead and pop in on christopher
+because he looks like he is pouring his
+soul out to the camera here i think i
+think he's in the bios right now but
+yeah looks like
+hi chris how you doing chris are you all
+right
+so i i don't know how you guys disabled
+the
+drives and the bios i'm trying to figure
+it out i'm so lost
+have you installed
+all the drives into the system
+yeah i mean i have all the sata i mean
+unless there's a way to mess with sata
+ports on the motherboard
+they're no they're going into the
+motherboard
+now this is going to be like a little
+throwback to our previous discussion
+about that mini tech tip that linus had
+provided do you recall that he said
+something about
+sarah being
+for plebs and perhaps you should never
+mind them
+and there's other ssds that
+maybe a roaming around somewhere else
+there's you guys did not hide an m.2 you
+guys did not hide in m.2 and don't
+forget don't forget tech tip 0.5 there
+there's lots of different kinds of nvme
+ssds
+there's just no way
+i mean
+there's a whole shipment that came you
+know
+there's just nowhere like there's a hole
+there's a little shipment with all kinds
+of things in it
+that your door may not need
+i don't want to believe please please
+please
+there it is
+i think i think we have the the sound
+that we we wanted to hear yeah i'm gonna
+i'm gonna
+i'm about to go get the logitech c922
+and just scream into the microphone as
+loud as i can
+open the baby what's that
+well what's that he's got there what's
+the day what's that thing he's got there
+that's a ssd got the pci express ssd
+with the rgb
+when you're operating on the budget my
+channel does you don't buy this product
+hey if it helps at all
+if it helps at all i didn't buy this
+product either gigabyte graciously sent
+over their aorus pci express uh ssd for
+our with rgb complete with rgb for our
+system here the blingy rgb you got to do
+it all right all right well thank you
+very much gigabyte i will happily chuck
+this in
+all right christopher we were just
+talking with linus that we appreciate
+your cable management work and the time
+you're putting into it we feel like
+that's going to be an advantage for you
+um
+something tells me linus doesn't value
+it as much as i would hope
+well actually looking at it the second
+time linus i i think we can take it back
+yeah we might have uh we were looking at
+the back and we kind of figured if the
+back was anything to go by the front was
+probably pretty good but i think we put
+our words before our brains there
+are the toasty bros playing with the
+fans again
+okay we need to get back over to the
+toasty bros oh that makes me feel so
+much better
+uh
+gentlemen oh yeah you only have one so
+hi gentlemen hi why the ever loving hell
+are you guys working on the fans again
+oh my god why is it on here again
+linus listen okay we we can't get to the
+usb ports
+and they used to be headers we can't get
+to the usb headers with these fans so
+i'm just having to leave them off at
+this point like
+i'm having to take them off so many
+times i don't like these fans i don't
+trust me i don't but the corsair fans
+have no usbs
+yes so which which usb fans are you
+talking about to actually plug in the
+usb for
+so let's say like the corsair n hub to
+be able to control it
+off of usb so we're having to backtrack
+by taking the fan out on access usb
+ports for the
+tenth time
+and there's no other way to access the
+mei
+at least from our knowledge of this case
+okay all right no no that yeah that's
+fine no no i'm just i'm just asking i'm
+just asking this is just that this is
+like a small hand device there's no
+other way to access it i refuse to
+believe it no no i have i just have very
+small hands so you know
+for for me i think getting in there
+not to give you guys any uh you know
+anxiety or anything
+but uh there's some exciting stuff going
+on on the other side of my screen here
+wow that's um that's it's bro
+it's hopefully that should be the sound
+of encouragement for you guys to uh get
+your stuff to do better you know
+do better better
+be better
+be best
+[Laughter]
+all right okay all right gentlemen
+well um yeah you uh you keep it up you
+keep it up all right let's uh head back
+over to chris i want to talk to chris
+right now i have an idea i'm being
+stupid
+really
+just tell me tell me it'll run
+it'll run
+oh
+don't worry dude don't worry dude i talk
+to myself all the time when i'm
+troubleshooting pcs
+oh did you guys disable the internet too
+come on disable the internet that's not
+within my power that's not within my
+power only south park can do that they
+got the big pain they got the big purple
+linksys router okay you just gotta
+unplug it and plug it back in
+you know al gore personally don't you
+no
+all right so you're headed back into the
+bios uh
+see you later can i chat with you
+dimitri dude this is driving me crazy i
+have now watched both teams on multiple
+occasions watch this watch this he's
+going to go right past it
+he's going to drop into this screen the
+first thing he's supposed to see is that
+his ram is not configured correctly
+and watch it he's not going to see it
+again
+what what what does shown exactly is
+just uh
+it would say single channel
+it gives you a little visual
+representation of where your modules are
+installed so first of all see on the
+left there on the left there right there
+under where his freaking cursor was see
+right right above it right above his
+cursor oh
+he's hot he saw it he's he's got his
+he's got it
+because but then he look looked into
+there and probably he's confused as to
+maybe he's like mine is playing tricks
+with his eyes you know he just he just
+went
+he went past it oh no
+he's gotta at least realize that only
+two sticks are showing and he's got for
+even if he doesn't know about these rgb
+blanks for those of you who are tuning
+in now there's there's rgb ram sticks
+that aren't even ram they're just rgb
+blanks even if he doesn't know about
+those he's got to know that he installed
+four things and there's only two showing
+up all right what is it chase if you
+want to give a tech tip to both teams
+you could tell them to look at the
+packaging that we sent them for the ram
+i'm not giving them any tech tips chase
+chase is trying to go easy on them i'm
+content to let them run single channel
+forever if they can't spot that
+it's right but what about the postie
+boys have they configured their or they
+got lucky with the with the placement
+the installation i don't think bears is
+configured in dual channel either i
+haven't seen them pop into the bios
+recently though
+but i'm fairly sure that theirs is just
+as just as broken
+now what is chris even looking at here
+is he well he did recognize that his
+land was disconnected right he has no no
+connection so he's probably in the bias
+trying to find it
+but
+i mean
+if you don't know exactly where it is in
+in like an asus bios you just go one by
+one trying to figure out which setting
+you'll be in you know what's really
+funny about that is to me
+going through and like
+enabling
+or disabling
+lan
+is such a it's such an obvious
+troubleshooting step but it occurs to me
+that it's one that i haven't really used
+in the last
+five years
+yeah for sure it used to be that
+on-board land would cause problems and
+so disabling it was a perfectly
+reasonable and normal troubleshooting
+step and therefore going in and
+disabling it and re-enabling it and
+stuff like that as as part of your
+troubleshooting for a system
+was just sort of about as routine as you
+know resetting your ram to stock speed
+pretty much or like disabling your
+onboard audio to see if you know that
+helps you know like some issue where the
+system is blue screening because the
+driver for your
+you know rando weird onboard network
+controller or audio controller is so
+garbage that it like causes your system
+to not boot like that was just normal
+stuff but onboard audio for that matter
+too and networking has gotten so good
+these days that
+you just kind of take it for granted and
+it makes sense that if you're relatively
+new to the game it wouldn't even occur
+to you why would you know where that is
+for sure plus
+the additional challenge of this
+particular competition is the fact that
+they cannot reset the bios or like load
+optimize defaults so that is another
+challenge where you don't know what
+could be
+broken inside the bios and i mean there
+could be so many settings that you guys
+could have disabled so i guess maybe in
+that oh there we go we can see him
+dancing so maybe he's realized that he's
+turned it back on again uh i don't think
+so i think that's like a prayer dance
+yeah i think that's just a hopeful dance
+and he still hasn't he still hasn't
+reconfigured his memory that's like
+my rage my rage is building over this
+incorrectly configured memory issue here
+it's driving me but how is your how are
+you with rage when we look at postie
+bros and they're still dealing with that
+middle fan oh my gosh
+no they're
+still
+still working around with these stupid
+system fans
+oh
+okay we've got some people saying for
+the love of all that's good why don't
+they just reset the bios because this
+time around we call this the steve rule
+it's against the rules
+hmm the steve rule like it yeah the
+steve rule
+you know what isn't against the rules
+though is telling you about our sponsor
+for the stream today right here in front
+of me
+is exactly the package that
+hundred of you can qualify to win just
+by checking out the details in the video
+description inside you will find yeah
+see look at this
+it was supposed to be an ltx thing like
+this is a serious like giveaway you guys
+intel is giving away 200 grand worth of
+cpus and coolers all right so serious
+sign up for the giveaway okay
+they're giving away 200 core i9 10 900k
+golden samples these are one of a kind
+ladies and gentlemen well 200 of a kind
+but you get the point the point is these
+are not something you can even buy
+with the cryo cooler that you will also
+receive
+so that's in here as well so this was
+made in as a part okay well the
+packaging is
+pretty bare whatever the point is
+it's in there it's a partnership between
+intel and their cooling partner for this
+one cooler master there's also an ek one
+but you'll win the cooler master one so
+that is a sub ambient thermoelectric
+chilled cooler okay and that puppy can
+take this golden sample cpu to anywhere
+in the neighborhood of 5.7 to 5.8
+gigahertz under lightly threaded loads
+like some games for real-world
+performance gains and this too can be
+yours all you need to do is enter the
+giveaway by following at intel tech on
+twitter and retweeting their sweepstakes
+for a chance to win the giveaway closes
+at 11 59 eastern time on december the
+first oh fun fact december the 1st
+that's the birthday of my best friend in
+elementary school
+maybe i'll uh maybe i'll think of him
+when i'm thinking of all the 200 10 900
+k's and sub ambient coolers that intel
+is going to be giving away
+probably not though i'll probably be
+thinking of the 200 grand in hardware
+that intel just gave away to viewers of
+our stream here
+just as amazing as your transitions my
+friend well done that was beautiful
+that was absolutely beautiful dimitra i
+love it what is chris doing can we
+please
+wait is he already playing quick
+he's already he loaded in
+okay all right we're going into chris uh
+hey chris what are you doing
+i'm gaming you gave me a gaming pc
+uh-huh okay so this is is rtx yeah
+actually okay yeah rtx is definitely
+enabled it's looking good can you let us
+know if you're on uh nightmare or just
+trying to 100 on nightmare mode okay wow
+all right so i know this is a more of a
+as i like to call it a boomer shooter
+but i've actually played quake quite a
+bit
+tell me it isn't ladies you could laugh
+at me all you want tell me this is a kid
+for a game for zoomers um yeah i can't
+say anything unfortunately
+oh
+[Music]
+i gotta say
+you're doing pretty good you got some
+yeah i've played this i've played this
+quite a bit actually this is uh this
+unfortunately this is something that i
+feel not as dubbed
+now tell me something did you
+specifically practice up prior to the
+stream
+no i've actually played this game quite
+a bit my dad loved like old shooter
+games like this
+played a lot of stuff
+what do you think of the rtx edition is
+it does it add to the the nostalgia
+uh it definitely looks it's like
+it's like reliving an old memory but
+like in hd
+wow look at him go ladies and gentlemen
+he knows he knows where they're coming
+from
+ladies and gentlemen this is how it's
+done
+damn damn
+my gosh i've played this myself and i
+die within three seconds and i'm a cs go
+player yeah
+see these big guys they have an attack
+pattern if you move up close to them
+they'll swing at you but they won't
+shoot
+wow
+now this is something that there's a
+tech tip and a half right there ladies
+and gentlemen
+yeah definitely
+okay all right um yeah
+you know what i wasn't i wasn't sure i
+wasn't sure if i
+what even is going on here
+do you want me to show you the rest of
+them they're secrets in this game every
+every
+every quake every doom game has secrets
+you know this wait does that mean he
+gets extra points by discovering the
+secrets no i'm not giving him any extra
+points but what i am definitely giving
+him is full credit for being not full of
+bs when he said he thinks he's going to
+outplay the toasty bros in this game i
+cannot imagine i cannot imagine them
+even
+coming close to competing with this
+now when
+well i guess he just has to go through
+the level all right
+yeah chat's all like pog champ basically
+basically
+like dude at this point they're like oh
+my streamer is not that dumb thank
+goodness
+wow you're doing really good man well
+done
+yeah i actually might die here yeah your
+health health's a little low dude
+health's a little low dude
+so far all right maybe we shouldn't
+toast maybe we shouldn't jinx you next
+time sorry man all right we won't
+distract you won't distract you go ahead
+you go ahead all right let's pop in on
+the toaster bro see how they're doing
+i don't know he's back hey you got your
+fans working looks like ah look how
+colorful yes we are rgb dub
+you got the ssd lit up you got the uh
+other ssd lit up okay so you guys think
+all your rgb is lit up in the system now
+oh god uh i us i believe so no no i'm
+just asking to hold differently i'm just
+asking it's not a leading question it's
+just a question this whole
+yeah i know i think everything yeah yeah
+it's just not the right colors okay cool
+cool and do you think you guys have
+solved any you know performance issues
+that you might run into anything like
+that
+um well we're trying we're battling
+internet
+at the moment for some reason uh the lan
+uh port is it's not even like flashing
+anything for us so we're not sure if
+maybe we don't have something
+um plugged in correctly
+okay and what is the uh what what is the
+network port part of
+the motherboard
+and what controls the motherboard
+um
+what controls the motherboard matt
+the cpu i mean
+dig deep drivers dig deep dig deeper
+than drivers
+what's up but you're on the right track
+with drivers yeah what's a lower level
+controller than drivers
+bios
+hey interesting
+okay dmitry do you feel like that was
+bullying
+no that was a free tech tip they should
+recognize that is there such a thing as
+helpful bullying you know
+i don't know yeah
+well yeah i guess
+i guess any any
+any helpful is not is not a definition
+of bullying so we're safe there
+yeah exactly exactly all right chat
+wants to know where people are at in the
+competition let's give them an update it
+looks like they've both figured out the
+case fan configuration they were in a
+pull pull configuration which was going
+to be a dust nightmare uh they figured
+out the case fans being plugged into the
+wrong controller module so all the case
+fans are spinning and the rgb is lit
+they have both diagnosed the broken
+8-pin connector for the graphics card
+they have both
+not managed to figure out that the ram
+is running in single channel which is
+driving me absolutely
+bonkers
+they both have the boot drive installed
+i don't think chris has figured out that
+his sata cables
+are
+not working but then again
+he was supposed to install quake 2 rtx
+demo on one of the two and a half inch
+ssds and get to the second checkpoint so
+you might have installed it on the nvme
+drive did he install it on his boot
+drive
+we should probably we should probably
+check in on him before he actually
+completes the the challenge here um they
+also both figured out the poor
+application of paste on the cpu and the
+front power and reset switches so the
+hardware they are pretty much done with
+but and it
+also seems like the the bios stuff has
+been a bit of a challenge for both of
+them but they've found that xmp was not
+enabled
+disabling disabling of the cores i think
+they both found that through enabling of
+the xmp right
+i think they've both got their cores
+enabled but like that's the kind of
+thing that
+it's sort of baffling to me because one
+of the first things i do when i pop into
+bios is you know poke around make sure i
+don't see anything misconfigured because
+a lot of the time the defaults will be
+things that i would consider to be
+misconfigured for example
+sriov is a feature that i use relatively
+frequently so i will pop into the bios
+and like make sure it's enabled um you
+know one of the things that i'll also
+check for is what kind of power profile
+behavior am i going to expect am i going
+to get intel default behavior or has the
+motherboard manufacturer enabled
+something like multi-core enhancement
+which is going to increase my
+performance but also my power
+consumption i'll just go in and i'll
+check these things and the minute i boot
+up windows i fire up task manager okay
+uh my bios told me my ram is running at
+speed x but what does task manager say
+are there is there any conflicting
+information are all my core showing up
+is it running in dual channel these are
+all things that you can figure out
+without even installing any utilities
+just a simple task manager and it looks
+like neither of them really did that
+chris is like hey windows game game game
+game game here we go boys
+i'm surprised how quickly he jumped into
+that as soon as windows got got loaded
+yeah very impressive because also
+it seems like maybe he hasn't figured
+out that that the ssd doesn't actually
+have a drive letter so maybe he he has
+installed them on the nvme drive and i
+don't think neither of them has figured
+out the ssd has a different drive letter
+and therefore it's not showing up let's
+drop in on him let's drop in on him
+because it seems like he's kind of
+looking at stuff right now
+where is it hey chris
+what's up i just wanted to remind you of
+the uh rules of the competition
+um the one of the one of the challenges
+is to install the quake 2 rtx demo on
+one of the two and a half inch ssds and
+get to the second checkpoint
+yes where did you install the game chris
+oh so i i noticed that i couldn't find
+two of the drives in boot but they were
+definitely plugged in and they were
+turning on so it looks like someone
+decided that you know when you put in a
+say to drive normally they come with a
+name and someone took away their name so
+i gave them their name back
+names you say hmm
+names
+[Music]
+what'd you call them
+i call them i call them uh dexter and
+elizabeth and they are getting along
+just great
+that's great to hear that's tremendous
+okay well that's wonderful so i'll just
+question for you then did you complete
+the checkpoint challenge with quakertx
+installed on a two and a half inch ssd
+or on a different ssd
+two and a half inch okay
+good well done so we can actually check
+that off then can we
+yes it was specifically on dexter the
+benchmarks are on elizabeth okay
+all right
+so
+oh that's very interesting then so you
+get
+five points for that plus three for
+completing did you complete it on
+nightmare
+of course
+of course you know what i don't want to
+talk to this guy anymore let's go talk
+about toasty bros i've had enough of his
+crap
+let's go talk to him this is usb2 cable
+okay so yeah i think it's plugged in all
+right posting bros how are you guys
+doing there's i'm just guaranteeing the
+software no mirrorboards are working
+again yes how you guys doing up up in
+there
+good we're starting one of our many rgb
+software installs we got the network
+driver working so i think we're good it
+was disabled in bios what yeah
+oh wow
+who would have done such as that do that
+come on that's rude
+it's rude
+just
+see you guys are going to stick with rgb
+yeah it looks like what about now is it
+working
+now i have a question between two of you
+who will take over the quake demo who's
+the better fps player between who's the
+real gamer um well i don't know we both
+equivalently played about the same
+amount of games and i feel like we're
+both in a very equal level so i might
+just do the mouse while he does the
+keyboard
+can we get extra points if we beat it
+like that i'll allow it
+no no no extra points unless you beat it
+on nightmare like that
+then
+um
+i would say if we've been on nightmare
+like one with mouse one with keyboard
+can we get like double what it was
+original actually you know what hold on
+let me think hold on a second well the
+judges need to confirm the judges need
+to confirm okay see you later see you
+later
+i think we should let the chat decide
+oh
+well that's a good that's a good point
+yeah can uh can one of my one of my
+stream attendants here whip up a quick
+straw poll for me here and hit float
+plane with it please
+should we allow
+the toasty bros to earn a three-point
+bonus
+if they play it with one of them
+operating the mouse and one operating
+the keyboard at normal difficulty
+well he did suggest if uh we would get
+the they would get the extra points if
+they play on nightmare
+so that's that's what i said but even on
+regular difficulty it's pretty tough
+yeah
+it would be tough okay chat's like no
+but hold on a second guys have you ever
+tried to do that
+because i have tried to do that
+it is not easy and that game is
+extremely unforgiving like that is not
+some you know battlefield go hide in a
+corner and and rock myself to to health
+in 10 seconds game okay like you run out
+of health you die
+um
+man i lean towards i lean towards that
+it should be worth something extra now
+christopher play you know what you know
+what yeah forget it forget it we're not
+gonna let the audience decide we're
+gonna let christopher decide he's
+experienced in the game
+i think i think it's fair i think it's
+fair to let him decide okay let's pop in
+let's talk to christopher because he was
+freaking out over how many rgb
+programs there were
+i get when i run this for the first time
+yo chris how you doing
+um
+so
+i'm all right i'm running super position
+now yep um i'm a little nervous
+so
+from
+what i think
+i don't think you can disable
+i don't i don't think you can disable
+dim slots
+and i only have 16
+gigabytes and i have
+four sticks in
+hmm
+thinking
+i'm thinking
+the
+my thought is that maybe you gave yeah
+four sticks of what
+of ram
+i'm i'm boring
+i'm i'm starting to think that you maybe
+you gave two of these sticks a vasectomy
+wow that's
+the definition of a low blow sir
+i'm trying to i'm trying to tell i'm
+trying to tell you that these might be
+blanks
+did you give me blanks
+well you sound like my wife but um
+there's only way to uh there's only one
+way to
+well you got three kids lioness come on
+you know it's gonna study
+all of them adorable by the way okay so
+i got a question for you chris um you go
+ahead you you work on that you work on
+your blank uh blank tech tips or
+whatever you got going on over there um
+but i got a question for you
+the toasty bros have suggested that they
+think it should be worth extra points if
+they play the quake demo
+on normal difficulty but with one of
+them operating the keyboard and one of
+them operating the mouse do you think
+that that is fair
+happily no honestly give them double if
+they can do that if they can do that on
+normal difficulty i think i thought he'd
+be into it
+dimitri have you ever tried it
+i i've tried the game but i've never
+tried doing the
+separate hands chris have you ever tried
+it's gonna be difficult i've i've tried
+it with uh super mario brothers with a
+friend okay so that's the difference
+everybody who is against this idea
+has not tried it and everybody who's in
+favor of this idea has actually tried it
+it is not i don't want to go let it go
+okay i'm not going to offer them double
+because trust me i've been in your shoes
+scrapyard wars many a time
+tech showdown i always do this i'm
+always like i will not only concede this
+but i will go one step further and it
+has cost me victory more than once
+my hubris my hubris so i will offer them
+three extra bonus points or three bonus
+points not extra bonus points three
+bonus points at normal difficulty if
+they can play it together
+all right okay let's pop back in on the
+toasty bros and see how they're doing
+like i'm really confused
+i'm sure you guys have you guys are
+gonna like what you're about to hear
+jack matt we have some good news for you
+guys dimitri
+you give it to me so we just spoke we
+just spoke with chris and he
+was the deciding factor whether or not
+you guys get the extra points if you
+play
+one on the mouse one on the keyboard
+but not on nightmare difficulty regular
+difficulty to make it uh a bit of an
+easier challenge for you but still a
+challenge so if you get if you win
+you will get extra three points
+wow okay on top of your all right
+christopher is such a sweet guy have you
+guys ever done that before i'm just
+wondering no i've never like this sounds
+like a setup man this sounds like a
+setup well i remember um the only the
+only reason i even thought of it was
+like pewdiepie back in the day like with
+uh was it amnesia or whatever okay like
+he was like the one to pioneer that so i
+don't know okay cool love it um one
+other update guys is feel free to
+complete the challenges in any order you
+want i don't care anymore i changed my
+mind we're already two hours into this
+oh okay all right see you later okay
+can i just talk to dimitri for a minute
+okay so did chris figure it out
+yeah he took out two sticks and he
+looked at them and he's populating the
+back and i guess well the only way to
+find out is
+whether or not they show up in the bios
+and also i'm not sure if he kept the
+dummy
+dim sticks in there or he just removed
+them completely interesting i'm gonna
+have to deduct points for his rgb scheme
+if he doesn't keep the dummy sticks
+and configure it correctly oh yeah for
+sure i mean that's less rgb you don't
+drgb if i
+the tech support challenge rgb edition
+like what that's true for sure for sure
+four sticks look so much better than two
+it does
+this might just be a troubleshooting
+step for him though he might just be
+trying to figure out like what the crap
+is the difference between these things
+right
+but you said they're they they might
+have like the the
+the actual code names and like the yeah
+the model numbers they got product names
+he's got a phone like come on man right
+you can tell he's puzzling over this
+like he's he must just be
+just baffled by the unfathomable
+stupidity of a product like this
+that serves it costs it costs like 70
+percent as much as actual memory like 75
+as much as actual memory but has no
+memory on it it's just a light you put
+in your memory slot
+oh man that's ridiculous now i saw some
+people in the chat asking well hey hold
+on a second if the toasty bros can get a
+three-point bonus for completing the
+game with one on the keyboard and one on
+the mouse what about christopher well
+christopher actually already earned his
+three-point bonus by beating the game on
+nightmare difficulty or getting to the
+checkpoint on nightmare difficulty so
+he's already got it that was just him
+being gracious and
+allowing them a chance to get a bonus
+because i think he's pretty confident
+that they would not be able to complete
+it on nightmare
+it's really interesting how chris's
+approach to problem solving the ram
+issue it's just totally different from
+what i would have done
+he got into a benchmark and was like
+hey
+there's no such thing as a four gig
+stick of ddr4
+wait yeah there is
+so why how did he know how did he know
+that he had four sticks and 16 gigs
+wasn't enough he saw that no he he saw
+it was 16 gigs but like in eight
+capacity i think uh either no he saw
+them in the bios right right beside each
+other and they said eight and eight god
+instead of like
+but he stopped showing the
+but he saw it in the bios and didn't see
+that they were in the wrong dang sloth
+yeah well either way he's running
+superposition now let's see this is
+where we're gonna find out if he managed
+to enable all of his cpu cores
+so he's supposed to get
+uh
+14
+800 as a minimum so right now is going
+to be moment of truth whether or not
+he has everything configured correctly
+and he can move on to the rgb
+oh my gosh the rgb stuff is just
+makes me nervous man what are the toasty
+bros doing have they just been staring
+at armory crepe for the last like 10
+minutes here oh my god the armory crate
+download that's yeah
+sometimes when it updates it just takes
+a while and maybe it's trying to detect
+actually the armory crate might be a
+good
+software here because it might detect
+all the ssds the the gpu
+not sure about the kraken cooler but at
+least that way you can configure
+multiple rgb stuff without having to
+download but it's not their own specific
+software
+it's not working so
+now what
+now do they know that they have all of
+the rgb software pre-downloaded
+they do
+both teams that they have okay
+wonderful
+and have they found all of their drives
+at this point why don't we pop in on the
+toasty bros and see if all their drives
+are showing up
+just straight yeah
+hey guys how you doing bag
+uh we're having internet pictures again
+oh there goes zach there's that
+side panel yeah for some reason our our
+internet keeps going in and out on the
+actual computer i don't think it's
+anything
+um
+it might just be our cable so we're
+trying a new cable
+tell us that we're totally wrong
+got it uh no they're they're now that
+you have enabled the ethernet port in
+the bios you
+should not have any any network related
+issues from the gear that we sent over
+okay gotcha
+one thing you guys can try this then if
+you want to make better use of your time
+since this is something that wasn't
+supposed to be part of the challenge one
+of you could swap the cable while the
+other one like i don't know installs rgb
+software or something like that because
+it's all pre-downloaded gotcha so
+just saying
+oh it is is it all pretty where is it
+pretty downloaded too uh okay yeah
+yeah oh well
+yeah so there you go you guys should
+have all the new software that you need
+all right fantastic do you notice the
+benchmarks or we did notice the
+benchmarks were linking to a network
+drive was that intentional i assume or
+are we gonna have to re-download stuff
+[Music]
+that's if you ask yourself that question
+once again
+a network just oh yeah uh i don't know
+just look at the look at the hardware in
+the computer
+and see how many drives there are and
+how many drives you have bye
+oh
+okay
+see you later
+i love i love your
+coming in and out you know
+bye
+that's what i do they may be blanks but
+they're exciting uh all right so chris
+um
+how are you doing oh wait are we talking
+to chris right now we're i don't know no
+we're
+we're not hey chris
+chris
+my buddy my pal what what's going on
+that's a bad super position score for
+this pc this is a fast computer it's an
+intel gaming computer
+with the rtx you got the rtx 3080 in
+there what's going on with your score
+my guy i take out the blanks the score
+drops you're giving me faulty ram what
+you want me to do about it
+wow this is very very very good now how
+sure are you that it's faulty ram
+uh i don't think it's faulty ram i mean
+it's telling me in the dram status there
+right now there it's running at 21.33 no
+no i mean the other ones
+the other ones i mean i look at it it
+says
+it says no dram on it
+ah no
+so if it's running at 21.33 megahertz
+then
+what is that just uh
+is it faulty
+i mean
+if it says no dram and then it is no
+dram is it faulty
+so you want me to fill the slots
+i'm not saying anything i don't want you
+to do anything i just want you to i want
+you to lead a happy life and
+you know
+bring lots of joy to your friends and
+family around you and
+make lots of money you know like i just
+i want nothing but the best for you
+chris
+you want me to make lots of money is
+there a position open at uh lmg or
+um
+well yes actually but i don't believe
+that you have a canadian work permit so
+unfortunately i think you're done
+yeah rejected immediately boom come on i
+want to go to vancouver
+it is a pretty great city very expensive
+though very expensive it's very pretty
+so um yeah well you know what uh good
+luck diagnosing your
+superposition
+um score there just remember that it's
+important for superposition that you
+have excellent performance
+from your gpu your ram and your cpu
+okay
+based on the benchmark score that he got
+that i saw was 14
+100 so he is slightly below his target
+which means that maybe the low power
+mode in windows is enabled and he hasn't
+checked it out maybe well the ram is
+running at a really slow 21
+so that should fix things up if he
+enables xmp but i wonder
+why he didn't realize that
+xmp would would fix that maybe he just
+wanted to run it see what see what he
+gets
+i also i have not see okay neither of
+them have mentioned re-enabling cpu
+cores
+which leads me to believe that neither
+of them has figured it out because in
+addition to us disabling cores on the
+cpu we also disabled hyper threading and
+that could be the difference between the
+14 000 points that christopher's getting
+now and the 14 800 that he needs to
+match our pre-competition benchmarks
+he
+he does still have a tech tip he does
+still have a lifeline so if that's the
+only problem he has left
+we could still help him fix it
+but he has to ask for it he's got to ask
+for it he he does but there's also
+how often do you go into the task
+manager and check if you're hyper
+threading enabled you know it's one of
+those things where
+you don't think about these things as
+often as perhaps you would assume in
+these challenges i have a geeky
+confession one of the first things i do
+whenever i have a cpu with a ton of
+cores is go into task manager and switch
+it into per thread view so i can be like
+yeah look at all the threads
+i would notice i would definitely notice
+right i do that too so i would notice as
+well like i built a system for um
+the badminton center that my kids train
+at um to capture footage from the courts
+so that they can i'm not allowed to
+attend the the tournaments that they run
+there in person be due to covid um so i
+wanted to be able to watch his games and
+so i was like okay well i'm just going
+to equip your entire badminton center
+with cameras on every court and then
+i'll like bang in streaming machine so
+that i can so i can watch my son's
+tournament
+that's so cool that's that's so nice of
+you yeah that video is coming um
+i mean it's totally selfish i just want
+to watch my son's games it just so
+happens that i don't know what cordy's
+going to play on so i need to equip the
+entire place with cameras that's all um
+right
+no no no i mean i i like i worked with
+the owner and like you know we're doing
+it as like a donation and stuff like
+yeah yeah it's nice he's aware of it
+it's not just like you just going in
+there just pushing it installing cameras
+in it uh yeah but no it's definitely it
+was inspired by something that i wanted
+to do and i thought oh gee i'm sure all
+the other parents would like it too
+anyway point is uh i recently built that
+machine i used a threadripper 1950x
+because i needed lots of cores lots of
+pci express because i've got uh two uh
+quadruple 4k capture cards in there
+but i didn't need a ton of single thread
+performance i was like oh yeah i'm gonna
+i'm gonna use my my old threadripper
+that i don't really need for anything
+anymore so i put it in there first thing
+i did
+open up task manager this is not even a
+system i'm benchmarking it open up task
+manager
+change the view i'm like oh yeah look at
+all them threads
+for sure
+i mean that's the that's the legendary
+you know
+social media share when you get a high
+uh
+thread cpu it's immediately load them up
+or not to screen share everything you
+know you gotta exactly that's what i'm
+talking about all right
+why don't we pop in with chris and see
+how he's doing on his super position i
+think hold on before we don't pop us in
+yet chase dmitry should we just ask both
+of them to show us their task manager
+because
+i don't want this to take forever and
+like right we're not all toasty bros we
+can't all swap out if we need to go pee
+so like let's uh
+i i want i want them to go look at the
+task manager does that think that's okay
+let's do it let's do it let's do it
+let's pop in on chris first
+no please just let me
+hey chris how you doing bud yes
+can i i ask something we have a request
+for you can we can we see your task
+manager
+my task manager mm-hmm
+oh god what's on here and then the
+performance tab
+and cpu
+could you just change the view of the
+cpu graph for me to logical course
+you're gonna have to tell me how to do
+that one uh right click
+change graph to logical processors yeah
+there we go
+uh how many are there
+eight
+hmm
+wait this is a
+is it see you later
+hey how you guys doing we've just got a
+special request um could you guys do us
+a small favor uh-huh uh do you mind just
+popping up your task manager here real
+quick
+popping up task manager yeah task
+manager it's a fun game i like to play
+um did you just drop over to the uh
+performance tab there for me
+i just want to check something
+i oh that does look good can you change
+the cpu graph to um what do we want
+logical
+that's not really what i wanted you to
+look at but um that's interesting too
+but uh if you could just go ahead and
+uh change the logical process change to
+logical processors view
+for the cpu
+and uh your screen's a little blown out
+for me how many how many are there
+i see one at this moment in time oh you
+gotta right click it right click it
+change graph to logical processors
+so it's it's not allowing us to do that
+it's just it's grayed out
+yes
+oh you gotta you gotta right click on
+the graph like on top of the graph area
+yeah oh i'm trying here
+it's not an option we do see that it
+only has one core though we see that
+it's saying it's 3.79 gigahertz one core
+one logical processor
+um so we assume that threading is
+disabled and cores are disabled
+well
+i mean all right bye bye
+or or this just sucks this is just a bad
+process
+okay i get speaking sorry
+speaking of the processor this stream is
+brought to you by intel
+and this is a freaking huge giveaway
+that they're running intel is giving
+away
+two hundred thousand dollars worth of
+gear over the next week
+you could be
+the winner
+of one of these this bundle is a core i9
+10 900k 10 core gaming processor that is
+well let's just put it this way a little
+special
+oh yeah
+hand picked by intel's engineers this is
+the finest of the finest of their
+silicon with the best overclocking
+capability that they can muster there
+are only 200 of these kits in existence
+they were created for ltx 2020 rest in
+peace and now we are giving them away as
+part of this stream today but wait
+there's more not only will you get a 10
+900k processor but you will also get
+a
+well whatever it's in there a cooler
+master master liquid sub ambient cryo
+cooler all in one to go with it and when
+combined these puppies can hit as high
+as 5.7 to 5.8
+gigahertz
+5.7 to 5.8 gigahertz in lightly threaded
+loads like games for real-world
+performance gains all you got to do is
+follow at intel tech on twitter and
+retweet their sweepstakes for a chance
+to win we're gonna have the link in the
+video description the giveaway closes at
+11 59 pm eastern time on december 1st
+and is available to residents of usa uk
+and canada except quebec i'm sorry
+quebec but you guys probably know why we
+can't do it because quebec
+all right
+let's go back to the view i want to see
+what chris is up to wait a second is he
+already back in super what's he doing
+can we yeah looks like he's been running
+the benchmark already and i guess we're
+just about to see
+what what the benchmark scores he he's
+gonna get by the way those those
+gigahertz on those uh intel
+gold processors my gosh that's awesome
+yeah sorry dude i i i if i could get one
+for you i would but there's literally
+only 200 of them
+sorry man
+sorry man thanks thanks i'll just enter
+the giveaway you know i i don't get my
+luck prevents you from doing that to be
+perfectly honest with you so there you
+go yeah maybe custom maybe customs will
+but
+yeah
+bulgarian postal service
+oh yeah yeah that won't that will never
+arrive to me in time wherever
+all right can we pop in on chris
+hey chris
+yeah what's up um i'm just wondering
+like how's your uh how's your cpu doing
+there bud
+i i enabled i remember enabling hyper
+threading and i know you guys like
+disabled all cores but one and i enabled
+that is did i miss something
+hmm so you enabled processor cores
+earlier and hyper yeah i hit yeah i
+enabled all and i enabled hyper
+threading oh okay all right since i have
+eight logical cores and sixteen threads
+did i mess something up
+oh i thought you said you had only eight
+logical
+like threads before okay well let's have
+a look at your score oh wait no i got it
+okay
+i will say that that score looks quite
+promising you you are higher than your
+minimum yeah okay let's see what's the
+other question all right see you later
+chris
+oh i'll see you later
+oh you got a question okay all right all
+right all right yeah is this this attack
+do we have
+uh well there's not strictly speaking a
+time limit oh
+yeah so uh see you later
+okay
+i love you goodbyes man i'm all done can
+we pop in on the toasty bros here real
+quick
+oh my god look at that cable management
+okay how are you guys doing
+do you think that will fit i guess brute
+force that
+now are they both allowed to touch the
+computer at the same time
+it's just a question just a question
+well i'll put it this way you guys are
+kind of behind now so i'll allow it
+well i mean i didn't really say that
+i've
+said more of like um
+you're kind of behind you guys are kind
+of behind now yeah
+um did you by any chance find any
+irregularities in your cpu configuration
+yes pretty quickly we realized that the
+um hyper threading was disabled and
+there was only one core enabled so you
+got distracted by the rgb you know the
+pretty lights yeah oh that's rough
+we're now both doing it again that might
+have explained some of the uh that might
+have explained some of the performance
+challenges you guys were having trying
+to like install applications and stuff
+because uh right
+especially with network single core
+today is not the best
+um
+does your camera operator have an audio
+feed from me
+can their camera operator hear me yes
+yeah yeah
+okay uh can i just see can i see that
+side panel bulge can you get me a a
+profile view of that side let's see the
+bulge
+i just i want to do it
+i've seen way worse don't touch it
+because it might yeah that's actually
+pretty good that's that's almost flat
+yeah
+it's not that flat okay all right all
+right i'll allow it i'll allow it i'll
+allow it
+[Music]
+all right so are you guys ready to start
+running benchmarks or what no
+yes yeah that's we're just our rgb is is
+not good and we're just gonna be honest
+about it but um we're having so much so
+many issues getting the software to work
+that
+uh unless you force us to we'd rather
+just take a loss in the points at this
+point really okay but is it possible the
+software wouldn't install because you
+had no cpu cores
+um well we tried to get he said it was a
+possible trick i tried again we could
+try again plenty of options
+to choose from that we were given
+is there a particular software that's
+not working for you
+don't go back to the driver
+it is the
+oh the aura sync control
+okay that's the first thing we're trying
+to do is the aorus sync control
+okay
+have you guys uh tried running uh any of
+the benchmarks yet are you gonna stick
+with the rgb stuff first and then do the
+benchmarks after is that the strategy
+we're thinking about converting to just
+doing the benchmarks now okay we'd like
+to just do the benchmarks and then if we
+have time sure the problem is i i'm
+gonna be honest i think we're gonna
+waste everyone's time if we try to get
+the rgb stuff working all right i think
+we'd be better off starting with
+benchmarks if you guys want to pivot go
+for it it looks like that is installing
+now though doesn't it pivot
+pivot okay they're pivoting no i just
+extract
+yeah pivot egg all right let's check in
+with uh christopher here
+oh no is he doing oh wow are you really
+that's actually really good
+wait what is this
+chris really
+are you even serious right now
+[Laughter]
+it's actually very good pixel art i
+gotta give you credit yeah
+lidas i would not
+i would not
+be allowed to do this job if it wasn't
+for my
+twitch chat and my twitch community and
+they deserve this and if it feeds i fail
+if it meets
+if it means that i don't make it
+then at the very least they know that i
+care about them
+all right
+why do you why do you say you won't be
+able to make it i i feel like you're
+in a pretty good position based on your
+benchmarks and oh really
+okay well dang
+now you're gonna be more confident
+are you real that's what you're trying
+to do are you animating pepe
+you ever heard of pepe d
+elias
+he's one of my favorite emotes
+are you serious right now you are
+actually drawing more than one pepe
+he only takes four frames and in my
+opinion
+pepe is more than just
+he's more than just you know more than
+just an emote
+that's so funny
+i cannot even fathom what is happening
+right now
+um have you even spent any time on the
+rest of your rgb
+on the what
+well you have an entire rest of your
+system so for those of you who are not
+familiar with what chris is doing right
+now he is configuring the the rgb led
+matrix on the front of this inwin case
+and it actually flips between uh you can
+you can flip it between multiple images
+that was how we had lttstore.com on
+there before but he is
+he's actually animating the front of the
+case
+and he's doing a really good job with
+that pixel art i gotta say i'm
+impressed i've never i've never seen
+anything like it well done
+thank you i appreciate it sorry if this
+is a waste of your stream
+oh my god
+but you are ah well not ahead you you
+have completed your goal number two
+which was the
+union super
+super position and you finished the rtx
+demo so you are kind of in the last two
+stages of rgb and temperature stuff yup
+this is true
+so keep it up hopefully hopefully some
+confidence boost back in there hopefully
+hopefully
+all right
+well uh all right thanks for that let's
+go back to let the judges confer for a
+little bit here
+okay
+uh
+okay
+oh wow so it is actually animating oh my
+gosh
+that is freaking incredible
+like i don't even know what to say i i
+could not have imagined anyone doing
+that i just expected like
+you know a nice cohesive color scheme i
+didn't expect anyone to try to animate
+anything
+yeah when i first saw him draw those
+green pixels i was thinking that maybe
+he's gonna go for the green theme and
+like maybe he wants to do some sort of
+art on that matrix but
+i did not expect that which which we got
+to give him you know it's a it's a
+creative take on the
+on that front panel okay sure uh can i
+check in with the toasty bros real quick
+again here because it looks like their
+benchmark run is about to finish any
+time now and if they complete this
+benchmark and quake then they will be
+fully caught up hey guys
+hiya yes how's your uh how's your
+benchmark coming along here is fps look
+like about what you'd expect from a 3080
+um
+you know honestly i've never done this
+benchmark so i have like no coin in it
+we're at 4k we're getting around 100 fps
+okay we take on average
+okay and the score you guys sounds
+pretty solid you're aiming for around
+fifteen thousand points fifteen thousand
+fifty points
+did you just leave that one he's just
+like forget these guys
+yeah we tried running the blender
+benchmark and it was saying i was trying
+to connect a server because we're still
+having that internet issue so i don't
+know what we're going to be doing in
+that position here it won't run locally
+for some reason uh crazy idea if you
+guys use the i believe that board has
+wi-fi
+so crazy idea if you guys use wi-fi and
+just tethered to a phone just for the
+purposes of communicating with their
+server i don't think there's any heavy
+stuff you need to download so that would
+be a way to get it done we're low
+oh wow we're a little bit below but how
+much oh it brought me at 15. you're off
+by about a hundred hundred
+oh my god
+interesting do we need to like are we
+allowed to overclock or anything
+i don't i don't think that's i don't
+think it's in the rules that you're not
+allowed to overclock
+i mean we can technically that's not
+what we did to um
+to achieve this score
+uh
+man okay uh
+i'll allow it
+can i can you pop me out with dimitri
+again here
+dimitri should i have allowed that
+mean it's not against rules because they
+just have to achieve a minimum
+points but they also have to take into
+account the temperatures for when they
+do run the blender benchmark because
+they cannot exceed 55 degrees celsius on
+the cpu
+and so that could bite them in the butt
+if they overdo it with the overclock
+trying to beat the score but not taking
+into account the thermals that they will
+have to also take into account that's
+true so
+what i don't know yet is if they have
+solved the dual channel memory issue
+when we opened up task manager they were
+all like hey there's only 16 gigs of ram
+but then they kind of like yeah they
+kind of got distracted they kind of
+pivoted away from that
+and
+i think that that could easily be the
+difference modern processors
+like the 10700k that those guys are
+running in their machines
+do want
+mondo memory bandwidth and cutting your
+memory bandwidth in half is obviously
+not going to give you the best possible
+performance
+oh that could be it that could be i mean
+i'm
+i'm now going going back to the question
+on whether you asked about who i think
+will win and it looks like christopher's
+on a slightly better path i mean he's
+spending time
+[Laughter]
+that's amazing
+that's really good okay can we drop in
+on him
+i'm sorry
+he's perfect
+look at him go this is not even
+this is unbelievable chris i cannot even
+believe that you put this together
+i just i'm just going to make the rest
+of it
+[Laughter]
+that's probably a good approach because
+the whole idea about having a cohesive
+rgb system is
+for something to to look like it's part
+of the same ecosystem so okay
+all right hold on there's there's an
+important video on this i think it was
+uh
+uh man what was that now chris something
+i did want to point out is that one of
+the challenges does require a certain
+thermal target to be hit and you need to
+have your panels on before you run that
+one
+okay got it i can do that okay all right
+that's uh that's a video that i made um
+demetria can you be quiet on watching a
+tutorial thank you
+sorry
+no problem i appreciate it
+all right see you later chris yep see
+you later bye
+oh
+look at that attractive man there
+love it
+look at this guy he just exudes
+confidence
+i just you know if he told me how to rgb
+my pc i'd believe it
+i absolutely you better believe it i
+love that i love he's using your guide
+to win this challenge
+yeah well in it i just talk about
+the color wheel and how to color sync
+and what to do if you're using multiple
+different rgb peripherals that don't
+match up so exactly the point of that
+video you're welcome
+oh that's freaking awesome
+all right what are the toasty bros up to
+here i want to see
+i want to see the main page of this bios
+here can can we check in on them for a
+second
+hey guys can i just see something real
+quick
+yeah what's up uh can you press f7 for
+me please
+f7 yeah jackson hit f7
+thanks that was all i needed okay uh
+i'll go back to talking
+he's checking to see if the ram is
+working bro
+all right maybe they'll uh maybe they'll
+figure this out now
+they're looking at it and he was
+mentioning about the the memory and like
+why they're not in the slots that they
+should be
+okay
+man i'm i'm rooting for them i'm rooting
+for them come on guys it's nothing to do
+with
+xmp it's nothing to do with xmp
+and they still have the four slots
+populated so they haven't figured out
+that two of them are dummies yep
+that's not very nice
+i mean they're not running the
+competition right now but you shouldn't
+call them dummies
+i realized how that sounded
+dimitri i was talking about the ram
+i never knew you as like a a wicked you
+know burn kind of character you're
+always the nice tech community guy
+that's true but sometimes you know i
+like to throw
+the shade
+[Laughter]
+oh i love that shade lifted all right
+i'm back to being nice i love that you
+can do that on cue
+it's freaking awesome
+yeah for the power of the remote
+okay so
+ah
+they've got they're doing they're still
+he's enabling and disabling xmp i think
+he's trying to see if it changes the the
+layout but they're looking at it sorry
+they're looking at it let's drop in
+let's drop in on them let's drop in on
+them maybe maybe a mini tech tip i don't
+know a setting off the top of my head so
+tell me something do you guys need a
+tech tip yep
+sure give us a tech tip all right i have
+a tech tip for you i got a tech tip for
+you
+how many ram sticks do you guys have
+installed
+yes we have two and we have four
+installed we realize only two are
+working we're trying to figure out how
+to correct that right but how many
+ram sticks do you have installed
+these
+are they like dummy sticks just for the
+rgb they very well might that would
+totally make sense why they don't look
+even because i noticed that right off
+the bat that
+you see how much closer these two are
+than like these
+i mean that could just be like these two
+that we have to take out
+see you later
+bye-bye i was just waiting
+bye
+what is christmas doing all right they
+figured that out i'm so happy we got
+through this i don't know if they
+figured out dual channel yet though man
+well they will
+they they have detected those dummy
+memory and they will have to make sure
+that the memory that they will be using
+on the motherboard is running dual
+channel because they're not going to get
+the score
+but then
+well let's let's see let's see if they
+can figure this one out but
+are you are you watching what what's
+happening with christopher because he is
+populating the frog man everywhere he
+can
+green
+rgb he's populating it on that
+uh kraken
+pump cooler design which is awesome
+oh my gosh
+he knows he still has benchmarks to run
+right
+like this
+no he the only thing he has left is that
+cpu benchmark with the with blender and
+that's a temperature test right he
+doesn't need an actual score for it
+that's true
+that's true you're right but for all he
+knows there could be something wrong
+with the city oh my god
+[Laughter]
+okay sideways would we deduct points for
+it being sideways
+yes
+okay all right but also to his credit it
+is incredibly difficult to find that
+setting in the camp software on how to
+rotate the graphic
+i had to contact nzxt for it because i
+couldn't figure it out i couldn't figure
+it out either
+yeah
+so that's a tech tip nzxt if dimitri and
+i both had to contact your tech support
+it was too difficult to figure out and
+you should do better
+come on oh man this is unbelievable
+okay let's pop back in on the toasty
+bros here
+where's your investors we probably
+should have put those other sticks back
+in hey john it was just like we just
+took them out we never put them back in
+can i just uh
+have a look at what you guys got going
+on there okay that's very interesting so
+uh
+okay yep i yep okay bye
+yep
+dual channel
+thank goodness dual channel it looks
+like but now did you hear they're unsure
+what to do with the other sticks and
+i don't know if we're gonna be deducting
+points of the if they don't include them
+in the final build but i'm not sure if
+chris also populated the two he did and
+we gave him a bit of a hint we gave him
+a bit of a hint so i feel like we should
+give the toasty bros a bit of a hint but
+they can run this benchmark without the
+the dummy sticks in they don't affect
+the score in any way
+they're they're only powered by the
+slots so let's let them go ahead run the
+score i think what they're going to find
+is that this is
+going to meet
+the bar that they're supposed to meet
+and then they can move on they can they
+can move on to quake rtx
+right they're in a rough spot they're in
+a rough spot right now christopher is
+going to have to have some serious
+thermal problems in order for the toasty
+bros to pull this one out and they were
+out ahead for so long
+for so long
+i mean i said twice that they will win
+but looks like they've just been stuck
+on replacing that bottom fan a thousand
+times and then
+and they enabling disabling xmp profiles
+but well i mean christopher it looks
+like he's on the corsair installation
+for iq so he's on that last part of rgb
+installation but
+as we have the penalties for the minus
+one for all the additional rgb software
+that is not necessary so that also might
+play into the the total score in the end
+you know now that's an interesting
+strategy can you imagine the toasty bros
+basically just say okay look we're gonna
+forgo
+the
+a big chunk of the five points that are
+available
+for
+a good rgb scheme
+and then chris goes and installs a bunch
+of extra utilities and they ultimately
+end up tying it
+is that possible
+it is possible
+it's possible yeah it's possible because
+i mean toasty bros it's not like they're
+gonna get a zero out of five like they
+did manage to get everything lit up like
+what's the what's the requirement here
+hold on let me let me just pop this let
+me just pop this open here
+configure and create a cohesive theme
+from the rgb capable components in case
+i mean i think they'd have to at least
+get a point for having everything
+illuminated don't you think
+yes for sure is everything illuminated
+100
+if chris installs you know three or four
+too many rgb tools
+he could actually lose this even if he
+gets a five out of five for his scheme
+but i feel like he's approaching this
+from a methodical way of like installing
+corsair iq for
+yeah for the corsair fans i'm not sure
+how he's controlling the thermaltake
+fans i don't know if he's already got
+the thermaltake software in there it
+looks like it they're green to match his
+pepe theme so i suspect they're working
+properly now
+and the memory is green already too so
+he's
+he's like really coming up to finishing
+the rgb equation and like gonna have to
+move on to the temperatures
+all right i'm surprised he's saving
+temperatures till the end but i guess
+the fun part
+he's in the fun part right now
+especially after how hard that screwed
+over jay last time
+i mean i would have been going for like
+the toasty bros are doing now i would
+have been going for performance first
+and then let me figure out this rgb
+stuff i think looking at the uh the
+scoring rubric now can we pop in on the
+toasty bros because i believe their
+benchmark is about to wrap pretty
+shortly here
+let's see if they did it
+hello hey what's your confidence level
+like guys
+it looks like the numbers are higher so
+i feel pretty confident i feel like i'm
+about to just like eat my words here by
+the end what was the problem then
+oh my goodness it's still low
+ah
+what the hell okay um
+you are slightly higher than before what
+did you guys change
+but like only check out the dummy ram
+modules and then put it back in dual
+channel
+is the memory running at
+xmp
+frequencies
+xmp is running at 3 600 megahertz
+interesting
+so
+so what's your memory running at
+3 600 megahertz
+okay and your cpu cores are all enabled
+hyper threading's enabled
+yep
+eight core 16 threads
+very interesting and did you guys do any
+overclocking or tuning or anything like
+that
+no all we did was go in and uh change
+out the memory modules and then reboot
+hmmm very
+drivers interesting nope you shouldn't
+need any drivers
+you know what download anything i think
+you guys are close enough that we're
+just gonna allow it and we're gonna go
+ahead and allow you guys to move on
+okay got it okay
+all right
+best of luck guys
+gracias festival right next all right
+chase uh go ahead and drop me in with
+dimitri please
+it looks to me as though chris is
+getting ready to complete his thermal
+testing
+was that blender he was installing there
+actually it's really hard to tell what
+he's installing it could be more rgb
+utilities can you drop us in with chris
+actually
+why did thermal take rgb plus revert
+hey chris how many rgb utilities have
+you installed so far oh my gosh uh okay
+thermaltake
+glow
+uh iq
+i'm trying to install aurasync but for
+the motherboard light but it's actin
+funky for me
+um nzxt cam software
+and i'm trying to figure out which msi
+one to use now i think we i think it was
+mentioned in the rules
+that the
+that the
+the pcie ssd was acting a little weird
+with rgb so i'm just gonna leave that
+one a rainbow
+but i think how many is that i don't
+even know
+got it okay okay
+uh just remember that while it is good
+to have a cohesive theme
+it is minus one point for every
+unnecessary piece of rgb software
+yeah
+you are right well okay this
+so here here's the tricky part so the
+pcie ssd is technically gigabyte correct
+uh yes it is
+should i even though i cannot change it
+should i leave it on here
+the gigabyte software if i were you
+based on what i know about the rules
+which is that unnecessary rgb software
+is bad and that you know that that thing
+can't be configured properly because
+there's some flakiness
+um
+uh you know i think that's pretty i
+think the answer is pretty obvious
+all right i hear it loud and clear all
+right see you later
+see you a bit um but before we before we
+go just a quick reminder that when you
+do eventually get to the temperature
+benchmark with the uh
+the render blender test
+that the side panel should be on yes i
+will close up the system
+okay all right let's drop in on the
+toasty bros
+hiya
+now i see you guys are installing rgb
+software some more
+is that chris
+yeah he just he was accident put into
+the group oh that has now been removed
+oh okay now i see you guys are
+installing rgb software again are you
+sure that you want to invest your time
+in rgb at this point
+so we cannot get the internet thing
+figured out so jackson's actually going
+to get because we don't this board
+doesn't have wi-fi on it so we had to go
+get a wi-fi adapter for it uh there's no
+wi-fi thing in the box or anything so
+he had to run to our other area and pick
+up a wi-fi adapter so we could actually
+run the benchmark for blender because
+they won't let us without internet
+connection for some reason
+i'm using my airpod right now
+yeah
+wait is there's no wi-fi
+is it the motherboard doesn't have wi-fi
+oh sorry okay is it the z490 uh a
+a
+yeah okay sorry yeah i did think it had
+wi-fi um i don't know if this is going
+to work because we don't have a driver
+for it unless we run in the other room
+and grab it i guess yeah because we have
+to set up this we have a wi-fi adapter
+but i don't know if it's going to like
+plug and play it might need a driver so
+we're gonna have to set that up okay
+kind of throwing for a loop at the
+internet issue
+yeah that's very bizarre because we
+really didn't do anything to it internet
+wise and uh chris's machine has not had
+any internet issues
+i mean other than the disabled adapter
+in the first place
+which which you guys have already
+enabled right it's just
+yeah it's a nail okay so i think we'll
+be able to get this wi-fi to work plug
+and play we're going to turn that so we
+don't like
+okay yeah yeah yeah yeah yeah
+look away from that
+right in yeah
+my feed was so blurry i think it's
+probably okay but that's good to turn
+away from that's
+that's good
+okay i'll let's uh
+send me off to dimitri please
+but their temperatures look like they're
+under control but yeah this this whole
+ethernet stuff is uh throwing them into
+a loop a little bit yeah that's really
+unfortunate that's not the kind of thing
+that we would have any way of um
+anticipating that they have like uh
+maybe there's an issue with their
+network switch or something like that
+that's very very unfortunate but
+if it helps at all i don't think it
+really affected the outcome of the
+competition very much uh it seems to me
+that christopher is
+kind of running away with it at this
+point i mean he's doing so much extra
+credit configuration right now that it's
+kind of ridiculous
+i'm i
+i'm excited to see what the final rgb
+product looks like for him but he's
+sticking to the green
+definitely sticking to the green
+oh man
+that is but he still hasn't run his
+temperature benchmark so imagine if when
+he does that and the temperatures are
+um
+not what they would be ex not what they
+that we should expect that would throw
+him in their loop but right now looks
+like the idle temperature is from toasty
+bros at 29 is perfectly under control
+yeah i'm sure under load this thing
+would be well we can no longer see
+chris's through the uh
+the screen on the cpu cooler because
+he's got a dancing pepe
+going on there instead
+now it looks like his graphics card
+which i think he was just in msi's
+utility it looks like his graphics card
+has no working rgb on it at all right
+now
+which is interesting
+on on christopher's
+yeah i think it has some some rgb
+loop
+on there but
+he hasn't come to configure that yet
+oh got it okay
+all right
+well let's pop in on him
+and maybe encourage him to go ahead and
+run the actual benchmark
+oh
+hey chris hey chris oh are we are we
+talking to you are we talking to
+i was thinking it might be a good idea
+for you to run your for you to run your
+bloody thermal benchmark at some point
+all right i'll get over to it i do have
+a question um
+so i'm i'm installing uh msi mystic
+light for the graphics card but it's
+saying that this platform is not
+supported for it i'm i'm unsure why
+interesting um
+so
+i'm not sure what to do with that
+i think and it's not recognized in
+at some point we just gotta run the
+thermal benchmarks and that's what we're
+gonna do right this second all right
+sweet see you later
+see it a bit
+let's drop in on the toasty bros
+i can move this over
+all right i am so excited for just to to
+witness this dual play are you guys
+ready
+don't take this you'll see all right
+yeah don't feel pressured by this but uh
+let me put it this way
+you guys need these bonus points so i'm
+rooting for you here
+i'm ready
+you guys are you're a little behind
+right now you're a little behind but i
+believe in you
+here we go so you only got to get to the
+second checkpoint
+oh boy
+no no no no no no no no no no 18 hell is
+it is it
+maybe don't distract them
+i know i'm sorry we don't normally we
+don't normally practice
+that's not well that's not gonna work
+real quick just try it doesn't say he
+has to beat the enemies it just says get
+to the second checkpoint
+is that is that allowed can we just try
+to speedrun it if you guys get to the
+checkpoint we don't care how you do it
+and you can also
+and you can also go ahead and to just do
+it
+as an individual in nightmare mode in
+case you're behind okay
+yeah in case this just feels wrong now
+yeah
+oh boy jackson oh
+okay so they're going full speed here
+ladies and gentlemen
+oh boy oh oh they're dead no
+dang it oh that's rough yikes
+that was rough that was rough
+dimitri do you think they have also
+underestimated the difficulty of
+nightmare
+or a hundred percent
+because i had not played this game on
+nightmare and watching chris play i was
+like
+for sure
+but it's also one of those things where
+you need to strafe and you need that
+hand to mouse
+uh hand to mouse keyboard to mouse
+coordination otherwise you're not
+getting past the guys and like 100 you
+need you need the health so
+at least they're trying the nightmare
+mode now so that they can
+get that out of the way and then you can
+tell already they don't have the
+confidence
+yeah they it's slowly kind of
+i mean chris has had so much fun with
+the rgb and i feel like this our next
+rgb section for the
+postie boys might be a little bit of a
+bottleneck you know yeah i don't think
+they're gonna have time honestly
+i think this might be settled before
+they finish even though we actually
+eliminated the time constraints as a uh
+as like a primary
+criteria
+for tyrion sure
+so this is what's going on like i'm
+looking i'm watching them i'm watching
+them play and it's like yep they got
+that fps skills no problem
+but what chris had was
+quake 2 skills
+oh yeah and that's the difference
+he even visited some secret rooms i mean
+come on man
+that was ridiculous
+totally ridiculous
+totally unexpected sure
+oh like he had a better weapon by this
+point already i forget how he got it
+yeah i don't i don't either now he's got
+oh there we go he
+might use the grenade there uh
+he's gonna blow himself up oh that's
+rough how much health does he got for 20
+got hit again
+what is this is this a flare or a
+grenade what even what even is this
+what's going on here
+yeah i mean i'm just not that familiar
+with this game
+well the thing is they could bypass this
+bench this game altogether and just kind
+of minus five on the points they just
+traded out they just trade it out there
+we go
+no mandy who's a better gamer nah man
+get out of the way i'm gonna do it nah
+bro yeah
+is he going the wrong way
+no no no no
+i think he's going backwards now oh
+maybe there's just an ultimate path
+that could be
+that could be something that if he's
+aware how i'm like testing
+there we go
+or maybe this is just a distraction
+you think jackson's doing something
+behind the scenes
+no
+no
+so wait but looking
+well looking at christopher right now
+looks like he's closing the panel he's
+preparing for that benchmark run yeah i
+think he did it first
+just to see what the temperatures were
+like i didn't see it because the the
+stream wasn't high enough resolution to
+notice but it looks like i think he
+totally forgot man
+let's drop in on chris let's see if he
+was just testing or if he totally forgot
+about it it's not even there
+oh my god
+uh hey did you forget to put your side
+panels on before running your benchmark
+what no
+i wouldn't have done something like that
+really because i just i had noticed that
+you'd run the benchmark before and now
+i'm noticing that you're putting side
+panels on now which is sort of the
+opposite of the
+order that that would normally be done
+that that's crazy oh man
+i um
+i just
+i don't know what to tell you i just i
+yeah all right got it
+little systems looking uh systems
+looking wait
+systems looking uh can you pop me and
+dimitri into our own chat again please
+is it just me dimitri or would he have
+been better off just leaving his pepe
+front panel and not touching anything
+else because those thermaltake fans are
+worse than they were at the start
+well i think it's because the rgb
+software hasn't loaded yet so what we
+were seeing is like the default
+something yeah i didn't realize that was
+rebooting i thought he was just putting
+the side panels on with the system
+booted which is what i would normally do
+yeah yeah me too oh my god
+are you watching the speed running over
+on the other side here
+yeah it's rough they just swapped out
+again they just changed out again
+here they go no
+wait so are they at the first checkpoint
+now no no this is still the very start
+this is the beginning they keep dying
+because they don't know how to
+to fight the guys and i mean like chris
+mentioned there's like there's a
+particular way to
+to go around like the enemies so they
+have an attack pattern so you're
+supposed to like go close so that they
+may lay and then pull back and shoot
+them and then getting closer they melee
+and yeah oh man
+jack good match
+no
+in their defense this is how i would
+play quake as well just being like an
+fps
+you know i wouldn't know either
+there's a tactic to it oh yeah
+oh okay
+well looks like uh christopher is
+running the last the last uh
+goal here and we're gonna
+looks like he's in 46 so he's way below
+the 55 degrees celsius mark so yep
+looks like these attempts are right
+around right
+okay
+it's close ladies and gentlemen
+and you know what actually i guess now
+is a perfect time for me to give you
+guys a treat dimitri are you also
+monitoring the stream
+yes okay this is going to be worth it
+because
+what's that he's kind of monitoring he
+just told me he is
+no no like the live version
+yeah yeah yeah okay so guys we've got a
+pretty exciting announcement oh no
+okay i will give you the exciting
+announcement after i get to a shout out
+for our sponsor one more time here
+tech support challenge rgb edition is
+brought to you by
+intel and intel is accompanying it with
+an absolutely
+massive giveaway they are giving away
+200 000
+worth of cpus and sub ambient cryo
+coolers to go with them you will get if
+you are one of the 200 lucky winners one
+of these packages and inside you will
+find not just a core i9 10 900 k10 core
+processor but also a golden sample
+version of it these puppies right here
+have been pre-screened by intel they've
+been hand-picked as the absolute best of
+what intel silicon can do and with the
+cryo cooler from cooler master that is
+also included in the package they are
+capable of as high as 5.7 to 5.8
+gigahertz in lightly threaded
+applications with thermals under control
+thanks to the thermal electric cooling
+of the cryo cooler it's pretty freaking
+sick we've tried it out there are real
+world performance gains to be had in
+games and this now can be yours all you
+got to do is follow at intel tech on
+twitter and retweet their sweepstakes
+for a chance to win the link is in the
+video description the giveaway closes at
+midnight on december 1st so 11 59 pm
+eastern time december 1st and is
+available to residents of the us uk and
+canada except for quebec
+i know everyone would love for it to be
+available everywhere we really did do
+our best but that was all we were able
+to pull off
+i'm sorry we'll try to make it up to you
+guys at some point
+now
+the moment we've all been waiting for i
+don't have a preview of the stream what
+do they see right now
+ah
+uh i'm flying blind here ladies and
+gentlemen i'm flying blind here it is
+we have been teasing this
+the abcs of gaming
+the first
+in what i expect to be a long and
+illustrious writing career for one linus
+sebastian
+a children's book a children's board
+book for all the young gamers out there
+and i would like to start
+by reading you guys
+the first page or the first couple of
+pages okay this is once a lifetime
+opportunity okay
+let's let's hear it i'm listening i'm
+ready man this has been such a project
+i'm so excited for this one the abcs of
+gaming an alphabet book for little
+gamers
+dedication page
+for my little gamers
+a is for arcade
+do you want to have some fun insert two
+coins please player one
+b is for button
+pushing these is fun to do can you touch
+the one that's blue
+and look at this we even found a printer
+who was able to make the purple and blue
+not look the same boy did we ever go
+through a lot of printers
+c is for concert
+we're inclusive here this ain't no pcmr
+stuff your friends are here it's time to
+play maybe they will stay all day
+d is for dungeon
+scary things might lurk inside but
+you're too brave to run and hide and you
+know it goes on for the end but of
+course that is not
+how we are going to market this product
+to you know the broader audience out
+there
+instead we have created oh i'm so
+excited to show this to you guys we have
+created the first ever commercial that
+we've actually made for ourselves this
+is it this is the sizzle video for the
+abcs of gaming hit it suck it gaming
+want your kids to suck less then you
+need the abcs of gaming new from linus
+media group don't be fooled by the cute
+little pictures this book is hardcore
+your kid will quit wedding beds
+dang it there's still audio the audio is
+the best part i know
+chase
+there's audio there
+oh yeah dimitri says there's audio okay
+start it again don't try it all right
+give it as a gift don't have friends
+fight anyway it's the perfect bridge
+between screen time and dream time get
+yours now at lttstore.com the abcs of
+gaming can you spell phoned battery's
+not included
+all right
+all right
+well
+kind of ruined it by pausing it but
+that's okay apparently the audio was
+fine so hopefully you guys like it
+we had a lot of fun making it it's like
+really silly but uh
+definitely definitely a blast so
+uh the announcement is of course that it
+is now available on lttstore.com it is
+right
+it's up right
+okay yep it's available on lttstore.com
+you can get yours today
+um
+theoretically
+at barring any sort of unforeseen
+horrendous complications in shipping it
+should be here in time to give as a
+christmas gift if you have anyone with
+young children or who's expecting or
+whatever the case may be
+move fast if you guys want to get one we
+do have a bulk shipment coming but this
+advanced air shipment is only a few
+hundred units and it was much much more
+expensive to bring in but we wanted some
+of you to get a chance to get it before
+christmas so please do go ahead and get
+it right away if you want it so there
+you go
+um
+mousepads were delayed another couple of
+weeks shipment issues it's like covid
+it's q4
+it's like the world is the world is
+crazy all right let's uh let's have a
+look at how our contestants are doing
+well it looks like
+uh
+we still have oh there we go they jumped
+into the
+the bottom but looks like christopher is
+also having some issues with the the
+cooler
+oh interesting what does he do now he he
+had he had uh unscrewed it maybe to
+check the thermal paste or maybe to
+reapply it or something but maybe the
+temperatures were not uh to his
+expectations but
+that's that's a curveball right there
+okay sure wow let's drop in on chris and
+see how he's doing
+yeah
+that's as good as it gets for me
+that's it uh that's it
+yo i'm chris
+chris how's it going i got a pepe on the
+side i got pepe d
+he's jamming how's your temps doing bud
+uh i i didn't i opened a hardware
+monitor i didn't see them go over 55
+once
+so are you done
+i'm i'm i'm pretty sure i'm done unless
+i forgot something all i did was turn
+the the cpu block just now but uh yeah
+no i'm
+i'm pretty sure i'm done all right can
+we pull everyone into the same channel
+did they really wait what did did we
+miss it you missed it you missed it you
+got to be kidding me okay see you later
+christopher drop us in with the toasty
+bros oh okay
+what happened
+uh ladies and gentlemen did you did we
+just did you did you guys just get to
+the second checkpoint with both of you
+playing
+on normal yeah medium yes we went to
+medium and we did it
+why wow
+yes we made it
+that's awesome we we missed it can you
+can you just play just play for us a bit
+show us how you're doing this this is
+crazy we can try if we can we had to run
+past okay let's just go speed run mode
+we only have like 20 hp so
+what this is
+go upstairs upstairs i mean that that is
+some skill guys oh
+this is ridiculous
+you gotta be kidding me
+oh my gosh
+back it up
+where this way
+what are those oh my god oh no oh
+all right all right can you guys drop us
+all in the same top enough yeah you guys
+you guys did it you're amazing
+you guys are amazing okay cool all right
+that was so cool all right drop us into
+uh
+okay
+okay so this is it guys
+unfortunately we're gonna have to call
+time here
+we're gonna have to call time so chris
+how's it going buddy how's it going
+hi jackson
+jack if you're there what's up dude i am
+so
+i am so in pain like
+all right let's jump let's go through
+the competition goals here so
+do not exceed a cpu maximum temp of 55
+while running blender now
+ah
+toasty bros did you guys manage to run
+blender
+we got it to run but it definitely was
+not going to be exceeded
+all right chris did pull it off so
+that's a five and we'll give the toasty
+bros a three there you know run it but
+not quite meet the requirements we'll
+call it a three
+achieve computer specified minimum score
+in union superposition uh chris did
+manage it uh team toasty uh we'll give
+you guys a four and a half four and a
+half you guys are real close real close
+you're very close there yeah configure
+and create a cohesive theme from the rgb
+capable components in case
+chris
+i gotta give you uh i gotta give you a
+four
+you got some random orange in there
+and also that's not the most politically
+correct rgb theme that i've ever seen
+so
+um
+you know in the interest of not
+offending our viewers you know we're
+we're going to dock zero points for it
+but i'm definitely mentioning it i'm
+more wondering what he did
+uh toasty bros dimitri what would you
+give the toasty bros for their rgb theme
+i mean it's it's kind of like uh like a
+semi-rainbow approach
+that was obviously your your goal right
+so i would give you guys oh yeah yeah
+okay all right look at
+yeah as for the quake 2 rtx demo
+you both completed it and
+chris i think you will be surprised to
+discover
+that the toasty bros
+did qualify for the three bonus points
+i bet you're glad that you didn't want
+to give them six bonus points for that
+now that's sick that's it dude
+i want to watch the bond
+it's pretty nice
+so both teams got five points for
+installing the quaint two rtx demo and
+getting to the second checkpoint with
+chris getting three bonus points for
+doing it on nightmare difficulty and the
+toasty bros getting three bonus points
+for doing it with one operating the
+mouse and one operating the keyboard
+that's so sick
+unfortunately
+oh wait no there's one more thing
+yeah there's one more thing how many rgb
+utilities did you install chris
+i believe i inst i actually have a list
+of what's in here
+so i put it into a needed file so i have
+i have glow
+iq
+nzxt
+thermaltake
+mystic light and i attempted aurasync
+but i couldn't get it to work okay so
+you've actually got minus one point for
+that
+that's one more than you needed i don't
+remember which one you don't need but
+that's one more than you needed
+fortunately the good news for you
+is that you came out ahead 25 points to
+18 and a half
+and guys i just want to say that there
+is no real loser in this you guys
+competed hard
+oh hold on chase is interrupting
+apparently there is a real loser go
+ahead
+whoa
+there is no real loser in this
+competition i want to thank you guys so
+much for participating it was absolutely
+grueling we know we know this was way
+harder than the first one so anyone
+watching this going like oh yeah steve
+and jay like did so they did it so much
+better they did it so much faster like
+dimitri
+do you think that this would have been
+way more challenging than the first one
+oh for sure this is definitely more
+challenging like you you're you have to
+approach the whole rgb angle from
+like all the wiring and cables and that
+was quite the bottleneck for both of you
+when you open the computers and start to
+fiddle around with sata connections and
+all the molex stuff yeah it's it's tough
+this definitely was a more challenging
+approach uh competition but also it's a
+really good learning opportunity for all
+the viewers because like just figuring
+out what could go wrong with the system
+especially
+not with these particular systems
+obviously but
+in general like a really good life
+lesson on all pc troubleshooting in the
+future right absolutely and it also goes
+to show that when you're under pressure
+you got to stop and take a deep breath
+because when you feel like you're
+constrained by time it's easy to
+overlook things that i'm sure both of
+you are looking back at this last three
+hours going
+i can't believe
+yep i can't believe that
+given all the many tech tips that have
+we've been throwing your way too some
+some were accepted and some were not so
+it's also like one of those things where
+a lot of things are happening in your
+head when trying to troubleshoot
+so if we could get you guys to pull out
+your trophies please
+i believe there is a trophy package so
+we we we get the loser one right there's
+a trophy package yeah there's a trophy
+you just did not look through the
+package at all
+i really okay you guys put like 16
+different rgb components in the pc i
+thought everything came in the case okay
+well not the trophy
+all right so toasty bro oh my god we
+actually like a loser we got a second
+place trophy yay
+isn't the brightest but neither are you
+oh my god
+wow well done guys
+thanks guys thank you so much
+[Applause]
+i know i wrote it
+[Laughter]
+all right good job everyone
+uh thank you again for participating i
+know this was absolutely grueling you
+guys are awesome uh if you guys don't
+know where to find these guys uh
+christopher yee is over on youtube of
+course just search for christopher yee
+you will find him we're going to have
+him linked in the video description as
+well he is our champion today joining a
+a long list of successful tech support
+challenge winners uh
+steve and chris
+that that's a long list by some people's
+standards and of course the toasty bros
+who you can find over on youtube and
+also on floplane oh yeah they joined the
+floatplane family a couple of weeks ago
+and i believe you guys have some
+exclusive like behind the scenes stuff
+over there right now don't you
+yes yes exactly freaking awesome yeah
+so you can find them there and of course
+i want to thank my comment my
+co-commentator here dimitri nevosalov
+i've never tried to say your last name
+out loud is that close
+you're close you're not butchering it
+i'll give you that thank you very much
+so dimitrif is from hardware canucks
+he's one of the most og members of that
+team uh you know you know what's really
+funny hardware canucks has a super
+special place in my heart and dimitri i
+think you know this but i was actually
+one of the first writers for hardware
+connects
+oh i know
+and yeah you
+you did some reviews like some written
+reviews of i'm not sure of what items
+power supplies water blocks
+yeah water blocks water blocks and stuff
+like that so uh hardware canucks used to
+be owned by the retailer that i worked
+for but they are completely independent
+now those guys are doing fantastic work
+so you should go check them out and you
+can see more of dimitri's uh awesome
+technology and personality over there
+so that's it thanks to you guys for
+participating all of y'all for watching
+intel for sponsoring it and don't miss
+the giveaway all the info down below i
+don't see any reason why the toasty bros
+chris and dimitri can't enter the
+giveaway go under the giveaway guys
+10 900k golden sample okay cryo cooler
+there's 200 there's 200 of them so even
+if you win one you don't even have to
+feel bad about if you're missing out
+because they're 200. all right
+that's it peace out and goodnight
+everyone
+thank you guys good night
+thanks guys thank you

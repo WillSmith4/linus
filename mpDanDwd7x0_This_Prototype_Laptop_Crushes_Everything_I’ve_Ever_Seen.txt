@@ -1,0 +1,311 @@
+--- Video Title: This Prototype Laptop Crushes Everything I’ve Ever Seen ---
+--- Video ID: mpDanDwd7x0 ---
+--- Language: en ---
+Everybody's talking about the MacBook
+Neo, but
+what if you didn't have Neo money? What
+if you had
+10 TIMES Neo money? Then you might be
+interested in this. ASUS just sponsored
+this video giving us an exclusive first
+look at the world's fastest hardware
+paired with what they claim is
+hands-down the world's best display, the
+2026 Strix [music] Scar 18.
+This thing is yolked. A 24-core CPU that
+boosts up to 5.5 GHz, a 5090 mobile GPU,
+128 gigs of DDR5, and it's even kind of
+portable. I mean,
+what's the downside?
+Ah.
+Yes, that. At a peak draw of 320 W and a
+sustained 200 W, it won't last long on
+battery, requires a portable nuclear
+reactor to keep it juiced, but hey,
+that's fine because the main thing that
+I want to look at today is the panel.
+It's a [music] massive 18-in 4K mini LED
+display that can do up to 240 Hz refresh
+rate, which, okay, that's nothing you
+haven't seen before, but it supports
+G-Sync to eliminate stutter and tearing,
+hits 1,600 nits peak brightness, and
+features approximately 2,000 dimming
+zones for phenomenal brightness and
+contrast that they claim can rival an
+OLED. All right, that's pretty cool. But
+wait,
+there's more. At CES this year, I saw
+Nvidia's new G-Sync Pulsar, which uses
+new generation backlight strobing to
+vastly exceed the motion clarity of
+other display technologies, even OLED,
+and it did so with no flicker that I
+could perceive. I was blown away. Now,
+before you ask, no, this doesn't have
+exactly that because ASUS built this
+without Nvidia, but what it does have is
+a similar solution that our labs folks
+have had a lot of fun playing around
+with, and I can't wait to check out.
+Let's jump straight into hell, which is
+the perfect environment to evaluate the
+motion performance of a display like
+this. And just to set a baseline, I'm
+going to start with the extreme low
+motion blur or ELMB set to off. This is
+actually the mode that we recorded the
+lowest display latency in at just 2.7
+milliseconds, but
+as you can see if you look very closely,
+there is some blur as we're panning
+around, especially when we're whipping
+around quickly. But enough of that,
+let's check out the party trick, shall
+we? Extreme low motion blur. If you
+could see flicker through the camera, I
+was going to say in person, it not only
+doesn't look like it's flickering, but
+even the brightness doesn't appear to
+have changed to my eye. And yet, [music]
+we jump into the game. Oh, these
+lightning strikes in the sky actually
+are a really great way to show it. Can
+you see that? No matter how quickly I'm
+looking, I've got like this
+crystal-clear lightning fork in the sky.
+Here, check this out, Adam. He just
+showed up on set.
+>> Oh, yeah. That's like weirdly crisp.
+>> And you're a big fan of black frame
+insertion, right?
+>> No, I hate it. It's absolute It's a
+blight upon displays all around us.
+>> Do you see the flickering?
+>> I can't see anything. It's uh it's
+really cool.
+>> This isn't even a game that's like
+running at maximum FPS.
+>> It'd be cool to see like a like an aim
+trainer.
+>> We're going to throw up the UFO and
+stuff later. Anyway, thanks. See you
+later.
+>> You do see a little bit of flicker. I
+can see it.
+>> That does make sense because when when
+we film it with the high-speed camera,
+this is kind of spoilers for later, but
+you're actually going to see
+the way that it refreshes sequentially
+rather than all at once like a BFI
+thing. There is one drawback. Labs
+clocked the display at 5.7 milliseconds
+of latency at 240 Hz and cautions that
+there may be deviations in that figure
+from the pulsing, but if you ask me, a
+few milliseconds of extra latency is
+more than worth the extra clarity. Man,
+you can really see it when you've got
+like brightly glowing objects, how much
+clarity there is in those as I'm panning
+around. Okay, but how does it work? And
+why on earth would ASUS go with an LCD
+rather than an OLED? I mean, everyone
+knows that OLEDs have better pixel
+response times, which gives them better
+motion clarity, right?
+Well, right. That is true.
+But, here's the thing. Even the fastest
+pixel in the world can't do anything
+about retinal smearing.
+See, most modern computer displays use a
+technique called sample-and-hold, where
+each pixel gets updated to the new
+image,
+and then that image stays there until
+it's replaced by a new transition. This
+causes your eye to introduce blurring
+that just plain isn't there, even with
+[music] very fast pixel transitions. To
+solve this, ASUS actually looked back,
+taking some inspiration from CRT tube
+displays. And the 2,000-plus
+dimming zones on this panel are divided
+into 40 rows, each being 60 pixels high.
+ROG Nebula ELMB then refreshes the
+display from top to bottom, row-by-row,
+using a super bright, blazing fast pulse
+duration of 260 microseconds.
+This results in a pulse duty cycle of
+roughly 6%, meaning that the backlight
+is actually turned off 94% of the time,
+which hides those blurry transition
+periods flash that LCDs are known for.
+Flash.
+This also helps to alleviate retinal
+smearing. Now, none of this is new
+information, and in fact, solutions to
+this problem have existed for a very
+long time. Black frame insertion, or
+BFI, is one such example. The issue with
+BFI, though, is that it flashes the
+whole backlight or turns off every pixel
+on a self-emissive display at the same
+time. So, it manifests to your eye as a
+flickering effect that for some people,
+myself included, can be quite
+unpleasant. Here though, I don't detect
+any of that, which
+makes sense if you consider that when I
+saw G-Sync Pulsar, which also uses a
+similar banded strobing technique, I
+also didn't detect any flickering. And
+by contrast, that one only used 10 bands
+on a much larger 27-in display. So, with
+everything packed in much tighter,
+that's only going to translate into
+sharper visuals and a crispier overall
+experience. It really does look
+freaking awesome. Now, the question on
+your mind has got to be,
+"That's nice, but how does it compare to
+OLED?" And believe it or not, very well.
+With some minor ghosting, it actually
+came out a little bit sharper than our
+OLED display that we got for reference.
+Of course, I won't ask you to take my
+word for that. Why don't you ask this
+alien instead? Now, we're not going to
+be able to use our over-the-shoulder for
+this. We're going to have to set up a
+separate camera rig that follows at
+exactly the rate the UFO's moving across
+the screen. It's called a pursuit camera
+test. But, what I can do is I can have
+the experience without looking at that
+by just
+moving my head. What I'm looking at more
+than anything else is the
+blurbusters.com text that's above the
+UFO. That's the easiest thing for me to
+evaluate with my meat eyes. And how did
+I know it says blurbusters.com? Because
+I wasn't using this one, where it's
+almost completely illegible. That is
+flipping nuts. And yeah, John, you're
+right. I do get a little bit of that
+ghosting. You don't see that here, but
+the clarity of the main image is way
+better. Like, you wouldn't know it
+looking at this one, but the alien's got
+three eyes. That's really impressive,
+it? Display is strobing. I now care
+about it. Of course, this is not the
+only comparison that matters. What about
+G-Sync Pulsar? Well, ASUS, who
+sent over this laptop as part of
+sponsoring this video, they didn't want
+to ruffle any feathers at Nvidia by
+providing a competing product. So, uh
+we bought our own. I really wanted to
+see these one side by side. Once again,
+solid text legibility. Of course, in
+game is not, if we're being honest, the
+most challenging situation. Let's fire
+up the Blair Busters UFO. I want to make
+a bold guess.
+I was really impressed when I saw
+Pulsar, but I wasn't comparing it to
+anything else.
+Coming fresh off of this, I think it's
+going to be noticeably worse.
+>> I wouldn't say noticeably worse.
+>> Okay, let's go look then. Let's go look.
+He wouldn't say it.
+Ooh, it's very different. Less ghosting
+artifact on this one. That tells me that
+either we've got a faster panel here
+>> You're running at 360 Hz right now, too.
+>> Okay, so it is a faster panel. Yay, go
+Linus. Or it tells me that we've got
+more power budget to play with and we're
+able to really overdrive it and then
+compensate. However, the actual text
+clarity is better here. So, the prime
+image is better,
+but there's less ghosting here.
+>> [music]
+>> And then OLED is a blurrier prime image,
+but no ghosting compared to both of
+these. Man, there is no
+best. One day, a Pulsar style strobing
+here, but I don't think we have the
+controller for that today. And, you know
+what's really cool? We're not even at
+the end of the party tricks for the
+Strix SCAR. Let's try something new. If
+we disable Nebula ELMB, we get to use
+that same powerful backlight that can
+give you normal display brightness, but
+it's only strobing periodically to get a
+freaking bright HDR gaming or movie
+watching experience. ASUS claims 1,600
+nits peak brightness. And honestly, if
+it was me, I would stick with ELMB for
+competitive titles. If I'm playing more
+of a sightseeing and exploration game,
+this is a pretty freaking awesome
+experience. And an extra little bonus is
+that we measured a more balanced 3.5
+milliseconds of display lag that can be
+further improved by enabling overdrive.
+It's freaking awesome, man.
+Now, let's talk about color and
+brightness. Usually, backlight strobing
+means a critical hit to color accuracy
+or general brightness. In this case,
+amazingly, it didn't. With ELMB enabled,
+labs measured our brightness at 461
+nits, which is brighter than most
+standard laptops at their maximum
+without any strobing. And furthermore,
+in terms of color accuracy, we measured
+a delta E of 1.86 in sRGB, and an even
+more impressive 1.53 in the display P3
+color space. That is accurate enough to
+be considered accurate even for color
+sensitive work. And if you're willing to
+turn ELMB off to unleash its full array
+local dimming, we found the Scar managed
+a remarkable average delta E of just
+1.41 in display P3 and 1.42 in sRGB. As
+for brightness in this mode,
+blinding. In SDR multi-zone strong, it
+pushed 1,458
+nits in a 5% window, and in HDR, it
+peaked even higher at 1,603 nits. But,
+there is one slight caveat for HDR
+purists. [music] The EOTF tracks a bit
+brighter than intended, resulting in an
+average delta EITP of 26, meaning that
+your HDR colors are going to tone map a
+bit brighter. Overall, though,
+pretty freaking gorgeous. Now, this is a
+pre-production, not to mention
+hand-picked unit that was sent to us.
+So, as always, I want to recommend that
+you check coverage from multiple media
+sources before you spend this kind of
+money. But, if my experience, not to
+mention the empirical measurements from
+the labs team are anything to go by, the
+Strix SCAR offers two incredible
+experiences. Class-leading ELMB motion
+clarity or an amazing 1,600 nit HDR
+experience. If you guys enjoyed this
+video, why not check out the last season
+of ROG Rig Reboot where ASUS sponsored
+build upgrades for some lucky LTT
+viewers. We're going to have that link
+down below.

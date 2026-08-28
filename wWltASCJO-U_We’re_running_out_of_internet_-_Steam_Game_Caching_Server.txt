@@ -1,0 +1,523 @@
+--- Video Title: We’re running out of internet - Steam Game Caching Server ---
+--- Video ID: wWltASCJO-U ---
+--- Language: en ---
+we have a desperate lack of Internet
+because we are about to host over 200
+Gamers over at lab 2 for the whale land
+party and we are stuck with an internet
+connection that is slower than the one
+at my freaking
+house I mean okay fine it's not that
+slow but still 2 gbit down split up
+between 250 people that's only like 8
+megabits per person that's 1 Megabyte a
+second you're not going to be
+downloading war zone if you're on that
+kind of speed fortunately we have an ace
+up our sleeves oh it's a big sleeve big
+Ace because today with the help of Intel
+who sponsored today's video and a
+portion of our whale land party along
+with super micro who sent over this
+server ubiquity I guess gets a shout at
+infinite cables we are going to build
+the ultimate steam battl net origin
+Windows update epic game store any game
+you can think of cashing server to give
+us local high-speed copies of as many
+games as possible and we're going to
+test this thing with over 200 Gamers to
+see just how hard we can push it it's
+going to be freaking epic and
+steam and good old games and battl net
+damn it that's not in the
+script cash and game downloads and
+updates on your local network is nothing
+new the basic principle revolves around
+DNS or domain name system so when you go
+into your browser and you type in any
+website let's say LTT store.com your
+computer contacts a DNS server which
+converts that text-based URL into the
+numerical IP address of the website that
+you want to go to that way your machine
+knows where to send the request now the
+caching solution that we're going to be
+deploying today sits in between the DNS
+servers like Google's 8 88.8 or Cloud
+flares
+1.11.1 and it will actually redirect
+those requests to the enginex web server
+software that is running on it engine X
+then checks the request against a list
+of cachable content in our case Windows
+update steam origin battl net and
+basically all the other game stores and
+if it matches it will cash any incoming
+content from those stores onto the
+machine storage that means that the next
+time someone wants to download that same
+thing say at a land party where everyone
+wants to download the same game at the
+same time engine X will automatically
+redirect that download to the local cach
+of the game rather than download it from
+the internet now for a home gamer with a
+single system it's not going to matter
+much as you likely aren't redownloading
+the same games very often but when
+you've got 2 100 plus systems on a small
+connection the benefit is huge now if
+you're no you'll probably remember the
+video that we shot deploying a solution
+like this in our office nearly 4 years
+ago but quite a few things have changed
+since then for one the process of
+deploying a steam caching server has
+gotten a lot easier and a lot more
+robust gone are the days of running a
+separate Docker container for every
+service that you intend to cash it is
+all built into one with a sweet piece of
+software called lanc creative name and
+two this time we actually have 200 plus
+people and their computers at an actual
+event where we can coordinate a test of
+our caching server and see what sorts of
+wild speeds we can push from it we're
+getting a little bit ahead of ourselves
+here though why don't we talk a little
+bit about the hardware this is the super
+server Sy 510p dwtr from Super Micro
+it's actually a fairly simple and modest
+oneu server up front we've got four 3
+and 1/2 in Bays which by default are
+configured for SATA drives but can be
+upgraded to SAS or nvme like you see
+here o these are going to be spicy and
+then around
+back and then around back it's equally
+boring there's the two full height and
+one half height PCI Express gen 4X 16
+slots alongside dual 10 gig networking
+management some USB and dual redundant
+power supplies let's pull one of these
+boys out W those are long
+but only 500 watts that sounds pretty
+weak these days but it's actually
+perfectly reasonable since this system
+is only designed to house up to a 270 W
+CPU along with the four storage drives
+up front there's no gpus or anything
+like that since all we need to run our
+game caching is a beefy CPU and storage
+so it's perfect for our use case the
+machine came from the factory at Super
+Micro with an Intel Zeon gold 6314 U ice
+Lake processor that's a 32 core 64
+thread 205 W chip it's not the beefiest
+CPU that you could install in this
+machine by any stretch of the
+imagination but it is plenty for what
+we're trying to do since the caching
+process is actually fairly efficient we
+also have eight sticks of registered ECC
+memory and since Linux our operating
+system of choice here will cach our
+frequently accessed files in system
+memory our best bet is to cram this
+system full of as much RAM as possible
+to take some of the load off of our
+storage drives fortunately we've got a
+whopping 256 gigs of 3200 megat transfer
+per second SK hyx memory to fill up all
+of the available slots the truth is our
+Ram is not really going to be a major
+factor for us because we went so
+flipping overkill on our storage
+originally our plan was to throw four of
+Kia's Ultra badass cm6 R 30 terab Gen 4
+nvme drives in a software raid zero
+unfortunately we were on a bit of a
+tight schedule getting this server here
+in time for the land in fact we are
+shooting this on Wednesday the land
+party starts on Friday and because of
+the rush a small oopsy was made on our
+order and while the sleds say nvme the
+back plane that it's connected to is
+only plugged in Via SATA so they
+overnighted some cables we should have
+those for the actual event but in the
+meantime time we had to get a little bit
+creative we're going to have to wire up
+just two of these ssds for now get
+creative oh god really this is how we're
+doing it oh and then here's the other
+one it gets
+better uh it's not that bad you know I
+feel like we had a real roll reversal
+moment here yeah yeah yeah get creative
+here look you can take one of the back
+plane uh molexes out there and then I
+got a little long boy yeah it works
+great see this look at that it's mint
+like from the factory what just handed
+me is a PCI Express by4 to u.2 adapter
+card which is fair enough then we've got
+this other one which is a pcie by4 to
+mini SAS HD uh but the pcie version of
+it that then goes to u.2 and then plugs
+in with this Molex connector to the
+power that used to go into the back
+plane
+Jak don't yell at me yell at Super Micro
+no I don't want to yell at Super Micro
+they did us a big solid put that in the
+yeah doing this for us so I don't even
+whatever super micro you're chill you're
+chill in my book oh God oh God no no
+it's not in the slot at all well it's in
+the spot it needs to be there there we
+go yes Mission success how many
+LT people does it take to put in an
+expansion card a couple
+three two to do it and one to film them
+ha cuz we make videos a few yes yeah
+that's a joke oh wait we got to put some
+screws in that first you want screws in
+it what here I got some screws what you
+don't even need no put some screws in it
+seriously you don't even need screws
+that's like a $10,000 SSD what there're
+30 terabytes I thought you but the
+script said we were going to use them so
+we are using them which one the 30 tab
+kokas yeah oh bloody hell
+Jak what I I I don't understand well no
+the script said we were going to use
+them we were going to use it sounded
+like we were we're only going to use two
+we're only going to use two for the
+whole land I me I guess these things
+read at like 7 gab a second I mean
+that's fair that's really really fast
+how much Network would we need for that
+and you got to remember that when you're
+downloading games that's a highly
+sequential activity yes having multiple
+users hitting them at the same time is
+going to add some Randomness to the
+requests suck but it's still relatively
+sequential compared to if we were uh
+running this as a database server or
+something like
+that just do this for you it's fine
+okay I mean that is like your
+job yes all right Fair we do have one
+small problem it's cool that this server
+has dual onboard 10 gig Network parts
+that would have been sufficient if we
+were going to use it just internally
+here but since we've got 200 people
+hitting it oh and since ubiquity
+provided an Enterprise XG 24 network
+switch which happens to have dual 25 gig
+Uplink ports well I think you can see
+where I'm going with this no you can't
+it's right here this is a dual Port 25
+GB melanox connectx 5 Card which we
+should be able to link together for a
+whopping 50 gabit combined
+throughput really wait why did you put
+this in
+the you know we should update your job
+description to do things for me
+properly we don't do things properly
+here this is lime's med no no no we do
+we do things properly I mean this is
+going to work right I mean hopefully I
+haven't tested anything so you haven't
+we already pre-cached 3 and 1 12
+terabytes nice but they said we should
+preach as much as possible so we're
+going to try to pre-cache like 40 terab
+I have never used command Str okay so
+this side's peeled really yeah okay well
+I just put holes in my walls like an
+animal if we were going to be deploying
+this longterm then it would be better to
+use a Nas operating system like tras but
+since we are just using it for the event
+we're throwing you buntu server 20.04 on
+it you want to boot it up I do I'm
+convinced this guy likes tinkering with
+gaming technology like this more than
+actually playing games whoa let's see if
+he's any good when we get there dude
+dude you played MW2 with me dude I
+smacked everybody it's fine played a lot
+of MW2 no one calls it
+MW2 I do
+when you have to say it so much cuz you
+play it so much it's not even faster M
+W2 M2 Modern Warfare 2 it's the same
+number of syllables it doesn't even save
+any Modern Warfare 2 that takes way
+longer H marginally
+longer once the OS is installed and
+we're sshed in it's best practice to
+install any available updates then we
+can go ahead and install docker.io and
+Docker compose these are the only
+prerequisites required by land cach the
+pre-made caching solution that we're
+going to be using that comes nicely
+bundled in a Docker container before we
+download landan cach though we're going
+to want to set up our SSD raate zero
+digital ocean has a really nice tutorial
+for doing this on Ubuntu server on their
+website so we're just going to copy pass
+of the commands from there oh let's see
+if our array imported that I definitely
+didn't make earlier it did not oh it did
+look so I've already cached 3.3 tab okay
+of 56 raid zero baby do we even have
+enough of this to
+do we even have enough time to fill that
+um maybe here with our storage ready and
+Docker installed we can run the download
+commands from lash. net edit the config
+and We're Off to the Races now editing
+the config is where things get a little
+trickier it's not that bad well it's
+trickier than just copy pasting yeah
+yeah well the main things you have to do
+are set your system IP this is so lanc
+actually knows what IP address you're
+using if you don't I think it actually
+binds to all the IP addresses and it
+might still work but probably just set
+it anyways then you're going to set your
+cash route which is where everything
+gets stored you really want to put this
+in the right spot do that if you don't
+put it in the right spot it's just going
+to fill your boot SSD and you're going
+to have a really bad time when it gets
+completely full your system will
+probably go super unresponsive to the
+point where like it will take forever to
+enter requests and even I've had that
+happen before when you have zero bits of
+free space on an SSD it craps sometimes
+you can't even uninstall
+you can't like write the log file for
+the uninstall it's really bad bad time
+then you'll want to set your cash size
+as well as your cash index size for the
+RAM and what was the ratio 1 gig to 256
+Megs per terabyte per terab I set it the
+equivalent of 60 terabytes we will need
+to up that when we add the other drives
+in the last thing you'll want to do is
+set your time zone it's not Mission
+critical but yeah it's nice for logs so
+if you're like having issues and your
+your logs are in a different time zone
+you're like what the hell's going on we
+set that to Vancouver that's where we're
+at okay that's all we got to do man we
+can just click Start systems on our
+Network won't magically start using the
+cache they don't even know it exists
+right so we actually have to go in the
+system and point it to it and the
+easiest way to do this if you're just
+testing is to go into the settings and
+go enter your IP address don't put 88.8
+in there that could confuse things just
+just just put your land cache it will
+forward everything else unless it
+doesn't in which case having a secondary
+one would a lot of the times Windows
+doesn't like properly fail over anyways
+are you serious
+well whatever so remember when our
+internet went down the other day it's
+cuz the steam cache was offline and the
+internet was fine just nobody had DNS
+resolving and in the DHCP server I had
+88.8 as option two but they just Windows
+sucks okay if you're doing this as an
+actual deployment you'll want to set
+that IP address for the DNS server in
+your router otherwise you know setting
+it on all the different computers
+individually is going to be an absolute
+nightmare especially if the IP ever
+changes okay it's set we're good I'm
+firing up steam all right dis management
+yeah I put a s terab on here oh um wow
+yeah you'll have to delete that it's
+probably like a ZFS partition see you
+later buddy yeah put D we'll call it Big
+D Big D why are you in offline mod
+offline mode you don't have to when you
+when you go to install the game it'll
+prompt you what the hell confused why
+doesn't have internet what just happened
+what what even just happened we had
+internet we had all the internet we run
+out of Internet where's my series of
+tubes darn it damn it Dale yeah this is
+sponsored by Intel we should have an
+Intel Nick in there one that actually
+works if we use the Intel neck it would
+probably be fine we should just go get
+one this is not working oh it's so cute
+Hey Jake have you seen oh you you
+spoiled it what well I was going to I
+was trying to ask you on camera you seen
+what Logistics did to all of our Intel
+Nick these adorable little I sort of
+instructed them a little bit on it I
+love it okay let's just leave it we'd
+have to install drivers come on let's go
+steam Steam
+screen record oh God here we go this
+computer gotta get my you don't need to
+do it just click install click install I
+won't I have to add one a nice UI oh
+really I hate it I mean it's looks
+pretty I don't know if it actually is
+one was simpler wow you totally could
+have just done this no I couldn't have
+it wouldn't have been here yes it would
+it it'll say do you want to install a
+new library I don't believe you okay go
+see look quick it's going to go too fast
+and you're going to miss it hold on
+where is it where is it that's not that
+fast yeah it's not that fast this is
+like oh did you remove the DNS no uh I
+think you might have no it's there it's
+not using it no that's yeah it's
+configured properly uh just remove it
+and then add it again IP config SL FL
+DNS no oh for SL flush D NOP flush what
+are you drunk like you have to put a
+space buddy there flush DNS one word
+there you go you said slash slash no I
+said
+I said forward slash he said SL slash
+whatever anyway okay okay let the record
+show that I need to leave go to steam
+damn it oh my God oh my God plug into
+the Intel card you don't even have
+drivers what difference does it make
+well I can get them I can't even you're
+plugged into the Intel card I can't get
+drivers how am I supposed to get drivers
+smart guy 2.5 gig man this is plugged
+into 10 gig why don't we just go to my
+computer upstairs which is plugged into
+10 gig that is legitimately an option if
+this doesn't work immediately that's
+where we're going
+fine I'm glad this is going to be such a
+painfree experience for the land
+attendees oh it will be for a oh there
+see like the CPU in this system is like
+oh my God yeah we had a 12900 KS
+downstairs which is what we really
+wanted to use cuz that thing is fast
+look my SSD is just 960 Pro is just at
+100% this is as fast look it's at 1.2
+gigs a second something to consider is
+that not every game is set up exactly
+the same in terms of the way that the
+files are compressed so some of them are
+more CPU heavy some are less CPU heavy
+um Counter-Strike Global Offensive might
+not be the best Benchmark but we are
+getting
+20 230 megabytes a second right now oh I
+do have a way to demo this that's more
+better um so the steam cache pre-filling
+thing just downloads to ram and then
+just deletes it right cuz you don't want
+to download the things you're
+pre-filling right that doesn't make any
+sense no one at the land is going to
+need to go any faster than that anyway
+because they're going to have 2 and A2
+gig Max to each station right no gig
+only only gig oh well
+then here let's try Black Ops one this
+one is historically like pretty good
+download there 3.4 4.5 5.3
+gigabit 5.4 now we just have to see how
+it scales to 200 people seven it's
+pretty much done six G
+well no the data is downloaded like what
+it's doing right now is probably just
+unpacking it cuz it's like yeah we would
+have done that on the fly but you
+downloaded me too fast way to go Hot
+Shot your goal then is to start this no
+I just need to select one game and then
+it will already be cash AR survival
+evolved enter look it's already going to
+be cash this is going to download a 10
+gig like on the dot you think so yeah
+look 9 there you go the cash because
+this is r cached and this is just
+downloading to Ram there you go 9
+gig and the CPU is at what 18% only
+whatever this thing's going to be able
+to do like probably 30 yeah maybe 40
+That's outstanding
+yeah some stuff went down the setup here
+is absolutely wild but we're finally
+ready for the big test check this out we
+had to build a router okay the router
+was only 1 gig capable we have a 2 gabit
+connection so this is just made of
+another server got our surveillance set
+up got our main switches here and this
+is it the steam cash Clayton server
+we're ready for the big moment okay so
+we've got 150 people who ended up coming
+to the land and we need them all to go
+right now 1 2
+3 W that is a lot more than the two gig
+internet connection we've got freaking
+awesome this thing absolutely saved our
+bacon and the most wild part is that the
+CPU usage is not even that high like I'm
+I'm I'm pretty surprised at how easily
+this handled this even with just a
+couple of nvme drives like it's barely
+even working at it freaking love this
+261 mbes per second wow goes mine get
+over
+here okay let speed though thanks
+bu thanks Intel for sponsoring this
+video and thanks for providing the steam
+cash it absolutely Sav the day everyone
+was able to download games I mean I was
+downloading games at 2 and 1/2 gig
+basically the whole time cuz I brought
+myself a little USBC 2 and 1/2 gig
+network adapter but everyone else was
+probably at 1 gig for the most part
+absolutely no hiccups at all if you guys
+enjoyed this video you can check out a
+classic where we built ourselves a PF
+sense box way back in the day
+but one that was designed for gigabit
+internet not 2 gabit
+internet a while ago but the principles
+are still pretty much the same

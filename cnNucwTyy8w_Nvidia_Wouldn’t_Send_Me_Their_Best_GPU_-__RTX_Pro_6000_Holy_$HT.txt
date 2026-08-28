@@ -1,0 +1,366 @@
+--- Video Title: Nvidia Wouldn’t Send Me Their Best GPU -  RTX Pro 6000 Holy $H*T ---
+--- Video ID: cnNucwTyy8w ---
+--- Language: en ---
+Everyone knows Nvidia's biggest,
+baddest, least affordable card for
+gamers, the RTX5090.
+But not everyone knows there's an even
+bigger,
+>> even better
+>> monster of a card that is so [music]
+expensive that Nvidia, a trillionoll
+company, never submitted it for review.
+And I finally got my hands on one thanks
+to Falcon Northwest. Meet the RTX Pro
+6000 Blackwell. A $10,000 GPU that's
+designed to take on anything from
+[music] professional rendering to AI
+workloads to Yeah, I guess it could gain
+in spare time. It's the kind of
+ludicrous hardware that makes you want
+to say, "Holy."
+But what am I going to do with it? The
+same thing we do every night, Pinky.
+Benchmark the stuffing out of it and use
+it to build the fastest gaming PC on the
+planet. and also try to take over the
+world. [music] With this segue to our
+sponsor, Code Rabbit. AI coding tools
+can be great, but reviewing AI generated
+PRs often creates bottlenecks. Code
+Rabbit is meant to act as your AI
+co-pilot and help fix this issue with
+contextaware automated reviews to save
+your team time. Get started today using
+the link in the video description.
+>> [music]
+>> Let's start with a quick rundown of the
+absolutely wild specs on this thing.
+Compared to the RTX 5090, which I remind
+you is already head and shoulders faster
+than the nearest competitor from Team
+Red, the RTX Pro 6000 has 10% more CUDA
+cores, 10% more tensor AI coursees, and
+10% more RA tracing [music] course. Now,
+typically these fatter professional
+versions of a GPU with more of the cores
+active would sacrifice some clock speed
+in order to keep power under control.
+Not today. Instead, we get an 8%
+increase to its rated boost [music]
+clock speed. And while unlike some of
+Nvidia's other professional cards, it
+has only the same 512-bit memory bus and
+rated bandwidth, its memory capacity is
+literally triple at 96 GB of GDDR7 VRAM.
+Spoiler, this will result in measurably
+better performance in very demanding
+workloads. But eating a power budget for
+all that VRAM could end up holding this
+card [music] back in cases where it
+isn't needed. The cherry on top of all
+of that is the extra 9inth generation
+Envank encoder and two additional sixth
+gen Envake decoders for media
+professionals. Let's take a closer look
+at the card, or should I say this
+version of the card [music] because kind
+of like how gaming GPUs can come in
+different configurations, the RTX Pro
+6000 comes in three distinct flavors. a
+fanless one which is designed [music] to
+be installed in servers where the case
+provides the air flow and then two fan
+cooled ones, a 300 W Max Q workstation
+edition with a traditional dual slot
+blower fan for stacked installations and
+the 600 W workstation beast that I have
+in my hands now that seems at least on
+the surface to use the same compact
+board design as the RTX 5090 which
+allows it to have two blowthrough fans
+for just outstanding GPU cooling.
+Although that comes at the cost of
+sharding all of that hot air onto your
+other system components like SSDs, RAM,
+and your CPU. Since we're on the subject
+of downsides, it also uses that same
+12vt 2x6 power connector that's been
+known to uh melt. I sincerely hope that
+Nvidia will just go back to regular pins
+next time. Or or hear me out, they could
+adopt my solution. God, this is a
+good-look game when it's cranked. With
+the card on the bench, it's time to talk
+performance. And this ends up being
+surprisingly complicated. See, if I were
+to game at 1080p, I could expect a 7%
+performance increase over the RTX 5090
+in Blackm Wukong, which we can chalk up
+to this card just being gosh darn plain
+better in every way. But then in return,
+we're looking at an 11% difference that
+Wait, is this graph wrong? The 5090 is
+the one on top. Weird, right? For
+multiple games at 1080p, the clearly
+better card fails to pull ahead of its
+slower cousin. Upon further
+investigation, it seems that our RTX5090
+managed to hit higher boost clocks in
+some games, which goes to show you guys
+that up to clock speeds really don't
+tell the whole story. So, good news for
+gamers who don't need to spring for a
+$10,000 GPU then, right? Surely there's
+got to be more to this story, right? Of
+course there is. Let's crank things up a
+notch by gaming instead at 1440p where
+oh, the RTX Pro 6000 now takes a small
+but measurable lead overall. And some of
+those differences are pretty big. Look
+at Counter-Strike 2. It goes from near
+identical to winning by nearly 6% if we
+look at the allimportant 1% low frame
+times. But does this trend continue at
+4K? You bet your cute [music] butt. It
+does. What? I said you have a cute butt.
+It's okay. Just take the compliment. The
+RTX Pro 6000 has gone.
+The RTX Pro 6000 has gone from losing in
+Cyberpunk 2077 at 1080p to winning at
+1440p to winning by 15% at 4K. And there
+are multiple games where we see a
+greater than 10% advantage for our
+professional card. If you want to take a
+more leisurely look at these results, by
+the way, head over to ltlabs.com for the
+companion article. We'll have that link
+down below along with a link to LT store
+where you can't get this hoodie or this
+t-shirt, but you can get these pants.
+TLDDR at 4K. The difference between
+these cards goes from, oh, okay, so it's
+just a factory overclocked 5090 to, oh,
+this is a different model of GPU and
+starts to raise the question, could we
+start to see affluent gamers pursuing
+these things? I mean, there's already a
+5090 for four grand. What's so special
+about that thing? A big cooler. ASUS
+apparently sold through their 1,000 unit
+limited run basically immediately.
+[music]
+And I have no idea who the people buying
+those cards are, but I assume that if
+they can afford a $4,000 card with 32
+gigs of VRAM, they wouldn't mind
+spending $8,000 for one with 96 gigs of
+VRAM. And we might not have even
+unlocked this card's full potential yet.
+If performance continues to scale better
+as we push the resolution higher, it
+stands to reason that at 8K, we should
+see our biggest difference yet. Now, our
+lounge with the 8K OLED TV was kind of
+taken apart, and we're still working on
+getting it set up here. So, why don't we
+look at some graphs of how our two cards
+compare in non-gaming workloads while we
+find the remote for this thing and get
+it fired up.
+Starting with creative workloads, the
+Puget Bench Adobe results are a big
+uh see it turns out that a fast enough
+GPU is just plain good enough for
+Photoshop and Adobe Premiere. As for Da
+Vinci Resolve, you will get a slight
+benefit, but it's worth noting that a
+part of this difference here is just
+down to the way that these benchmarks
+handle scoring with Da Vinci assigning
+more weight to effects handling.
+Realistically, either is going to run
+fine on either of these GPUs. Moving on
+to Blender, the RTX 6000 Pro might
+enable more complex scenes to be stored
+in its larger VRAM, but none of our
+benchmarks demand more than the 32 gigs
+on our 5090. So, we're not going to see
+that difference. Same goes for Unreal.
+Both the Mircat demo from Weda and ICVFX
+production test failed to use more than
+32 gigs.
+You're unlikely to notice a difference
+unless you're working on something
+really big. And the same goes for AI,
+where inference performance tracks very
+similarly to what we saw in gaming,
+around 5 to 7% faster on the Pro card,
+with computer vision running up to 14%
+faster. Of course, this story would
+change completely if we were running a
+larger model, and the RTX Pro 6000 can
+fit much larger models in VRAM than the
+5090 could ever dream of running
+efficiently. And hey, look at that.
+We're ready. We've got two identical
+systems configured with our two cards
+running the same game. Cyberpunk 2077 at
+8K ultra details, DLSS quality, ray
+tracing set to medium, and motion blur
+disabled. And wow, 5090 actually. Sure,
+it's only getting 35 frames per second,
+but it can game. It can game at 8K. All
+right, let's switch it out. This is a
+noticeable difference in smoothness,
+which you would get from just five extra
+FPS when you're talking 35 versus 40.
+But interestingly, what I'm not getting
+is a bigger delta in performance
+compared to what we saw before. If
+anything, it's pretty darn similar. I
+wonder if using DLSS is a mistake here.
+If we're trying to push VRAMm usage up,
+let's disable it, cuz ideally, I want to
+see a little more than a 10%
+improvement. DLSS off. [crying]
+[groaning]
+All right, 20 fps. All right, switch me.
+We did notice this thing where the color
+looks way better on the 5090. I wouldn't
+read too much into that. We were forced
+to use a no-name display port to HDMI
+adapter to get the Pro card working, and
+there might just be a little bit of
+funkiness there. Oh, wow.
+Yeah, it's only 3 to 4 FPS difference,
+but that is a 15 to 20%. Oh, and it goes
+up a little bit. Okay. Okay, switch me
+again. Oh, no. It is different. Not more
+differentter though. It's about the
+margin that we saw before. All right,
+let's try let's try at least one more
+game. Dude, 8K has a lot of problems,
+but sharpness is not one of them.
+Wow.
+Okay. Goes to 17 to 18 FPS as the dog
+comes out of the cloud. Okay. Switch me
+to the other one, please.
+Okay. Once again, the RTX 6000 Pro does
+perform better, but not meaningfully
+betterer compared [music] to 4K. So, the
+point where CPU bottlenecks are
+alleviated, and that's as much better as
+it's going to get, appears to be well
+before we reach 8K [music] resolution.
+You heard it here first, boys. 8K is
+still dumb.
+>> Wow.
+>> This all raises some very interesting
+questions, doesn't it? How can the
+better card be the same or even lose at
+lower resolutions, but then win so
+clearly and decisively at the higher
+ones? My best guess for the low
+resolution loss is [music] that the
+extra VRAM on our RTX Pro 6000 must be
+drawing some power regardless of whether
+it's being [music] used. Oh, in
+workloads that don't benefit from that
+extra VRAM, the 5090 should have more
+power budget that's freed up to feed the
+core, allowing it to run [music] faster.
+Labs wasn't willing to definitively say
+that RAM power draw is causing the
+difference. But what they did say
+[music] is they found situations where
+the RTX Pro 6000 would draw more power
+than the 5090, but at the same time
+report lower clock speeds, resulting in
+less performance. So [music] maybe my
+theory is right. Well, maybe. But it
+doesn't explain what happens at higher
+resolutions. See, the RTX Pro 6000
+should [music] in theory have the same
+disadvantage due to its RAM power draw
+if I'm right. But it's not like 4K
+[music] or even 8K gaming is going to be
+drawing more than the 32 gigs of VRAM
+that our 5090 has. So, the RTX [music]
+Pro 6000 should have the exact same
+power draw disadvantage that it had at
+1080p, except [music] it doesn't. At
+higher resolutions, it clocks up just as
+high, delivering greater realorld
+performance thanks to its extra cores.
+Nvidia also says that my memory
+hypothesis is not correct. So either
+they don't know because they've never
+bothered to drag race these cards for
+gaming. Entirely possible or more likely
+there are driver differences that cause
+these cards to behave a little bit
+differently. Unlike GeForce cards which
+can use game ready or studio drivers,
+Quadro and RTX Pro cards use a different
+installer and separate drivers that are
+not updated as regularly.
+One way or another though, the RTX Pro
+6000 is an absolute beast. It's the
+fastest card you can put in a PCIe slot,
+and it won't make sense for everyone.
+For creatives, for instance, there are
+better values from Intel, AMD, and even
+from Nvidia themselves. But if you work
+in professional applications that
+require certified drivers, or if you use
+software that prioritizes Nvidia for the
+latest optimizations, this is as good as
+it gets. Thanks again to Falcon
+Northwest for sending this card over as
+part of the Talon workstation that we
+used to also check out AMD's 9000 series
+Thread Ripper Pro. If they uh don't need
+this thing back anytime soon, be kind of
+fun to see what we could do with a shunt
+mod to remove the current limits and
+maybe throw a beefier liquid cooler on
+it. H
+But that's a question for another day.
+And here's a segue for another sponsor,
+Code Rabbit. Look, tools like Cursor are
+great for writing code up to 10 times
+faster, but manual reviews are still
+creating massive bottlenecks. That's
+where Code Rabbit comes in. While
+everyone else is obsessed with
+generating code, Code Rabbit is meant to
+bridge the gap from in progress to
+production ready. The idea is that it
+lives directly in your PRs, kind of like
+a contextaware layer that reviews your
+code and never sleeps. It doesn't just
+look at syntax, aiming instead to
+understand the intent of your changes,
+automatically generating sequence
+diagrams for your PRs and showing
+exactly how your changes ripple through
+the rest of the system. In some cases,
+Code Rabbit even identifies complex
+logic flows, edge cases, and security
+vulnerabilities that manual reviews can
+miss. And the more you use it, the more
+it aligns with your internal standards,
+reducing repetitive feedback. While it
+does offer CLI and VS Code extensions
+for early checks, its real power is the
+final safety net it provides at the PR
+level. Remove coding bottlenecks with
+contextawware reviews and check out Code
+Rabbit using our link down below. If you
+guys enjoyed this video, maybe check out
+the one where we cracked a world record
+with Charles Fugger [music] Worth using
+his wild three-stage SubZero cooler.
+Might have been easier if we had this
+GPU on the bench at the same

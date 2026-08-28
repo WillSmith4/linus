@@ -1,0 +1,749 @@
+--- Video Title: He Thought His Internet was OK... IT'S NOT! ---
+--- Video ID: GJdyoJcZsuo ---
+--- Language: en ---
+James has spent nearly 10 years in our
+writing department. Hello. He's had a
+$5,000 tech upgrade. He built a baller
+soundreated home theater setup. And he
+even handbuilt his own sauna with smart
+lighting. He's clearly got the aptitude
+and the will to tech out his life. So
+why does your networking look like this?
+>> Hey man, I don't do a lot with my
+internet. You know, some browsing, some
+YouTube in bed.
+>> I don't believe for a second though that
+there's not something grinding your goat
+about this setup. And the ISB provided
+Wi-Fi is better than I expected, but
+that's right next to it. What about
+hanging out in the family room? Okay, I
+was a little worried that after Omada,
+who sponsored this video, upgraded your
+internet service and they brought that
+new diaper genie that we were not going
+to have much to upgrade. Turns out we
+will. We're not even that far away and
+we're at 1/10enth the speed. That's like
+genuinely troubling. That's insane.
+>> Also, it just stopped. Your upload is
+less than 120th what we had before.
+>> I'm shocked. We haven't even gone
+outside yet. And just to confirm, are
+you still on the Wi-Fi?
+>> Oh, I'm not on the Wi-Fi anymore. Ready
+to connect when network quality
+improves. We're going to do just that
+today. I thought I didn't need an
+upgrade. The normie way to fix this
+would probably be some kind of a mesh
+setup or a pack of range extenders, but
+as we showed when we upgraded Natalie's
+Wi-Fi recently, those can actually cause
+as many problems as they solve because a
+weak signal that is repeated is still a
+weak signal.
+>> Garbage in, garbage out.
+>> So, what we're going to do instead is
+we're going to start from scratch with a
+Soho grade setup by OMA. We've got an
+access point for indoors.
+>> What is all this stuff, Linus?
+[laughter]
+We've got an indoor Wi-Fi 7 access point
+that I think is going to cover probably
+your whole house. If it doesn't, we've
+got these cute little wall plate mounted
+access points that we can use to
+supplement it. For outdoor, we've got an
+indooroutdoor Wi-Fi 7 access point. And
+then to power that, because it uses PoE,
+we've got a PoE 2 1/2 gig switch that
+has a 10 gig uplink. So,
+>> I don't have a switch this big in this
+house.
+>> You're starting your own channel, right?
+>> Yeah. Yeah. Yeah. So, if you were to do
+any kind of video editing off of your
+.naz, you could store everything on a
+.naz and have high speeded networking
+throughout with this as your backbone.
+>> Hell yeah. Awesomeness. But this one is
+the brain. This is a modus fusion 2.5
+gateway. All you got to do to get it is
+help me set it up. And [music] all you
+guys have to do is stay until the end of
+this video and Omar will show you how
+you might be able to get one for free.
+Right out of the gate, the connection
+process sucks. Sorry I'm leaking your QR
+code here, James, but it doesn't seem to
+work anyway. All right, that's pretty
+good. But that's right next to it. Does
+it look like I hang out in this room?
+>> Right out of the gate, I can see that
+there's some network cables that are
+going in and out of your setup. So, do
+you want to explain your topology to me
+so that I can make sure we're putting
+the right things in the right places?
+Yeah, it all starts in the garage where
+the fiber t box is,
+>> right? That was just replaced.
+>> From there, it goes snakes along under a
+workbench through the wall to here. A
+cable goes down into the hot water
+heater room through the floor and into a
+pantry. And that's where the NVR for all
+the security cameras.
+>> You had like a separate access point
+router thing. You didn't put that there
+to get better Wi-Fi.
+>> I was solving a different problem.
+>> Okay. Why Why is [laughter] the NVR
+there? Because most of the cameras run
+through the attic.
+>> Got it. Okay. And in fairness to James,
+this is a pretty central place in his
+house. He probably just didn't realize
+how much that exterior wall was
+him with the insulation. I never saw
+that before. That's brutal. What I was
+trying to solve with the second router
+was when I made the sauna and I put up
+the ESP32 like WLED setup for the lights
+in there, I couldn't really reach it
+from in there and change the light color
+or the scene or whatever. So then I
+thought, well, I have this other router
+from a short circuit from years ago.
+let's pull that out of the closet and
+put it in bridge mode. And then it
+worked.
+>> Okay.
+>> And so it's just kind of tacked on. And
+that also resulted in me having four
+SSIDs,
+>> right? And having multiple wireless
+radios sitting right next to each other
+because even though they're separate
+ones, they'll end up waiting for each
+other or talking over each other. We're
+going to disable this Wi-Fi and we're
+going to completely replace it with the
+new one. This thing is legit kind of
+awesome. It's got a little touchcreen
+interface. The whole thing is powered
+over USBC. It's got five 2 and a half
+gig ports and supports quad WAN
+failover. So if you for whatever reason
+really needed reliable internet, you
+could have four internet connections and
+it would balance them.
+>> I'm using this feature,
+>> Mr. I didn't know my Wi-Fi was bad. We
+don't even have enough service providers
+here to take advantage of that. [snorts]
+But that's not the point. While I'm
+ripping this thing out, James is going
+to grab the app. It supports setup over
+Bluetooth where you can configure a VPN,
+for instance, which I know you might be
+interested in. And then more
+importantly, it requires no
+subscription. So, a lot of networking
+products these days, especially business
+networking, expects you to subscribe to
+it. And you know what? That sucks. And
+I'm cheap. I don't need this box at all
+anymore then, right? Cuz some of the
+older diaper genies, the fiber to the
+home goes straight into the Wi-Fi access
+point. But I guess that limited them in
+terms of placement. So, they're doing it
+this way now where the fiber goes to
+this box and then we have Ethernet out
+to the Wi-Fi access point router combo
+unit. So, we can just lose that
+entirely. That's great. I was like, I
+don't want to make a TPLink account, but
+it looks like that's only for access to
+cloud services. And there's an on
+premises management button I can click,
+so I don't even need to log in.
+>> And the fact that your Telesbox is not
+an all-in-one means we don't even have
+to worry about configuring bridge mode.
+We're just going to plug this in and
+it's going to be the new brains of your
+operation.
+>> When something is better and simpler,
+that is chef's kiss. I had my gateway
+connected to my UPS. Do you guys Is that
+a thing people do?
+>> Oh, yeah. 100%. I love it that my
+internet still works when the power's
+out so I can check when the power's come
+back.
+>> Is your on backup?
+>> No.
+>> Oh, [laughter]
+>> this is useless then.
+>> So, that UPS is not doing nothing. My
+NAS which is running my home assistant
+instance on it is on the UPS. So, that's
+what I really care about is that not
+going down cuz then I can't turn off the
+light in my bedroom which won't be a
+problem if the power's out. So,
+>> oh thank god my home assistant's off.
+Oh, wait.
+>> I swear I did all this for a reason. I
+seem to remember Home Assistant being
+annoying after a power outage.
+>> In general, NASA's are not designed to
+just suddenly lose power. So, it is a
+very responsible thing to have a battery
+backup.
+>> If that thing doesn't need its own shelf
+anymore, I can have more crafting
+buckets there. That would be dope.
+>> Oh. Uh, yeah, that could maybe be done.
+By the way, James, you might want to
+consider an additional L bracket there,
+cuz right now that lack of a bracket is
+an L.
+>> I tested it. It was fine. It's quite
+saggy.
+>> That happens with age. almost 40. The
+next big piece is the appropriately
+named Omada 8 port, 2.5 gig, and two
+port, 10 gig SFP plus smart switch with
+eight ports PoE plus. I've always wanted
+one of those. In all seriousness though,
+PoE is an absolute gamecher. You can
+power all kinds of things off of it.
+Access points, cameras, uh, lighting,
+um,
+>> doorbell cam, more different camera.
+>> Yeah, exactly. They're they're great.
+And now you've got eight of them. So
+anywhere that you can run to, [music]
+you can power. I was just thinking about
+imagine a crystal slicer POE. That would
+be badass.
+>> So, you want everything up here if we
+can.
+>> Yeah.
+>> Let me see what I can do. Oh, no. I
+can't because this is the one coming
+from the
+>> Let me see if there's any slack in there
+over here.
+>> Oh. Uh, okay.
+>> Oh, I just pulled that off.
+>> So, is that switch going to go there or
+is it going to go up in that closet by
+the MBR?
+>> That's a good question. I was planning
+to put it here because I wanted 2 and a
+half gig networking right at sort of the
+network central station, but um the
+fusion gateway actually has two and a
+half gigs. So, no, this this could go in
+the closet upstairs. The question is, do
+you want it there? I can't even imagine
+more PoE devices.
+>> Well, we're going to be adding two.
+>> Where will your home run for the
+backyard Wi-Fi access point be?
+>> Oh, the original pitch was to put it on
+the wall outside over here. So, it's
+shooting over at the fire pit because it
+has an omniirectional mode, but it also
+has like a directed mode.
+>> Okay. So, then we could easily just kind
+of bring it down, run it along here. In
+fact, there's a little gap down here.
+Oh. [laughter]
+>> Uh, interesting.
+>> Previous previous owner, I was even open
+to drilling a hole through the wall cuz
+I've done that before. But my question
+for you is,
+>> yeah,
+>> will I still get a sufficient result if
+we maybe just put it behind the TV
+inside and shoot it out?
+>> I wouldn't. And if we're going to go
+with the upstairs closet mount for the
+indoor AP, I would really rather connect
+to that one from here, assuming that you
+don't have like concrete in your floors,
+which do you?
+>> No.
+>> Okay. No indoor heating. No.
+>> Okay. A TV is a dense metal, glass,
+copper [music] structure.
+>> And you don't really want your access
+point near anything like that. M
+>> even like like solid hardwood can cause
+reflections and inconsistencies that if
+we can avoid it would just be nice to
+avoid them. So if we're stuck out here
+then where would you want it?
+>> See this camera?
+>> I do.
+>> Other camera above it. They all run
+along the house and then up through a
+hole into the attic. So you could go
+through that and come over here to it.
+>> Do we have network cabling?
+>> I brought cable. Did you bring a spool?
+>> I brought a spool and terminations.
+>> Okay. And if that's where you want it,
+I'm here to help. But that that
+>> one day only
+>> satisfaction guaranteed. Okay, the
+switch goes upstairs then. It sounds
+like. Wait, James, is your internet
+working? It occurred to me. I don't
+think we finished the setup yet.
+>> I can't work in these conditions.
+>> Yeah, you know, your monitor's not wide
+enough. So,
+>> I don't have enough icons on the
+desktop.
+>> Okay. Well, I mean, we could get you up
+and running pretty quick. Which cable
+goes to that switch? Cuz maybe I just
+haven't plugged it in yet. What color is
+it? White. Okay. Well, there's your
+problem right there. Okay. Okay. You can
+go over there. Let's see if it just
+works.
+>> Oh, there's a speed test right there.
+Oh, okay.
+>> Wow, it's already faster than when we
+were standing right beside it before.
+>> This is wired, though.
+>> Uh, yeah, that's on the device.
+>> Oh, it's testing that.
+>> Your upload is a little faster.
+>> Oh, no, no, no.
+>> Well, no, that remember the uh it the
+fusion gateway is locked at 2.5. So,
+you're basically capped out that fusion
+gateway.
+>> Oh,
+>> so yeah, you you are good.
+>> Try again.
+>> Ah, there you go.
+>> Okay, sick.
+>> All of human knowledge
+in the palm of my hand. All right, now
+that you're online, Elijah and I are
+going to go mount that switch in the
+closet upstairs.
+>> I brought cat fight me cuz I didn't want
+to do sex.
+>> Oh, [laughter]
+don't include that in the video.
+>> Oh, you got to include that. [laughter]
+You got editor, you got to include that.
+He was complaining about his fingies on
+the shoot. Uh-huh. He was.
+>> Nope.
+>> He was. You know what the worst part is?
+The rest of my house is 6A.
+>> I don't love that we have to put this up
+here now. [laughter]
+>> It was easier when it was downstairs,
+wasn't it?
+>> It really was. And he's only got two
+outlets in here. Both of which are
+occup. One by the NVR and one by
+>> probably the microwave that you're
+leaning against.
+>> Wait, there's a microwave in his closet.
+>> Oh, that makes sense.
+He doesn't have one in his kitchen. So,
+>> this is where James keeps his microwave.
+>> Maybe he's ashamed of it.
+>> I wouldn't be ashamed of a microwave
+like that.
+>> I mean, it's 2026, man. Come on out of
+the closet. So, do we need like a power
+bar or something?
+>> Yeah, you're going to have to find us a
+power solution, Elijah. And I'm going to
+need a taller stool.
+>> You did pick the smallest stool they
+had. I mean,
+>> blind is sized. [laughter]
+>> Okay.
+What? Oh, what? This is also where the
+attic access is. How the devil am I
+supposed to get in there? Oh, man. The
+cables are super tight on this, so we
+can't move at all cuz of course they
+are.
+>> Hey, that's my stuff.
+>> James, I don't love everything about
+your setup. So, basically what I need is
+I need this mounted to the wall. Did you
+bring any MCM or anything?
+>> No.
+>> Oh,
+sorry. It's just really uncomfortable.
+This shelf is like in my ribs.
+>> Yeah. And your crotch is in my face. I'm
+just as uncomfortable. [laughter]
+>> I don't know. My wife never complains
+about it. One, two, three. Okay. God.
+WORKSH.
+[laughter]
+I forgot about the packing on it. Like
+Workshape VC is losing their
+mind right now.
+>> No, I'm pretty sure that as the owner of
+the business, I can kind of do whatever
+I want.
+>> You say that, but they complained about
+the projector.
+>> Well, yeah, it's cuz you were there.
+[laughter]
+>> My bad. I'll leave. I guess
+>> I brought a Make a Wish kit onto an
+active film set. I mean,
+>> active bomb thread. [laughter]
+>> We definitely need some MCM. Actually,
+this would be
+>> I can ask. This would be a perfect
+application for our little uh power bar
+holders. We could get this power strip
+on here in a more permanent fashion.
+Okay, so one power bar holder right
+there and then one
+uh power brick holder right there. And
+then that's actually not that bad. And
+that gets us power all the way up on the
+top shelf. Top shelf power.
+>> Nice.
+>> My butt hurts. Ass hurt wiring solutions
+limited.
+>> Oh, that's a fire title. [laughter] Our
+ass hurts or yours doesn't.
+>> Oh, we could be like the butt bros, you
+know? [laughter]
+>> Well, we're not we're not related, so we
+could be the butt buddies. We need to
+get this back on the rails, Elijah.
+>> Sorry, we need to get railed.
+>> Okay, I need something thick and black
+[laughter]
+and long. Where's our cabling at?
+>> I only brought orange cabling. Oh,
+>> it's the best cabling. [laughter] I'm
+sorry. Stop.
+>> All right. So, I'm going to take this
+and I'm going to put it in the ends.
+Okay,
+[laughter] stop.
+We need to We need to do What did you
+just [laughter]
+That's the thumbnail with his ass just
+hanging out of the closet.
+>> My ass was never in the closet, boys.
+>> So, the NVR is plugged into our main
+gateway now. Sure.
+>> Are we doing PoE back to the Oh, no. The
+APS goes here. Can't believe James was
+proud of this shelf.
+>> Listen, I've seen some of the stuff
+you're proud of, buddy. I wouldn't be.
+>> Yeah. Yeah. Like what?
+>> Comment down below.
+>> I'm proud of this.
+>> Did you fart? [laughter] I thought you
+your pants. It definitely sounded like a
+boo his pants.
+>> Uh, okay. So, how do I I Oh, man.
+>> Is that how you get to the attic?
+>> Yeah. Not everyone's a freak like me and
+puts like stairs up to their attic. So,
+this appears to be the system.
+>> What am I going to do? Push on his ass?
+Wouldn't be the first time. Can I have
+my shoes, please? Actually,
+>> do they have the like the little blue on
+them?
+>> Yeah.
+>> Sorry, they were such so small. I
+thought they were children's shoes.
+>> Oh my god. Okay, put them on for me.
+>> Cinderella, stop.
+>> I did just realize something though. I
+don't know where I'm going.
+>> Uh, you're going to want to go west.
+>> Wow. Thank you.
+>> Can you see me? Oh god, I'm looking
+right at his nuts. [laughter]
+You want to go that way.
+>> Okay. Okay, I'll go toward my right nut.
+>> Yeah. Well, actually, they're kind of
+crossed over right now. Kind of twisted.
+So, I'll go toward my left, not on the
+right side.
+>> You should probably call a doctor. Dude,
+>> mine's a little farther than I thought.
+Oh, from all the way over there to there
+in the corner. Hopefully, there's not
+too many spiders up here. Come on.
+Please tell me the hole is big enough.
+Come on. Nice. Another advantage of Cat
+5e. Elijah, you can fit more cables
+through a hole. Where Where does this
+actually go,
+>> Lionus?
+>> Yeah. Oh, I hear you. Oh, I see it. Uh,
+I need a little bit more.
+>> Okay, start pulling slow.
+>> Okay. Uh, that's probably good, maybe.
+>> Still pulling. You say it's good, but
+then you keep pulling.
+>> All right, that's probably good. I
+pulled too much.
+>> Hi.
+>> Oh, what's up? [laughter]
+There's quite a view.
+>> I was just wondering, is there a
+particular technique you use to get down
+from here?
+>> Oh, yeah. Um, strength.
+>> Strength? What a dick.
+>> Do you want me to spot you? No, I'm
+good. [clears throat]
+I'm just gonna use my strength here real
+quick. I'm just kind of
+>> There you go.
+>> See?
+>> Yeah,
+>> that's what I'm saying.
+>> Yeah,
+>> the strength. [laughter]
+>> Oh my gosh, you are dripping in sweat
+already, buddy.
+>> From three pull-ups. That's crazy.
+>> It's a little hot in the attic, Elijah,
+if you know what I'm saying.
+Uh, I might not have asked you to come
+down yet, cuz we need to determine where
+the AP is going. like up here. If it's
+going here, did we want to
+>> Oh, I left lots of extra.
+>> Well, no. We need another cable.
+>> Flexibility. Oh, [music] I wouldn't have
+done all those extra pull-ups if I'd
+known I was going back up there.
+>> Well, that's it. That's all I got. Look
+at Look at this.
+>> We just cheat. We can go through the
+wall. [laughter]
+>> No.
+>> Well, you know what? Let's get this one
+going first.
+>> Sure.
+>> And then I'll go up there.
+>> Oh, Elijah. What? [music]
+>> It occurs to me. We really should be
+using an outdoor rated cable. The UV is
+going to tear this thing apart. M. While
+we wait for an outdoor cable, let's have
+a look at our outdoor AP. [music] This
+is Omata's outdoor 7. As we mentioned
+already, it comes with two different
+types of antennas. The antennas can be
+configured in both an omniirectional and
+directional configuration. So, because
+James' yard is shaped like this, not
+like this, then we're going to go with
+the directional config. You want it
+right there.
+>> Perfectly centered. Yes,
+>> perfectly centered.
+>> That's good. Any higher, it seemed like
+it'd be too close to that floor.
+>> Okay. Oh, it does not come with any
+screws. Fetch me my patching towel, boy.
+>> That's unusual.
+>> While we're waiting for the cable, it
+costs pennies to terminate it. So, why
+don't we go ahead and plug it in and
+then get it adopted in the app. And then
+that way once we swap out the cable,
+we're already up and running.
+A boop. [music]
+Hey, I assume a green light is a good
+sign. Hey, there we go. Pending. There's
+our AP. It's pending. Yeah. Adopt.
+Adopt. Nice.
+adopt it. No paperwork. You just get
+them.
+>> You know what I'd really like to do is
+set up your SSID.
+>> Oh, yeah.
+>> Um exactly the same way you had it
+before. In fact, you can set up all your
+different SSIDs. And theoretically,
+everything should just connect exactly
+like they were before if you wrote them
+down anywhere. All your management stuff
+is going to be in here. If you want to
+schedule the availability, if you want
+to make it more like a guest network so
+that clients can't talk to each other,
+uh, or access other resources on the
+network, uh, you want to do any MAC
+filtering or anything like that. We're
+not going to do any of that. We just
+want to see the Wi-Fi work, wireless
+antenna,
+antenna, type, directional antenna.
+Hooray. Do you want 5 GHz for more speed
+back there, or do you want 2.4 for
+more range? I think we go 5G.
+>> 5.5K.
+>> It has It's line of sight.
+>> There we [music] go. You are connected
+to the internet. Well, that's already an
+improvement in it. 265.
+I mean, it goes to show you when your AP
+is not inside, you'll be doing way
+better.
+>> We're gaming.
+>> Dude, this is great. So, you've got like
+perfect Wi-Fi coverage all the way to
+the back of the yard now.
+>> Yeah. I can pretend I'm inside when I'm
+outside. Yeah.
+>> What the hell is this? I'm just trying
+to get out.
+>> And of course, we have to do the speed
+test from the couch again, but we're
+waiting cuz someone hasn't gotten the AP
+up yet.
+>> I'M DOING IT.
+>> SO, we're going to run the Cat 5e for
+the uh interior access point. And then
+I'm going to take this Cat 6A outdoor
+rated stuff to rerun the run that we did
+earlier. I'm going to take them both
+with me like this.
+>> Are you touching my butt?
+>> I'm sorry. Just the tail.
+Ah.
+>> Oh god, that shelf.
+>> No, no. It's good. It's good. I'm not
+putting much on it.
+>> Proceeds to put more on it.
+>> No, no, no. It's fine.
+>> All right.
+>> I'm good.
+>> Okay.
+>> So, where you want this orange one
+coming out?
+>> Uh, we're going to drill that hole
+pretty soon.
+>> Drill me, daddy.
+>> Make it a hole.
+>> Drill me, papa.
+>> He's still marking it.
+>> Mark me, baby. You know what? I'm going
+to go run the other one for now, then.
+>> Okay.
+>> I'm getting there. I'm getting there.
+Hopefully I can fit this through the
+hole. It was already pretty tight last
+time.
+>> Is that what you said to the chair as
+well?
+>> Oh, you better believe it, man. I got to
+feed this like 2 in at a time cuz of how
+tight it is.
+Okay, I've got it. And that's good. Go
+ahead and cut it off at the bottom now.
+You're going to get rained on, Elijah.
+Okay, you're cut. Let it rain, baby.
+Just doing a little pilot hole and then
+I'll do a thick boy.
+Oh, okay. I see a signal. Okay. Now, you
+may feel a slight pressure.
+>> Hey, there you go.
+>> All right.
+>> You all good?
+>> Me?
+>> Yeah.
+>> Oh, yeah.
+>> Just making sure. If you die, sir, we're
+all out of a job. So,
+>> I think you'll figure it out.
+>> It's Elijah Tech Tips. You're going to
+work for Ala. We'll become professional
+installers if you die.
+>> Nice. [laughter] Solid. It only took us
+3 hours to put in two APs.
+>> With that installed, all we need to do
+now is go ahead and adopt that and then
+we can do our test right here. Here we
+are in the dashboard. Both of our APs
+are adopted right now. [music] I went in
+and we've configured your access point
+names. It worked because you've got 27
+clients connected.
+>> Yes. Okay. I mean, look,
+>> wait, wait, wait, wait. It might seem
+like an overreaction, but guys, if
+you've ever had to go around and
+reconnect all of your stupid smart crap,
+you know how good this feels. Time for
+the after. I'm expecting this to be a
+lot better. I'm assuming I'm right.
+Nice.
+>> Oh god, [laughter]
+that was like when you were standing
+beside it before downstairs.
+>> Yeah, buddy. Let's go. However, it is
+worth noting that in the little
+playroom, your internet might not be as
+good. Why don't we go check how that
+went? Honestly, not as bad as I thought.
+Coming through the floor, dude. We're
+still getting over half a gigabit. Over
+600, over 700. We cracked a [music] gig.
+This was the part where I was going to
+tell James that we're going to leave him
+with some of these wall plate Wi-Fi 7
+access points. And we maybe we still
+should, but like
+>> not in this room. [laughter]
+>> Yeah, he he won't be putting them here.
+Bad news and good news.
+>> Oh god.
+>> The bad news is it took until dinner
+time for us to get this done. But the
+good news is we're done. We got gigabit
+speeds downstairs. Hooray. And I have
+more good news. If you guys want to get
+your hands on a free Fusion Gateway
+2.5G, all you got to do is spend $3.99
+on Omada Gear, which is pretty easy to
+do if you're putting together like an
+enthusiast home or a small office home
+office setup. And we'll have that linked
+down below. If you guys enjoyed this
+video, how about the one where we fixed
+Natalie's Wi-Fi? Hers was less of a just
+not enough Wi-Fi and more of a badly
+configured Wi-Fi, which can be even
+worse.

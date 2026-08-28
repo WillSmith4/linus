@@ -1,0 +1,267 @@
+--- Video Title: It’s TOO Easy to Accidentally Do Illegal Stuff with This ---
+--- Video ID: OPckpjBSAOw ---
+--- Language: en ---
+When we heard the Canadian government
+was moving to ban hacking tools like this one,
+we sprung into action,
+buying as many of them as we could while we still could.
+And guys, some of this stuff is flipping wild,
+like this electromagnetic fault injector,
+which basically,
+EMP bombs anything that you pointed at.
+How's she doing?
+Oh, whoopsie doodles.
+But there was one device that stood out from the rest,
+all the jammers, sniffers, looters, and tutors.
+The HackRF1 with the Portapak H2 Mayhem Edition.
+Now, being a decade old radio transceiver,
+you'd think it's gotta be pretty outdated by now.
+But thanks to its robust developer ecosystem,
+open source design,
+and ample tutorials for users of any level,
+the HackRF1 has turned into a virtually unmatched
+wireless hacking Swiss army knife.
+It's capable of stealing a car, breaking into a house,
+stampeding cattle through the Vatican,
+and even creating a small pirate FM radio station
+that plays skibbity toilet on loop.
+But how exactly is this being used by nefarious
+and law-abiding people alike?
+Should it be banned?
+And what would that even look like?
+Well, we have some ideas,
+just like we have some ideas
+on how to segue to our sponsor.
+Nexigo, say hello to the HelloCam Pro
+and give your setup an upgrade,
+thanks to its 1080p, 60 frames per second resolution,
+and Windows Hello facial recognition.
+Learn more using our link in the description.
+And next go.
+Part of this device's superpower
+is its ability to read and transmit radio signals.
+And I already know what you're thinking,
+so could my grandpa's TransAm.
+But Peepaw's whip was limited
+in both the frequencies that it could tune into
+and in how it could use them.
+Not so for us.
+With the right setup,
+we can detect and even glean useful information
+from radio signals that you probably
+didn't even know existed,
+like the ones coming from this display cable.
+It's stuck in grayscale, but look at this.
+You can totally make out
+what this person is doing on their screen.
+This style of eavesdropping is called VanEck Phreaking
+and was first outlined in a 1985 paper
+by its namesake, Wim Van Eck.
+Of course, that was 40 years ago.
+Surely modern display protocols protect against
+this kind of snooping, right?
+Right!
+Well, as long as you're talking about DisplayPort.
+VGA, DVI, and yes, even HDMI can all be monitored,
+pun intended, with the HackRF,
+provided that you are within range.
+How far is that range?
+Well, for our relatively small omnidirectional antenna,
+we're looking at inches rather than meters.
+But in his original paper on the topic,
+Van Eck was able to spy on a CRT display
+several hundred meters away,
+using a directional FN antenna similar to the kind
+that was found on home rooftops in the 20th century.
+I mean, sure, that was an analog signal
+coming from a type of display that oozed radiation,
+but modern techniques aren't that far off.
+Just a few weeks ago, researchers in Uruguay
+managed to train an AI to de-scramble images
+at much greater ranges.
+Now, the quality of these images,
+not to mention the model's likelihood to hallucinate,
+have yet to be seen.
+Let's not forget the Samsung pictures of the moon debacle,
+but this still has major implications
+for people who are working
+with highly sensitive information.
+Luckily, most people aren't in possession
+of information that's worth stealing,
+at least not while it's this much effort to do so.
+But what most people do have is material things,
+like this, and this, and this.
+And what's very little effort is using the HAK-RF1
+to sneak past a wireless security camera.
+Whether they're for wifi, car keys, or cell phones,
+jammers all work roughly the same way,
+by sending out as much junk traffic as possible
+at the same frequency to mask
+or disrupt legitimate traffic,
+kind of like shouting between two people
+trying to have a conversation.
+And the Portapack interface,
+when it's updated with the jamming software plugin,
+makes jamming terrifyingly easy.
+Once you know the channel a device is using,
+which you can often find with the HAK-RF1,
+all you need to do is click Transmit, Jammer,
+select the channel from a list, and hit Go.
+Now, obviously, a GoPro would be a pretty odd choice
+for a security camera,
+but our point is that this kind of technique is useful,
+aha, da-da-da, on pretty much any wifi camera.
+And unless it has local storage for backup,
+that's exactly what's gonna happen.
+You're gonna get, if anything,
+little bits and pieces of what's going on.
+That's one of the main reasons
+that we avoid wireless security cameras here at the office.
+Now, this type of jamming is illegal in most countries,
+including Canada.
+So you can safely assume that everything you just saw
+was movie magic and was shot in a Brazilian jail.
+Romanian one?
+Gotta go.
+The question that must be in your mind now then is,
+why don't they just ban these things?
+Well, as I mentioned before,
+the Canadian government is certainly trying,
+but it's not really a simple task.
+For one thing, like a hammer,
+these devices have nefarious uses,
+but they also have many legitimate uses.
+For example, you can use the HackRF1
+to monitor for interference
+that might be affecting your wifi
+or your Bluetooth devices.
+You can get data on flights that are passing overhead.
+You can listen to FM radio and do so much more.
+It's like a full toolkit for learning about RF.
+Another issue preventing a crackdown on these
+is that not every type of jamming
+requires easily detectable brute force spam.
+A wifi deauthentication attack, for example,
+finds the Mac address of a wifi access point,
+it copies it,
+then continuously sends deauthentication packets
+to every connected device,
+preventing them from staying connected.
+The Ponegocchi, whoop,
+or this deauther watch are perfect examples of devices
+that can perform these types of attacks
+literally from your wrist.
+And all they're doing is exploiting
+a perfectly legitimate feature of the wifi protocol.
+I mean, you can outlaw this behavior and they do,
+but how do you prove it didn't happen by accident?
+How do you prove who did it?
+The last big obstacle to banning these devices
+is that pretty much all of them
+are based on cheap, readily available single board computers
+plus parts that can be easily found
+in a children's robotics club.
+I mean, it's already illegal in just about every country,
+Canada included,
+to be carrying around a break-in instrument
+and the burden of proving you have a legitimate use for it
+falls on the accused.
+But even this relies on officers to recognize
+that that video game or smartwatch looking thing
+is what it actually is.
+So there's nothing we can do to keep these tools
+out of the hands of ne'er-do-wells.
+So what do we do now?
+Well, we contacted Great Scott Gadgets,
+creators of the HackRF1 to discuss this topic
+and politely they told us to pound sand.
+Fair enough, I mean, we did call their device
+amoral in our coverage of the Flipper Zero,
+but they also weren't alone
+in denying our request for comment.
+Every hacking tool company that we contacted
+from Electronic Cats to D-Stike
+to our friends over at Hack5
+were completely unwilling to engage in conversation
+about the legality of their products,
+which makes a lot of sense.
+I mean, they build them for security professionals,
+but they're clearly being used by shadier folks
+with recent car theft trends grabbing a lot of headlines
+and putting them in an uncomfortable position.
+So I'm gonna say what I believe they would say
+if they were willing to say it.
+The better solution is to beef up our security,
+though this is easier said than done.
+In our Flipper Zero video,
+we briefly explained how the HackRF1
+can be used to defeat rolling code security
+for a vehicle's keyless entry system.
+And if you're an avid TikTok user,
+you're probably already familiar with the Kia boys,
+a trend where teenagers were stealing Kia
+and Hyundai vehicles made after 2012
+by breaking open the steering column,
+usually with a screwdriver or not,
+purchased at lttstore.com,
+and plugging a bog-standard USB cable into the ignition.
+That doesn't even require a HackRF1 or anything fancy.
+So what's clear is that in the interest of saving a buck,
+modern devices can often take
+a painfully lax approach to security,
+even ones that cost tens of thousands of dollars,
+like the Honda CR-V.
+That vehicle holds the title of most stolen car in Canada
+because while it would normally take a fair bit of effort
+to defeat rolling code,
+not to mention specialized equipment,
+the rolling pwn attack exploits a flaw
+that causes the CR-V to reset the code counter,
+allowing previously used codes
+to both open and start the vehicle.
+And it took an embarrassing amount of time
+for Honda to identify and address this issue.
+So yeah, are these devices actually making it easier
+to steal cars and generally cause trouble?
+Of course they are,
+especially by making them so easily available
+to folks who wouldn't have the wherewithal
+to build one themselves.
+But the same could be said for a hammer.
+This can help you break into a car more easily.
+Are we gonna get rid of them?
+So I think the focus should be on the big automakers
+and how they managed to fail so hard
+and on the organized crime networks
+that are engaging in these practices at scale
+rather than on the makers
+of software-defined radio devices.
+And the focus should be on our sponsor.
+Squarespace, having a website is key
+to establishing an online presence
+for your brand or business, you understand.
+And Squarespace makes it easy
+thanks to Squarespace Blueprint,
+a tool designed to give you great layouts
+and styling options.
+So your website is optimized for every device.
+There's so many devices these days.
+They also have integrated optimized SEO tools
+so you can show up more often
+to more people in the right place on the first page.
+And if you plan on selling products on your website,
+Squarespace makes checkout seamless
+with simple yet powerful payment tools.
+They accept credit cards, PayPal,
+and even Apple Pay to give your customers flexibility.
+Just give me the money however you want.
+We love Squarespace so much,
+we even use it here for our own website.
+So start building your website today
+and receive 10% off your first purchase
+by visiting squarespace.com/LTT.
+If you guys enjoyed this video
+and you wanna know more on this subject,
+check out our video on the Flipper Zero,
+another Swiss Army knife of homebrew hacking.
+Boo!

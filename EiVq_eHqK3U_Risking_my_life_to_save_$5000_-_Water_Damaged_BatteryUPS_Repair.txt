@@ -1,0 +1,500 @@
+--- Video Title: Risking my life to save $5000 - Water Damaged Battery/UPS Repair ---
+--- Video ID: EiVq_eHqK3U ---
+--- Language: en ---
+When one of my gaming systems spectacularly failed, dumping water down the entire rest of the rack,
+the most expensive piece of equipment I lost was this battery backup.
+Now, the obvious thing to do when a piece of, uh,
+high-voltage electrical equipment gets doused in water would be to
+buy a new one, but I have a better plan.
+You see, battery backups are expensive, and one of the most important parts,
+the lead acid batteries,
+seem to be working just fine.
+No, that isn't how I checked them.
+To eBay I went, and while I could have bought a lightly used unit sans battery,
+it was this shipping damaged one that caught my eye.
+Hey, Tyman, have a look at what we're going to be working on today.
+Oh boy.
+Specifically, it is thousands of dollars worth of shipping damage.
+I got this unit for just 500 bucks,
+meaning that it could very well be worth the time-consuming, not to mention,
+dangerous process of transplanting the hopefully working internals from the shipping damaged unit
+into the, uh, well, probably still good steel chassis of the original one.
+So we can hope.
+That's why I brought Tynan.
+He's going to help make sure that I don't die today.
+Are you okay with your awkward whip?
+Well, I am.
+Excuse me.
+What are you doing?
+Now you can enter the Ridge Sweepstakes to win a Hennessy Velociraptor 600.
+A gold-plated Cybertruck, $100,000 cash.
+Don't smash the car.
+Yeah, smash the link in the description.
+From my point of view, there's two options.
+We can look at the original unit and try and diagnose what exactly in it may or may not be
+dead, or we can look at the new unit, which I have about 12 days to inform the seller if it
+doesn't work.
+And we can determine if we think there's even a chance that transplanting those parts
+in here is going to make this fully functional.
+Let's open up the shipping damaged one.
+If only there was some way to remove these fasteners.
+Like a screwdriver from lttstore.com.
+Now I have to confess to you, I did something bad.
+I did open up the original one to have a look at it.
+I didn't touch anything, which is very important because more than anything else we've ever done.
+Folks, do not try this at home.
+This is high voltage, high current electrical equipment.
+There are capacitors in here that if you touch them, you will die.
+And the batteries, that too.
+Oh yeah, I fooled around with the batteries too.
+That's why I'm pretty sure that they're working.
+But if you wanted to validate that for me, then that would probably be really good.
+Tynan's background is, what are you like?
+Mechatronics?
+Like mechatronics engineering.
+Yeah, yeah.
+So some mechanical, some electronics.
+Oh yeah, lead acid batteries.
+He told me when he came in today that he was worried
+we might be doing the lithium ion one.
+I was like, no.
+I know much better than to fool around with any lithium ion battery this.
+196 volts.
+It's pretty clear that some of these boards did get a little bit rough housed in shipping.
+Like this one.
+Yeah, that looks very destroyed.
+I've seen so much worse than this.
+The outside is really bad.
+You can tell this thing took some bangs.
+Yeah.
+But like-
+Most of it looks fine.
+What's safe to touch?
+Like these wires for sure.
+Yeah.
+This shroud probably, maybe, depending what's under it.
+Everything's probably safe, but we'll double check.
+Boards designed like this should have bleed resistors on any of the big capacitors.
+So they should discharge in a safe time.
+But you don't want to assume that.
+Right.
+How do we check?
+Looks like there's a whole bunch of touch points
+on a lot of the main traces that should be able to be measured.
+Before you get to probulating though,
+should we change gears and have a look at the water damaged one
+to see if there's any clues as to what we may or may not need to salvage?
+For sure.
+This could be good because what's missing from the shipping damaged one
+is all of the boards associated with the interface and the display,
+which I mean clearly didn't get at least much water on it.
+Does anything jump out at you immediately here?
+It's really dusty.
+We moved all the equipment in
+while the house was kind of still a construction zone.
+That's on me.
+I think I noticed something.
+The new one is Rev03 and the original one is Rev00P.
+See, even when you revise a product,
+that doesn't mean that you revise every component of the product.
+They may be completely intercompatible,
+other than they had to change a supplier for a part
+and they just revved it so that they could keep track of that.
+In terms of immediate water damage things,
+the circuit breakers obviously got dunked on.
+So that may be a problem.
+Tell me this.
+What would be your methodical way to approach something like this?
+Would you replace one part and try to fire it up
+or would you just go wholesale complete change out
+and then hope for the best?
+Depends on how much time we have.
+Probably first thing is figuring out
+if there's anything obvious that's not connected
+that's supposed to be.
+Everything should be connected.
+I haven't actually touched anything in here
+because I knew that I was out of my depth.
+Yeah, I more meant like shorts or disconnects.
+Oh, sure.
+Other possible spots are over the fan here.
+In fact, you can see where the water drips were coming through here.
+There are no holes conveniently over this board.
+Which is good.
+These holes are obviously, right there.
+And then there were also holes here.
+What's this?
+That's a plug.
+That should not be a problem.
+Okay.
+And then these holes were over the battery compartment,
+which survived and is now completely dry.
+This happened over a month ago now and it seems fine.
+I don't think the breakers are damaged to the point where it would matter.
+Oh, really?
+Because either they're connected or they're not connected
+and they're connected.
+Oh, balls.
+It's probably not going to be an easy fix.
+There's a chance that there's like some of the fuses for the inputs blew
+or maybe some of the control board
+or what looks like a control board back here, fried.
+Oh, could this be as simple as a safety feature working for safety and our fuse blew?
+Quite possibly.
+Hey, blown fuses.
+We know this because we're getting a continuity beep on the shipping damage unit.
+And we are not getting a continuity beep on these units.
+This is input from the batteries to the inverter.
+This looks like it might be the ground return.
+No, what is that for?
+What I'm gathering is you don't want to just put the new fuses in
+because then we don't have backup fuses.
+If they blow.
+Depends on how dangerous you want to live.
+Because yeah, we have one attempt at these fuses not blowing again.
+Right.
+We should probably take these out of the chassis.
+Okay, I can do that.
+Cool, I'll do that one.
+One of the things I'm concerned about for this is the second board underneath,
+which may have been water damaged more than we can see here.
+And this other fuse looks like it goes straight down.
+Whenever you're looking at an electrical system like this,
+for capacitors, you want to look for anything that's 50 volts rated or higher.
+I would recommend checking everything,
+but those are the ones you really want to look for.
+275.
+So we want to check the-
+Big.
+Oh, I didn't even see that one.
+Big.
+And then you want to look for the two sides of the capacitor.
+In this case, there's a whole bunch of vias around on these traces.
+So you can just find traces on both sides,
+probe across it, and you just want to see that it's zero or close to zero.
+Now, I noticed you have this set to volts DC,
+but this says it's rated for 275 volts AC.
+Yeah, capacitors are rated differently for AC versus DC depending on the type,
+but when you're trying to make sure something's de-energized,
+you want to measure DC because AC can't exist when it's unplugged.
+I'm excited.
+They never let me play with stuff like this.
+That's why I'm here.
+My only thing is that if I ever die on camera,
+I expect the company to monetize it.
+Get that cheddar.
+I know it doesn't matter because they design around it,
+but it always sketches me out when you screw a metal screw with a metal washer
+directly onto a PCB.
+I just don't like it.
+Well, it's probably a good thing.
+They can cause fires sometimes.
+While I was doing some research for this shoot,
+I found a nice Eaton handbook that I found extraordinarily entertaining.
+Oh?
+Super professional.
+Oh my God.
+Professor Watson.
+I love him.
+The particular page that really got me was this one.
+Nine ways beer and UPSs are alike.
+Okay.
+Here she comes.
+Oh, perfect.
+I can look at that now.
+Oh, okay.
+I'm not going to break anything.
+Nice solder job, Eaton.
+That's quality.
+Didn't realize these were pass through ...
+Yeah, it took me a minute to figure that out too.
+They go into what look like gigantic, chonky ground.
+They're essentially bus bars between the boards.
+So that's how they're getting lots of power in between the two boards
+without having to turn wires.
+It's kind of funky though that they just use giant standoffs.
+I mean, metal's metal.
+Yeah.
+And if it's metal, then it's metal.
+But like-
+And they're brass.
+Look at this shmoo.
+We thought the top was bad.
+Yeah, look.
+Giant capacitor bank.
+Whoa, whoa, look at the size of the bleed resistors.
+Yeah.
+Yeah.
+Before we tear them both completely apart,
+what are the odds that the short in the breaker
+would have caused those fuses to blow?
+It would have had to have been a short between the breakers
+because one breaker is a single phase of power.
+Yeah.
+So it would have to short across two phases for those to blow.
+And in theory, these should break if anything downstream of them fails.
+But if that were true, then why would you need fuses anyway?
+Because you're dealing with enough power
+that if something goes wrong, your board's gonna melt.
+Right.
+Your hands are small, right?
+Oh, yeah.
+Cool.
+That's my superpower.
+I will need your small hands to get that exact connector out.
+All right, cool.
+I think it's dead.
+It looks like it's dead.
+I call dead.
+Oh, yes.
+Okay, we found another dead fuse.
+This time on the bottom board.
+Huh.
+All the fuses blew.
+The system works.
+Oh, yeah.
+Okay.
+Actually, getting a close up of the two fuses is probably interesting
+because here's the not f***ed one.
+Oh, yeah.
+Oh, there's your problem.
+Hey, we found it.
+We were looking at the top.
+Yeah, that's not good.
+Okay.
+That's very not good.
+Okay.
+Well, no, that's great.
+Now we know why it's dead.
+Yeah.
+Yeah, I actually see where some of the electricity is breaking through the
+solder mask around the edge of the trace.
+Oh, cool.
+That would have electrolyzed the water.
+So this fuse probably tried to save everything else,
+but it was completely soaked in water and never stood a chance.
+Unfortunately, thank you for your service.
+I found some more hidden and sneaky shipping damage on one of the boards
+that got a little bit crunched.
+Oh, it doesn't look like it's damaged.
+It'll impact anything,
+but I'll be taking a closer look at this board after we get it out.
+Okay.
+I have bad news.
+I believe this is a different revision than the one that's in here.
+So we may need this board to work.
+Yeah.
+Like your IC is completely different from mine.
+There's the crunch.
+Oh, that might be fine.
+Yeah, like it's probably fine.
+That might just be a ground or something, right?
+I'm not taking everything out of here because
+we decided that we were going to keep the receptacles and also...
+This side is super mangled on this one.
+Yeah, for the input.
+So I guess we just leave all of that.
+Yeah.
+Which is kind of convenient because it means we're not actually rewiring that much.
+So is this it?
+Yeah, I think we just put it back together.
+Okay, good luck everybody.
+Now under normal circumstances, I would absolutely look at something like this and I'd go,
+oh man, let's just do a quick test boot of it on the bench, but we can't.
+We don't even have a way of connecting the top board to the bottom board
+without screwing the whole thing together anyway.
+Also from a safety standpoint, this chassis protects us from,
+even if we're careful,
+accidentally touching something that we really don't want to touch.
+Yeah.
+There were, I think, seven or 600 volt caps under here.
+Looks like I'm now ready for board number the two.
+No way.
+Yeah.
+I've got my breakers almost in.
+Dude, this is going so fast.
+Yeah.
+We're going to plug this whole thing back together.
+It's going to turn right on.
+We're going to be like, damn, we're really good at this.
+And it was totally worth it.
+You know, we've actually got a couple of videos coming soon
+on the economics of buying broken stuff on eBay and fixing them.
+We bought a half a dozen CPUs and then I think we bought a bunch of motherboards.
+Then we're going to compare to the median US wage
+and see if we could make a living,
+just like buying things on eBay and fixing them.
+This one was unintentional.
+This was more just,
+I really, really, really, really, really didn't want to buy another one.
+I don't know exactly why these are directional,
+but I do see what looks like a diode marker on them,
+which implies it's designed to go in a particular direction.
+Generally with these, when they break,
+they're high enough voltage that it'll maintain an arc,
+even if the conductor has broken.
+So they're filled with glass or sand.
+That acts to damp out the arc that's created.
+Okay.
+Here's your orientation.
+Cool.
+Gotta say, I kind of feel like I'm waiting for the other shoe
+to drop a little bit here on this project.
+Same.
+It's going too good.
+Okay.
+This cable was almost certainly supposed to be routed underneath,
+but it makes it,
+which means that's the last screw.
+What's your confidence level?
+Honestly, pretty high.
+Now I have an idea.
+Okay.
+I was thinking we power it up with just the battery
+before actually plugging it into the wall.
+Sure.
+Okay.
+Do you need help?
+No.
+You sure?
+I'm used to having to carry around something heavy like this, you know?
+With your tiny hands?
+Yeah, yeah, yeah.
+Squeaky noises and electronics.
+BP volt out of range.
+UPS shutting off.
+Battery pack voltage out of range.
+Which is probably too low.
+Okay.
+Oh, it's probably shutting itself off because it's too low.
+Too low.
+Yeah.
+Which is fine.
+With a wall plug, it's probably fine.
+Let's get the cover on.
+Yeah.
+So all I gotta do is...
+Slide her in.
+I was about to say that's the last thing that's broken.
+I forgot my son's gaming rig.
+It's like, she's working, but she's limping.
+Okay.
+Nothing beeped or was disastrous.
+Here goes the plug.
+I hear the UPS.
+Let's go have a look.
+Load not powered.
+Emergency off.
+It says battery pack voltage out of range, but we measured the voltage at about 200.
+And on the top of the unit, it says nominal pack voltage is 180 volts.
+So that should be fine.
+Yeah.
+Yeah.
+Dude, Tynan.
+Oh, did we do a dumb?
+Ah, well, we didn't.
+Oh no.
+But I might've.
+See that little green RPO thing?
+It's supposed to be jumpered.
+Yeah, it is.
+I know the thing.
+I meant to put that back in.
+Yep.
+That's important.
+After painstakingly paying super careful attention to everything we did internally,
+I think we just were like, Oh, we put it back together.
+Let's go test it.
+And I think we might've just missed that jumper and that might be it.
+Well, power it on already.
+Okay.
+Hold on.
+It's saying, please wait right now.
+It worked.
+Online mode.
+Boom.
+We're in.
+Oh, that was terrible.
+That sucked.
+Yeah.
+Let's go.
+She's on.
+Load protected online mode.
+Okay.
+Okay.
+Yeah, yeah, yeah.
+I'm plugging the PDU in.
+Okay.
+Okay.
+Go for it.
+Oh, it's alive.
+It's drawing the power.
+Yeah.
+This right here.
+This is the face of a guy who just saved thousands of dollars.
+Ah, freaking awesome.
+Time to get everything plugged back in.
+Probably the worst thing that I've been doing lately.
+No, no.
+It's not even this is the fact that the 240 volt device on the other end,
+which is the 115 inch TV.
+Cause it's China.
+I just plugged it into a 120 volt outlet and I was like,
+I don't know.
+Maybe it's going to be fine.
+My understanding is it does put additional strain on the power supply,
+but shouldn't kill it immediately.
+So I'm going to be powering my TV properly now.
+Properly.
+Well, properly-ish.
+You know, you can just re-terminate the plug onto the actual cable
+instead of jerry-rigging the cable to another cable, right?
+Um, yeah, but this was convenient because I think the cable was already in the wall
+or something.
+I don't know.
+Yeah.
+You can terminate it to the cable that was in the wall.
+Yeah, I don't know.
+There was a reason I did it that way.
+I can't remember what it was. Okay.
+Boop, boop, boop, boop, boop, and boop.
+One and a half thousand watts.
+No problem, baby.
+Efficiency, 87%.
+I don't know if that's good, but it's good enough for me.
+And it's good enough to tell you.
+Why would I be working if I could be driving Hennessy's brand new
+Velociraptor in Salt Lake City?
+Shut up, Dennis.
+Baja mode.
+Oh, that sounds crazy.
+Oh my God.
+Did I just run over someone?
+Now we have the chance to win this truck home.
+But our sponsor, Ridge.
+Look at their new Hennessy wallet.
+How beautiful.
+Oh, it's actually salty.
+If this is not to your tastes, how about this gold-plated Cybertruck?
+And this is real gold.
+I'm sure you will get all the attention you've been dreaming of.
+But Ridge, I'm more of a real gold digger.
+Oh, sh**t, my wig.
+Fine.
+You can take this bag of cash home with you instead.
+From now till September 13, you can enter the contest with no purchase needed.
+Or get more entries when you spend on the Ridge website.
+$1 equals one entry.
+Just make sure you use our link in the description.
+Dennis?
+How did you get into the car?
+I can't tell if I'm blessed or cursed, you know?
+Both.
+Like the water, the random corrosion wouldn't have happened to someone who was blessed, right?
+But then someone who was cursed couldn't have possibly gotten a UPS of that caliber for $500.
+And conveniently had someone on staff who knew how to rebuild it.
+Well, yeah, that too.
+If you guys enjoyed this video, maybe go check out part one where the bulk of
+the diagnosis of the leak itself took place.
+Hey, do you want to see the fitting?
+Yes.

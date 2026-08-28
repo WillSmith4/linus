@@ -1,0 +1,296 @@
+--- Video Title: Intel Wants My Business Back - Sapphire Rapids Xeon W ---
+--- Video ID: h7mNA2L_6Z4 ---
+--- Language: en ---
+AMD left the Enthusiast Community
+hanging and I took that personally
+because based on their promised upgrade
+path I invested heavily in thread Ripper
+workstations only for AMD to quietly
+completely abandon the high-end desktop
+space that prosumers and small
+businesses depend on it's not that they
+didn't have a socket compatible
+successor product they just made the
+business decision not to launch it but
+what's this Intel is launching their
+Sapphire rapid Zeon W processors and get
+this offering 64 Lanes of PCI Express
+Gen 5 for just $30 more than a
+mainstream Core i5 is the high-end
+desktop back what else does Sapphire
+Rapids offer is it too good to be true
+good like our sponsor jackary Jack's
+Explorer 1500 power station provides
+1,500 wat hours of capacity and allows
+up to seven devices to charge
+simultaneously only 4 hours are needed
+to recharge the jackery from 0 up to 80%
+so why wait get 10% off with code Linus
+Tech tips at the link down
+below I understand amd's decision to
+abandon the HDT or high-end desktop
+Market some of it is rooted in pretty
+solid logic their mainstream 16 core
+CPUs are enough for just about any
+multi-threaded prosumer workload and
+very few people will fully appreciate
+the other benefits of HDT like who needs
+two terabytes of memory in their gaming
+system or half a dozen PCI Express
+expansion cards but that's never what
+HDT was about it was about making those
+features available for those who do need
+them or even just want them I'm talking
+about the folks building home Labs the
+hobbyists and enthusiasts who are just
+getting started with scientific or
+simulation workloads the small
+businesses who need the performance and
+the features but can't afford the
+premium for certified Hardware from Big
+vendors like Lenovo that's who AMD
+abandoned why well because it was much
+more profitable to slap Pro on the box
+and sell that same silicon for way more
+money but then I mean how'd they get
+away with that right well to give you
+some idea how competitive Intel's last
+HDT lineup was with thread Ripper 3000
+here's what they cost at launch and
+here's what they're still worth today
+that complete Smackdown of Intel's
+attempt at competition happened 3 years
+ago which coincidentally is also the
+last time that AMD bothered to launch a
+product in this segment it's almost like
+we need competition and no Corporation
+is going to innovate without it
+thankfully it really does seem to to be
+here Intel's announcement today is
+taking a page straight out of amd's book
+and attacking not just the ridiculously
+expensive thread rer Pro which they may
+or may not be competitive with we'll
+have that linked below but also the hole
+in the market that was left open by the
+death of the non-pro thread Ripper
+lineup with an honest to goodness HT
+lineup that starts at No Lie under
+$400 now can you get a better CPU for
+$400 probably especially when you factor
+in the cost of the motherboard six cores
+hardly impressive no matter how fast
+they are but would that other CPU have
+64 pcie Gen 5 lanes and support for 2
+terab of ECC memory I didn't think so so
+for the right customer this is an
+absolute godsend and it's been a long
+time coming seriously for the
+uninitiated these chips have been stuck
+in development hell for over 5 years due
+in large part to to teething pains for
+Intel's Infamous 10 nanm node which has
+now been renamed Intel 7 now that the
+production wos seem to have been ironed
+out and wer yields are presumably good
+enough though Intel's finally announced
+hard details on these NextGen
+workstation processors split into six
+tiers named Zeon W3 through W9 and then
+separated into mainstream workstation
+and expert workstation segments
+regardless of the tier though all these
+new chips are based on the golden Cove
+architecture that Intel used for their
+performance course in their 12th gen
+mainstream processors meaning that we
+understand the performance
+characteristics pretty well and that
+gets us pretty excited and there's some
+bonuses they've restored the missing AVX
+512 support and they've added Advanced
+Matrix extensions for Accelerated deep
+learning they also come for support with
+ddr5 with ECC and Intel vpro with an 8xd
+Mii 4.0 link to the w790 chipset which
+adds capacity for an additional PCI e16
+Gen 4 slot plus up to 5 20 GB per second
+USB 3 ports integrated 2 and 1/2 gig
+networking and Wi-Fi 6E over half the
+lineup is also unlocked for overclocking
+too making these actual spiritual
+successors to the Core X family now the
+mainstream or 2400 series provides 64
+pcie Gen 5 Lanes direct from the CPU
+with support for any combination of up
+to four gpus or eight nvme storage
+devices to go with that allotment you
+get up to 24 cores for the W7 chips
+which are unlocked or as few as six
+cores but I suspect that most people
+won't be interested in the base models
+and it seems like Intel agrees since
+anything under 12 cores is going to be
+OEM only the pricing for what you can
+buy though is pretty exciting since the
+16 and 24 core chips are priced more in
+line with OG thread Ripper than new
+thread Ripper Pro you aren't getting as
+many cores as thread Ripper but we
+already know these cores are fast and
+you're getting support for 2 tabt of
+quad Channel memory to go along with
+that massive pcie allotment or to go
+with your massive all black stealth
+Edition LTT desk pad all sizes are the
+same price you can get them at LTT
+store.com I can't say the same for
+Intel's expert line they are more
+expensive but for good reason Intel is
+finally rolling out their emib
+interconnect in a four tile Arrangement
+so their first desktop chiplet processor
+but while while it is superficially
+similar to the way that OG thread Ripper
+arranged its processor dieses they are
+much closer together which should reduce
+the latency in communicating between the
+chiplets now the pricing for these chips
+mainly lines up with thread Ripper Pro
+which I get seeing as its pcie Lane
+count and 4 terabytes of 8 channel
+memory support are comparable as well
+but I'm still a little disappointed
+either way sitting at the top of the
+stack is the W9 3495 X which tops out at
+a whopping 56 unlocked cores with over
+100 megab of level three cach and a
+stock turbo of 4.8 GHz amd's thread rer
+Pro 5995 WX meanwhile can claim more
+cores and cash but we already know from
+ryzen 5000 versus 12 gen core that Intel
+is likely to crush any current thread
+ripper in single threaded tasks
+especially thanks to ddr5 memory and
+while thread Ripper Pro pcie Lane count
+is comparable the speed is not I did a
+double take when I saw these numbers the
+entire W 3400 expert line offers up
+112 PCI Express Gen 5 lanes that is just
+shy of double the total bandwidth of
+amd's 128 Gen 4 lanes and allows for any
+combination of up to 7even gpus or 28
+nvme
+ssds all that raw power of course though
+means that it's not going to uh sip
+current from the wall with Intel
+advertising a massive 350 W base power
+and up to 420 wats nice max turbo Power
+compared to thread Ripper Pro's 280
+Watts now these numbers are not directly
+comparable you're going to have to wait
+for the full review for us to measure
+them but needless to say you are going
+to need some pretty hefty cooling to
+keep these things under control
+especially if you're using it in a rack
+mount chassis and especially if you are
+planning to
+overclock now obviously a lot of what
+we've said so far is based on
+speculation sauce me um Intel didn't
+even publish any performance figures
+relative to AMD so all we can do is
+extrapolate based on what we know about
+the architecture of these chips and the
+advertised clock speeds but as it looks
+right now Intel is gearing up to take a
+serious bite out of the lucrative
+workstation business that AMD has built
+up for itself over the last few years
+and red in as a savior for those of us
+who have been waiting on something
+anything to fill the Gap that amd's one
+gen Wonder trx40 platform left in our
+hearts on that note something that may
+go underappreciated here with sapphire
+Rapids is the fact that both the
+mainstream and expert series use the
+same socket both as each other and the
+new Sapphire rapid Zeon scalable CPUs
+LGA
+4677 this wasn't always true of previous
+gen corx xon W or xon scalable CPUs now
+we're pretty sure this is going to cause
+some confusion you might see for example
+motherboards that are really designed
+for 112 Lane CPUs and don't fully work
+with 64 Lane chips or Intel May
+arbitrarily lock down chip compatibility
+whether it's by chipset model or
+motherboard firmware but if we assume
+that they execute this in a somewhat
+reasonable way they can provide not only
+a clear upgrade path if you want to buy
+into the platform with a basic chip
+today and upgrade later but a better
+accessory ecosystem for both their
+workstations and servers especially when
+it comes to coolers being able to just
+move them around that would be great all
+of which is not to say that AMD is in
+danger just yet it's just that
+competition has finally returned in this
+specific segment and they might need to
+oh I don't know actually bother to
+launch a compelling product or maybe
+they just won't the business unit
+they've been gaining the most ground in
+over Intel this past year is one that is
+far more important to both of them than
+H server and data center unfortunately
+for Intel fourth gen epic Genoa has been
+living up to its name with up to 96
+cores in a single chip and they are not
+slow cores you actually need two of
+Intel's brand new Zeon Platinum 8468 V
+processors to match that thing and and
+that comes in at about a 20% higher
+price with the added overhead of
+managing two Numa domains so if uh epic
+Genova is a taste of what thread Ripper
+7000 could bring to the table Intel's
+Victory here could be shortlived or even
+entirely hypothetical we'll see Sapphire
+rapid xon W is going to be available
+beginning in March with pre-orders
+available now from system integrators
+not that we would ever recommend
+pre-ordering and AMD meanwhile has yet
+to release their zen4 based storm Peak R
+rippers so now the ball is in their
+Court those have been rumored for launch
+in September this year but if we're
+lucky perhaps these Sapphire Rapids zon
+WS will make amdc fit to expedite their
+plans and rumor has it they'll be
+returning to the HDT space with non-pro
+thread rippers as well though it's also
+rumored that they'll continue to have
+separate TRX and WRX motherboards unlike
+Intel we're going to have to wait for MD
+to confirm this or deny it we're going
+to have to wait and see how the
+performance lines up and we're going to
+have to wait to hear about our sponsor
+if you guys enjoyed this video and
+you're looking for something else to
+watch check out our video from just
+about a year ago on the release of the
+thread Ripper Pro 5000 series and the
+lack of thread Ripper nonpr 5,000 series
+chips that is what a lack of competition
+looks like and it turns out it's the
+same no matter which team is on top so
+don't root for either of them root for
+both

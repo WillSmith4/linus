@@ -1,0 +1,835 @@
+--- Video Title: If My Product Fails I Give Away $1,000 - Open Sauce 2026 ---
+--- Video ID: Hfovjw7Ts_U ---
+--- Language: en ---
+USB cables are often poorly built,
+unidentifiable, and unreliable. And
+nobody knows that better than the
+creators here at Open Sauce. This place
+is like a Mecca for the zaniest
+programming and electronics projects you
+could possibly imagine. From robots with
+demanding power and data requirements to
+devices with these strictest of
+operating constraints. And I bet many of
+these folks have run into problems with
+USB cables that just can't hack it. But
+mine can, and I'm going to put my money
+where my mouth is. I brought this wad of
+cash, and I'm going to give a thousand
+dollars to any creator I find whose USB
+needs cannot be met by an LTT True Spec
+cable. But that's not going to happen,
+right? Just like I won't find a sponsor
+whose needs cannot be met by this
+Segway.
+>> To our sponsor, Tello. Most people don't
+realize it, but they're overpaying for
+their phone bill. Tello offers
+affordable plans ranging from five to
+twenty-five dollars on America's largest
+5G network. Make the switch today at
+tello.com.
+>> First up, I'm going to need to load my
+backpack with any variant of our cables
+that a creator here might need. Second,
+I'm probably going to need a disguise in
+order to move freely around this place.
+And we didn't have to go very far. Our
+booth is like right there before finding
+Century Six. This is a really cool
+project, guys. If you're a Tesla driver,
+you're probably a big fan of the Sentry
+Mode and just general dash cam cameras
+that are built into your car. But what
+you might not be a fan of is how little
+footage you can store by default. This
+right here, with their software, turns a
+Raspberry Pi into a functionally
+unlimited dash cam recorder. So, they've
+told stories of people whose car was hit
+like two weeks ago, when the footage
+would have been long gone, and then how
+do they get it back with one of these?
+>> Uh well, the car uh the Pi automatically
+records, uh, basically a snapshot every
+hour and then, uh, it up archives it to
+your own local NAS or server, whatever
+you want to put it.
+>> I heard that you guys have had a lot of
+problems with folks running into low
+voltage issues with the Pi or even data
+transfer issues. I have a challenge for
+you. If my cable doesn't work, I will
+give you a thousand dollars right now.
+You want to try it out?
+>> Sure, yeah.
+>> Do you have any live demos that you can
+run right now or do we need to go find a
+test lab?
+>> Uh, I drove my car here from Maryland.
+>> Can you guys spare him for a few minutes
+for me?
+All right, let's go, man. He wasn't
+kidding when he said his car was a
+little far out there. I thought I
+thought you can summon these things.
+This is great because I'm going to be
+able to actually see it in action. So,
+do you want to walk us through what the
+setup's like?
+>> Yeah, so you would plug in a USB-C cable
+to the actual glove box compartment. You
+can see it actually disconnected.
+>> That's an LTT cable.
+Wait, you're already using an LTT cable.
+>> Yeah. [laughter]
+>> You you dragged me all the way out to
+your car to swap in an LTT cable for the
+challenge. You're already using one.
+Maybe you could explain why you're using
+an LTT Thru Power cable then.
+>> Yeah, because I kept, uh, having issues
+with it, uh, powering or delivering
+data. It would boot the Pi up, but it
+just wouldn't, I don't know what it was.
+The cable wouldn't like show up.
+>> of voltage drop, maybe?
+>> It probably was voltage drop or it was
+just the data cable wasn't
+proper.
+>> [laughter]
+>> That's freaking hilarious.
+All right, well, anyway, here's the
+A-to-C.
+>> Yeah.
+>> Um
+>> So, that would go in the actual glove
+box in there. It's really small.
+>> I feel like I'm getting trolled, but
+also this is like the best product
+endorsement I could ever ask for at the
+same time, so I can't even be mad.
+>> I kid you not, I've tried like 10
+different USB-C cables, USB-A to C, and
+either they failed on me or did not work
+out of the box.
+>> In it goes and now
+>> There's a green light, which means it's
+powered.
+>> Okay.
+>> And the little red dots should go to I
+mean the X dots [music] should go to
+a red. There we go. It's available. It's
+working. If I click on it, it should
+show all my data.
+>> That is so freaking cool. And so
+thanks to your project then,
+>> [music]
+>> you could store your entire trip over
+here and archive the whole thing if you
+want that.
+>> Yes. I've stored a total of from
+Maryland to me getting here was a total
+of around 600 GB.
+>> And the craziest thing
+Man is open source ever a cool place for
+cool people is that it's free. They're
+still working on a way to commercialize
+it, but right now this is a project that
+you guys can go and check out, install,
+and all it costs you is a Raspberry Pi
+and a storage drive.
+>> Yes.
+>> And a good cable.
+>> Definitely recommend a LTT cable.
+>> You don't have to sell that hard, man.
+>> I'm not. It's It's true. I've gone
+through so many cables already, so
+>> Well, I'm glad we came out here. Let's
+head to the next one. Did you know that
+your Labs is in this bag?
+>> My what?
+>> Your Labs. I have Luke in here. I've got
+Lucas in here. I've got all those guys
+in here. Uh most importantly
+>> What are you talking about?
+>> We're going around doing something for a
+Labs article at the show.
+>> Oh, okay.
+>> And funny enough
+we needed one of your cables for it. I
+am measuring people's diffuse field head
+related transfer functions. I know that
+sounds incredibly simple, uh but more or
+less what it is is we're putting probes
+in people's ears, walking around them
+>> you were going somewhere else with the
+whole probe thing for a second there.
+>> that that's actually part two. Don't
+worry, we brought adequate lubricant for
+that. We're measuring people's ears in a
+bunch of positions around their head
+using machine learning to calculate what
+their ears measure like from 400
+different positions. It's a read out
+showing what the signal is that reaches
+their brain from the outside world.
+>> So, the idea here is that if I wanted to
+make a perfect EQ for my ear
+>> You could use this.
+>> you can dramatically simplify the
+process of measuring it.
+>> Yes.
+>> And I get something that's good enough.
+How good How good enough is it?
+>> It's about a one decibel approximation
+under 8 kHz, two decibels under 10 kHz.
+It's pretty decent.
+>> That's great. What do you mean decent?
+That's awesome.
+>> I'm happy with it.
+>> Okay, well, do you want to show me how
+it works?
+>> Sure. This is a standard called the
+pirate. It is a microphone made by some
+researchers. They used it for a paper in
+Berlin.
+>> Yeah.
+>> And it's a little open-source mic I can
+put down inside your ear canal.
+>> This isn't going to hurt you?
+>> Uh it's not going to go in deep enough
+for that. And this has a 40-lb pull
+string in case we need to take it out.
+So, I think that we can pull something
+out with, you know, less than 40 lbs of
+force.
+>> Right.
+>> All right, let's see here. Now,
+this isn't going to hurt, but it is
+going to feel weird.
+>> Some pressure, you might say?
+>> Some pressure. You might actually feel
+an itching in the back of your throat,
+and I'm not even kidding. Okay, this guy
+needs to get plugged into here. It's
+actually a modified Bluetooth speaker,
+and we're using it wired so we can
+preserve the signal integrity, but most
+importantly, so we get the timing
+information right between the sound
+bouncing around the ground, maybe the
+I don't know, this crowd of people.
+>> Sure.
+>> Now, this part isn't quite as fun.
+You're going to have to pick a spot,
+>> Remember we were filming that video
+recently and and you said, "Don't move."
+>> Yeah.
+>> Okay, you're going to need to do that.
+You need to pick a spot,
+>> Yeah.
+>> face in a direction, and just stand
+completely still while I probe you.
+>> Uh
+>> Can you do that?
+>> Yeah, sure.
+>> Okay, great.
+Okay, that's all the measurements I
+needed. Now, I can pull this out of your
+ear, which I'm sure is going to feel
+great. Now, I get to take that data,
+slap it into my program, crunch it down,
+run it through the algorithm, and we get
+a spit out of how you hear the world.
+This might be the most excited I've ever
+been for a Labs article. This is
+something that multi-million dollar
+companies probably like Well, how much
+is Sony worth?
+>> I mean, billions.
+>> Yeah, they've been trying this for a
+while, too. Anyway, we're actually doing
+it. Okay, I have all of your data in
+this folder, and now I can import it
+into my silly custom software.
+>> So, for context, the reason they care is
+that making it fast and practical and
+easy to get these measurements allows
+you to tune your headphones or your
+in-ear monitors to more
+accurately sound correct to a larger
+subset of the population. But, right
+now, it's extremely tedious and
+expensive to collect this data.
+>> But, wait, there's more than that. We
+can actually take this measurement of
+your ears, apply it to just the canal of
+our measurement rig at Labs and figure
+out exactly how every IEM measures on
+your ears. This is also useful for
+things like hearing aid data. If there's
+more information on transfer functions,
+hearing aids could be better. Pretty
+much anything where your ears are
+involved in the outside world. This is
+also going to help the research that
+we're doing in Labs. Now, I just run my
+reconstruction here and that is how you
+hear the world. That's your ear and
+that's the signal that reaches it.
+>> What can you tell me about my hearing?
+>> I'd say it's pretty close to population
+average with the exception that you have
+a bit more shoulder bounce than most
+people have.
+>> Shoulder bounce?
+>> Yeah. So, everything that reaches your
+ears, obviously things are reflecting
+off the ground if you're in a room like
+when we treated your home theater,
+they're reflecting off the walls, but
+you have these. These are some pretty
+big baffles right next to your head and
+yeah, you got some like built-up
+shoulders. You're playing badminton a
+lot, you know?
+Yeah, that's your shoulder bounce right
+there.
+>> So, basically, everyone else is benefit
+from your project is that overall
+headphones
+should get better.
+And hearing aids and anything that goes
+into your ear holes.
+>> And all the research that we're going to
+be publishing from this, all the data
+will be open and available for the world
+to use.
+That's the way to do it.
+>> Hi there.
+>> Hi.
+>> We're at our next port of call and I
+have a challenge for you.
+>> Okay.
+>> Step one is tell me about your project.
+>> is a VR headset that we made with CRT
+screens. They came from these portable
+TVs, so there's one CRT for each eye.
+They're black and white and very blurry,
+but it will work with pretty much any PC
+compatible VR game.
+>> Okay. That's the coolest thing ever. I
+think you might know this already, but
+we recently released a line of cables
+called our True spec cables.
+>> Uh-huh.
+>> They're all about delivering the data
+rate that it advertises at the power
+that it advertises with very low voltage
+drop. Is there anything about your setup
+that you think could benefit from a high
+quality USB cable?
+>> We have these really long USB-C cables
+that are coming from the laptops and
+going to the headsets, but I found that
+the headsets, the CRTs in them, will
+work down to around 4 volts, and USB
+usually is around 5 volts, but with a
+long cable like that, the voltage can
+drop and end up being below 4 volts. And
+I found that was a problem with certain
+laptops combined with these cheap cables
+I'm using.
+>> So, here's the challenge. We're going to
+sub in my cable. If it doesn't work, I
+give you a grand.
+>> Sure.
+>> All right, let's try it. While I wait
+for a 5-m cable, can I try it?
+>> Yeah, so we have We have one headset
+that's playing Fruit Ninja, and one of
+them is playing Beat Saber.
+>> Okay, I think you know which one I'm
+going to take.
+>> Beat Saber.
+>> Of course. Dude!
+It's
+You get a little bit of that classic CRT
+blur. Like, obviously it's like
+flickering, and that's not desirable,
+but in terms of like the persistence and
+that CRT fuzziness, that blur, it's not
+sharp, so you don't get the same kind of
+really sharp aliasing. It actually looks
+better than I expected. Incredible
+project. Now comes the challenge. We've
+got our 5-m cable. Let's see if it can
+run it.
+>> To be clear,
+VR is not an application we necessarily
+recommend them for for daily use. They
+are a little bit on the heavier and
+thicker side for something like VR.
+However, for a troubleshooting
+situation,
+when you just want something known good,
+that is a scenario where we would
+recommend them no matter what. Moment of
+truth.
+>> It looks like it's working.
+>> All right, throw it on. I mean, if it's
+Unless it's working, it's not working,
+so Power's good, display's good.
+>> Yeah.
+>> All right, another success. Thank you
+for letting us check this out. What's
+the application, or is it just for fun?
+>> for fun.
+>> Just totally for fun.
+>> wanted to see if it would work.
+>> That is the coolest thing ever. Where
+can people follow your projects?
+>> It is on GitHub. If you go to
+github.com/allenbog.
+>> We'll have that link down below. Thank
+you so much for being such a good sport.
+This is awesome. And that's your cable
+now.
+>> I know who you are.
+>> Did you recognize me earlier when I was
+in the mask?
+>> I did not recognize you. I thought like,
+oh, that's weird. And then someone later
+made the connection for me.
+>> Got it. Okay. I heard that you're
+showing off 240 watt charging in some
+capacity.
+>> Oh, we are. Yes.
+>> I have a challenge for you. If my True
+Spec cable can't handle your 240 watt
+charging demo,
+>> Okay.
+>> I will invest another thousand US
+dollars.
+>> That looks like a very thin size. Is
+that a thousand?
+>> They're fifties.
+>> Okay. Okay. Okay.
+>> [laughter]
+>> Do you want to count it? You want to
+count it?
+>> Oh, okay. Yeah.
+>> This guy He knows I'm good for it. Go
+ahead. Go ahead. Count it.
+>> All right. 1 2 3 4 16 17 18. I only see
+19.
+>> Yeah. Yeah. Very funny. Very funny.
+>> Okay. That's a thousand dollars.
+>> Okay. We got the five meter This one
+only runs USB two speeds, but this is
+our longest charging cable that does 240
+watts.
+>> in. So our 16 is the one that can do 240
+watts.
+>> Yeah.
+>> We need to find a power outlet and we
+need to find a 240 watt power adapter.
+So we were one of the first ones to ship
+240 watts USB-C PD standard charging on
+a laptop. So we are going to use that.
+>> Okay. And then where will they see an
+indicator that we're getting 240 watts?
+>> my assumption was that because you were
+going to like do a like this as a review
+that you would bring the test equipment.
+>> [laughter]
+>> So what we're going to do is a trust me,
+bro.
+>> What?
+>> We're going to do a trust trust me, bro,
+on this. Whoa!
+It's charging.
+>> [laughter]
+>> Right? Look at that. That's what that
+says in the corner there. Trust trust
+me, bro.
+>> You have no way of VALIDATING THIS?
+>> OH, WAIT. I KNOW what we can do.
+>> Yeah?
+>> We can use Framework Tool to tell us
+what it negotiated over USB PD.
+>> His tool is called Framework Tool.
+>> Tool.
+>> And he forgot about it.
+>> Uh it it doesn't come with Windows,
+unfortunately, is the problem.
+But we're going to see if we've got
+Framework Tool. We have to draw enough
+power that the laptop negotiates up to
+240 W.
+>> Okay, you got any stress tests on here?
+>> Let's see. We can run We can try to run
+FurMark if this all is installed on it.
+It is not installed on it.
+Wait, what about that 16? The one that's
+got the keyboard or the 16 that's got
+the keyboard. We can try that. This
+review is getting really long.
+>> We'll throw some extras up at
+lmg.gg/floatplane
+if you guys want to see the full,
+incredibly, endearingly awkward
+encounter with Nirav. We've got a
+dedicated GPU in here now because our
+problem was that it wouldn't negotiate
+the higher voltage because the system
+didn't need more power and I assume it's
+more efficient in some way
+>> yeah.
+>> to run the lower voltage. So, we threw a
+dedicated graphics card in here, which
+by the way is taking like 2 minutes
+because Framework things, and we're
+going to see if we can get it to draw
+more power now and negotiate a higher
+voltage.
+>> We'll do both. We'll do a CPU burner so
+it burns some more power and we'll run
+the GPU. And now, moment of truth. It is
+still not drawing 240 W for some reason.
+Okay, so how do we crank it up to 240?
+All right, it is it is charging. Wait,
+it's charging slowly. Why is it charging
+slowly?
+>> Well, your battery's almost full.
+>> Oh yeah, you're right. It's uh almost
+full, so that's not going to give us as
+much power as you want. Let's have a
+look at what our CPU and GPU power draw
+is.
+>> Yeah. All right, so we're we're charging
+at 22. Package power 50 W on the CPU.
+And then, well, let's see. We can see
+the GPU 100 W.
+>> Okay, so we have a total of 170 W
+>> so far, yeah. And there's this rest of
+the system drawing something. I know
+what we can do.
+We can charge another laptop off of this
+laptop. All right, here. I got my phone.
+I got my phone.
+>> Yeah, we can charge your phone.
+>> Okay.
+>> This battery is almost full,
+unfortunately, so it's charging at like
+20-ish watts.
+>> But
+we're running a CPU burn test. We're
+running FurMark, each of which are
+consuming 50 and 100 watts respectively.
+That puts us at about 170 watts. We've
+got the screen cranked. We've got the
+backlight cranked. We're charging my
+phone. So, with all of that running,
+would you say it's pretty safe to say
+we're at at least 200 watts?
+>> Probably, yeah, about 200. I think
+that's a fair estimate to make.
+>> Well, then there's no way that it didn't
+negotiate the highest voltage there.
+>> Yes.
+>> Then I think we're going to call this a
+pass, even though it was a bit janky.
+>> Yes, I agree. I'm sorry not to have that
+$1,000,
+but I did get a consolation prize, which
+is a 5-m LTT cable.
+>> Thanks for having me. You're always such
+a good sport. Now for our final port of
+call, something I actually don't know
+what it is yet. Who wants to explain it
+to me?
+>> So, this is the Neo Racer. It's a
+product that
+us Neo Bytes Foundation Incorporated
+sells. It's a 1/12 scale autonomous car
+kit that goes up to 6 m/s. So, what you
+see here
+I know.
+I know. It's pretty good. It's pretty
+fast.
+>> I noticed you're trying to slip this
+under the radar with parents with that
+nice low number. What does that convert
+to for kilometers an hour?
+>> That's about 25 km an hour.
+>> Okay. So, it's not up there with like
+the the fastest like 6S, you know,
+Traxxas or whatever, but it's enough to
+take your ankle out, that's for sure.
+>> Oh, definitely. Trust me, I've I've
+gotten a couple of bruises from this
+thing. I
+>> [laughter]
+>> And really, the purpose of this car is
+to be a standardized model for students
+to and teachers to buy. Basically, to
+make autonomous systems education
+affordable and accessible.
+>> Okay, can we see it in action? Actually,
+first, can you tell me why you need a
+high-quality USB cable?
+>> So, Seeed Studios is uh manufacturer of
+the cables that we use and they're very
+highly respected in the technology
+community. So, we trust the quality
+assurance
+uh tests that they do.
+>> I'll tell you what, give me give me a
+shot.
+>> Oh, yeah? You want to You want to race
+it? Or you want to try You want to try
+the cable?
+>> Yeah, can you try mine?
+>> Can we hook it up?
+>> Here's the challenge. If my cable
+doesn't work for your application, our
+TrueSpec cable, I'll give you a thousand
+dollars right now.
+>> I'm down. I'm game. Let's do it.
+>> I will say this is a different model of
+a car we actually use for um a course
+over at MIT called the MIT Summer
+Institute. Um I've personally spent a
+lot of time going through a lot of
+different cables and a lot of different
+options uh to power our sensors because
+uh as you're probably aware, cables are
+very finicky.
+>> And they lie.
+>> And they lie.
+>> [laughter]
+>> There are too many Amazon cables I've uh
+I've tried in the past um in my career
+that I just have not worked. We have an
+Intel RealSense D435 camera here. This
+is a camera that can sense uh color,
+depth, and has an IMU inside of it. We
+tried power each uh system individually.
+Everything is powered off this uh
+universal back here, this battery
+battery elimination circuit. But what we
+found is that a lot of our peripherals
+go through this USB hub and especially
+this camera.
+>> You're limited by the total power.
+>> Exactly. Time to put in our cable.
+>> Awesome.
+>> Wait, do you want such a long one? We
+have so many different lengths. That's
+one of our sticks is we have like 0.4 m,
+0.3 m, 0.2 m.
+>> Oh, interesting.
+>> What do you want?
+>> Do you potentially have a 2-ft cable?
+Well, uh this would be perfect.
+>> 1.6 ft?
+>> 1.6 ft? Yeah.
+>> Okay.
+>> So, what we're probably going to do is
+um one of our very easy diagnostic
+tests, which is plugging the cable in,
+running our test notebook, and seeing if
+all the data comes through.
+>> Okay.
+>> We're going to wait a few moments for
+the robot to turn on. When the does turn
+on, our this LED strip will show a
+rainbow flashing lights.
+>> Yep. There it is.
+>> There it is.
+>> Nice.
+>> So, forward camera. We're going to see
+if we run this cell, we should see
+something come up from the other [music]
+side
+and that will tell us if uh your cable
+works.
+>> Okay.
+>> Here we go.
+>> I got this on the line right now.
+>> Look at that.
+>> HEY, LET'S GO.
+OH, THIS
+LOOK, ALMOST zero sync issues. Is that
+something that will happen a lot is
+you'll have sync issues with Oh, yes.
+Allen here like who I've worked with for
+the past 2 weeks can like basically tell
+you all about the different issues with
+these cameras. So, we've been having a
+lot of issues with the camera and its
+power draw. And one of the downsides of
+the camera's high power draw is that
+when it's in sync with everything else
+on the car, the camera's not going to
+push itself to output as many frames as
+possible. In the past, we specified on
+boot up that the camera would be running
+at 15 FPS, but when we actually checked
+it, it was at like four or five.
+The way we hacked it was that we would
+set it to 30 or 60. And then you'd get a
+fraction of that. Yeah, and then we'd
+get it to run at 15. Do you think one
+factor could be just running a shorter
+cable and having less loss there? Yes, I
+mean like we I I spend a lot of time
+again trying to figure out the shortest
+cable to use in the systems cuz you
+know, the longer the data travels, the
+longer the power travels, the more
+resistance you get. This has actually
+gone better than I expected. I came into
+this video thinking like with all the
+weird esoteric things around here that
+someone was going to have an application
+that was going to defeat our TrueSpec
+cable. Yeah. Not yet. The color gradient
+here shows you how far things are away
+from the robot. So, it starts from black
+and then red is the closer distance and
+then it goes up the color spectrum. So,
+then it goes orange and then green. Do I
+get to see it in action though? Yeah,
+absolutely. Let's when we finish testing
+this wire, we'll put it on the floor.
+We'll see it start driving and yeah. I
+can't wait.
+We are getting a locked 16.6 FPS.
+Awesome, that's amazing. Absolutely
+consistent.
+So, here you can like you can see it.
+That's amazing. That's very consistent.
+That is it. This is a way better outcome
+than I could have possibly hoped for.
+The other thing I was going to say is
+we've got this like almost zero latency
+over Wi-Fi. The computer is talking with
+the system over these antennas and so
+typically with a with a bad cable or bad
+camera like you'd see a lot of lag and
+here it's just instant. Like I put my
+hand in front, I see it on the camera,
+you know.
+>> Oh, that's not normal?
+>> No. Not for us.
+>> Well, why is the cable affecting the
+Wi-Fi? Can you talk me through the data
+route?
+>> The cable goes into the Raspberry Pi,
+then the Raspberry Pi has to like figure
+out what to do with the image and then
+toss it over the internet and then we
+see it on our computer.
+>> Oh, so if it's getting an inconsistent
+feed with bad pacing or any kind of
+delay, then that's going to be
+compounded by the fact that you're
+relying on wireless.
+>> Absolutely. That's why we're so
+impressed when we were like there's no
+lag. This phenomenon that happens with
+USB 3.0 ports that we've investigated a
+lot where it actually leaks like RF
+frequencies of a certain like, you know,
+frequency that jams like signals like
+our radio transmitter, our Wi-Fi, and
+our other things. So, it would be very
+interesting to test these and see if it
+exhibits the same kind of behavior.
+>> So, for our high-speed conductors, we're
+using coax
+>> Oh.
+>> rather than using twisted pair. And it's
+more expensive and it makes the cable
+thicker.
+>> Right.
+>> But for what we were trying to do, which
+was the no bull
+known good
+>> Yeah.
+>> the known good cable, the source single
+source of truth cable
+>> Yeah.
+>> we felt that that was a worthwhile
+trade-off.
+>> No, it's amazing. Like most cables don't
+have this kind of like shielding and so
+you get like bad signal, you get choppy
+frames, you get all the stuff that we
+were complaining about. So, no, this is
+great.
+>> You are like the best pitchman I could
+have possibly chosen in this whole place
+and I didn't even think about something
+like this where you're sitting here
+going, "Oh yeah, it's not up my
+Wi-Fi."
+>> Yeah.
+>> Yeah, didn't think of that.
+>> Yeah, so no, it's amazing. It's great
+for robotics.
+>> You know, these cars um have a voltage
+indicator, that's what the LED strip is,
+and our car is currently at a very low
+voltage. When those lights disappear,
+that means the entire system is dead.
+[music]
+Um in the past when we've just been
+running this with the camera on, uh
+we've seen our car brown out, we've seen
+our car drop out, and you know, bad
+things are happening, but look, we're
+running full frames,
+our car is alive, our car is being
+powered, and we can still drive.
+>> All right.
+>> That's incredible.
+>> Well, that worked out great. You know
+what else is incredible?
+This incredible segue to our sponsor.
+>> [laughter]
+>> Tello. Hey boss, lean in. No, a little
+bit closer. Let me let you in on a
+family secret. You're overpaying your
+phone bill, okay? Like 80, 90, 100
+bucks? That's ridiculous, boss. But
+Tello, they've got plans up to $25.
+There's no compromise on coverage,
+either, cuz Tello runs on America's
+largest 5G network. You come to me to
+have your sandwich made your way. So, go
+to Tello and get your mobile plan made
+your way. Need unlimited talk and data?
+Easy, 25 bucks. Not a big talker and
+just want some data? Totally fine. And I
+know you like all the fixings. That's
+why Tello's going to give you the works
+for free. Hotspotting, Wi-Fi calling,
+international calling, Roman SIM
+activation. All free, buddy. They ain't
+going to lock you into a contract.
+Wireless that doesn't drive you crazy?
+Let me Tello you about it. It's easy
+peasy bacon and egg cheesy. All you's
+got to do is go to tello.com and use our
+link in the description and start saving
+on your phone bill today.
+>> If you guys enjoyed this video, hey, go
+check out the links to some of the
+amazing projects. We're going to have
+them down below, and of course, go check
+out our link to lttstore.com where you
+can get your own True Spec cables.

@@ -1,0 +1,311 @@
+--- Video Title: Apple should have gone AMD ---
+--- Video ID: DX-F0B0hG1M ---
+--- Language: en ---
+the mac pro it's not a bad machine
+although choosing xeon w at this point
+in time was an unfortunate decision
+we'll revisit later
+ladies and gentlemen
+it's later
+so to help you understand which model of
+mac pro you should consider and whether
+you should consider one at all
+we got our hands on the 8 16 and 28 core
+xeon w's and laboriously tore down and
+rebuilt our mac pro with all of them to
+find out where the sweet spot is to make
+our testing more complete we also built
+benches with both a ryzen 9 3950x
+and a threadripper 3970x to see if any
+mac pro is the right choice for a
+high-end workstation or if apple made a
+big mistake going intel this time around
+just like you'd be making a mistake by
+missing this segue to our sponsor ridge
+mullet ridge wallet is the sleek way to
+keep wallet bulge down with its compact
+frame and rfid blocking inner plates
+check out their new patterns and use the
+offer code linus to save 10
+and get free worldwide shipping at the
+link below
+[Music]
+this
+is awful
+we'll begin with cinebench where oh dear
+it's really not much of a contest is it
+i mean sure compared to the imac pro's
+last gen xeon w performance is up but
+both our 8 core and even our upgraded 16
+core mac pro get creamed by our consumer
+ryzen bench that costs less than the
+base model mac pro
+unsurprisingly then the threadripper
+3970x for its part embarrasses the
+entire lineup virtually across the board
+and adding insult to injury even that
+bench is less expensive than a base
+model mac pro there are a few cases
+where apple wins though there's the
+firefox compile test where the 28 core
+mac pro picks up a convincing win of
+about 50 seconds over threadripper and
+then there's puget bench for after
+effects a compositing benchmark where
+the 28 core xeon w actually posts better
+overall numbers than threadripper though
+not by much and the ryzen 9 3950x is
+also in contention for top spot
+ouch now granted our ryzen 9 and
+threadripper benches are equipped with
+much more powerful titan rtx graphics
+cards but the thing is that card costs
+half of what the radeon pro vega 2 duo
+in our mac pro does
+apple's beef with nvidia is clearly
+hurting their competitiveness in tasks
+that call for gpu heavy lifting and it
+doesn't always work to just throw more
+smaller gpus at the problem in case you
+guys were wondering for games the boot
+camp drivers don't enable crossfire so
+performance even on windows is about on
+par with just a standard radeon 7.
+now there's one other potential market
+for apple that some of you commented on
+in our review that has absolutely no
+need of a gpu like that and that is the
+audio engineer market where more pci
+express slots is more better and yeah i
+can see that for sure especially with
+how many mac only audio packages are out
+there it kind of doesn't make sense but
+it's one of the many reasons why it's
+such a great option for audio and music
+production you could theoretically cut a
+vocal or a voiceover like i'm doing
+right now and it does not make a sound
+but the thing is that's clearly not who
+apple is targeting with this machine
+with the focus on their afterburner
+accelerator cards dual radeon pro mpx
+cards and massive system memory capacity
+and for that matter threadripper out
+does the mac pro in pci express as well
+with 88 gen 4 lanes compared to xeon w's
+64 lanes at gen 3 speeds there's just no
+way to sugarcoat it apple as far as we
+can tell should have gone with thread
+ripper or epic here i mean just look at
+what blur studio did with thread ripper
+on terminator dark fate where in an
+interview with post perspective founder
+tim miller says the difference for the
+artists is that instead of working here
+until 1am they're going home to put
+their children to bed something that
+normally would take five minutes was
+taking five seconds you're just not
+going to get that level of performance
+out of any of these zws and with this
+reality i can't see many of the
+apple holdouts holding out for much
+longer maybe apple simply wasn't aware
+of what amd had in the pipeline or maybe
+they just didn't want to optimize their
+software for amd's unconventional
+chiplet cpu architecture but whatever
+the reason apple's in a position now
+where not only their price but even
+their performance isn't industry-leading
+on this machine but let's say you're a
+mac-based vfx outfit and you're overdue
+to upgrade some machines hey as you
+probably are
+if you're stuck in the mac ecosystem
+what trim level do you go for there may
+not be a single definitively right
+answer here but there are definitely a
+lot of wrong ones so let's walk through
+it we know that apple's base model mac
+pro costs 6 000 us dollars and for that
+you're getting a laughable 32 gigs of
+ram and 8 of intel's cascade lake cpu
+cores
+it's worth noting that this ram
+configuration is sub-optimal not only
+for how little you get in a machine
+costing this much but also because it's
+only four sticks meaning that you're not
+fully taking advantage of the six
+channel memory controller on your xeon
+processor so regardless of any of your
+other choices you want at least 48 gigs
+of ram or you're going to be leaving
+performance on the table that's a 300
+upgrade if you get it from apple putting
+us at 6 300 us dollars
+but we actually still recommend sticking
+with the base model as far as memory
+goes and installing your own third-party
+memory it's shockingly fast and easy and
+i couldn't believe how much cheaper it
+was it's important to note that just
+like on a pc additional memory will not
+improve your system performance unless
+you regularly run out of memory so guys
+if your workload doesn't demand more
+system performance will be just about
+the same going from 48 gigs all the way
+to one and a half terabytes bumping the
+cpu up to a 16 core xeon w 3245 means
+that you're out another 2 000 from apple
+and it is worth noting that because this
+is not an m series cpu you're going to
+be limited to 768 gigs of ram only the
+24 and 28 core models are capable of
+handling the full memory loadout that is
+so much memory though that unless you're
+doing 8k raw compositing you probably
+won't need it anytime soon
+speaking of the 28 core that's a 7 000
+upgrade from stock and as some of you
+rightly pointed out as an m series xeon
+these do command that price from intel
+not the four thousand dollar price apple
+actually are not the ones who marked
+this one up and that m distinction is
+important for two reasons one if you're
+upgrading for yourself you need to make
+sure it's an m series cpu that you
+purchase in order to get that extra
+memory capacity and two this is cool if
+you don't need one and a half terabytes
+of ram you can actually get away with
+the standard xeon w3275
+for a lot less we tried it and it works
+fine even though apple doesn't offer
+that option themselves as for the gpu
+there's really only two choices that
+make any sense right now compared to the
+single gpu radeon pro vega 2 card the
+duo gives you a better upgrade path in
+the future so we would go that route if
+you need the performance today if you
+don't need the performance today you can
+get the stock radeon pro 580x and then
+replace or augment it with an
+off-the-shelf radeon 7 or even rx 5700
+xt while you wait for the radeon pro
+w5700x to come out that mpx module while
+it's not yet available is navi based
+which should mean a significant
+performance uplift over the current
+factory options and support for a
+display stream compression while still
+providing you with additional gpu
+provided thunderbolt 3 ports now only
+you know how much ssd storage you need
+and only you know whether or not the
+afterburner card's sole function of
+decoding up to 8k prores raw makes any
+sense for your workflow but what i can
+tell you is that you're a sucker if you
+buy the wheels okay yes the feet are
+kind of hard to get off but you can
+remove them on your own which means you
+can install your own wheels if you
+really want to and probably for a lower
+cost in time and raw cash than the
+wheels cost at four hundred dollars
+besides it's not like the feed are
+unusable so we'd recommend saving that
+money and celebrating all the i o on
+this thing with a t-shirt lttstore.com
+any other upgrades like internal drive
+bays or raid controllers have to come
+after sale so we won't get too much into
+those other than to say that they are
+available and we've got a video showing
+how to install them and besides for
+expanded storage i would really
+recommend a nas in this day and age
+anyway
+remember guys you've got dual 10 gig
+nicks in here so even if you don't have
+a 10 gig switch a 10 gig equipped nas
+can be directly attached without forcing
+you onto wireless connectivity if you
+really need the speed so with all that
+in mind here are a few sample configs
+that might make for a good jumping off
+point if you're in a situation where
+buying a mac pro makes sense for you
+follow these guidelines with your use
+case in mind and you'll be okay it's not
+quite all there is to know though so get
+subscribed so you don't miss our video
+on the rack mount version of the mac pro
+for today the final question though is
+this
+should anyone who doesn't have to buy a
+mac pro
+buy a mac pro
+based on what we've seen oh hell no the
+thing is you're not the target market
+anymore and frankly no matter how
+elegant and innovative the machine is
+and it is
+after seeing these numbers
+i just can't be convinced
+so close apple
+if only you'd chosen a different
+platform that performs better and
+doesn't cost so much and if you're
+choosing a different platform maybe try
+out our sponsor privacy.com anytime we
+buy something online we give access to
+our personal information to merchants
+and their data partners and this happens
+without our clear consent it's important
+to ensure that your online presence is
+safe and secure and with privacy.com
+you've got a free tool that makes it
+easier to manage your financial life
+online keeping your most important
+information secure by generating virtual
+numbers privacy masks your real banking
+information so you never have to worry
+about giving it out to people you don't
+know online you can create up to 12
+cards a month on their free personal
+plan and privacy has two paid versions
+pro and teams pro is 10 bucks a month
+and gives you access to everything
+included in the free plan plus one
+percent cash back on all purchases it
+also gives you up to 36 cards a month
+and more security and privacy features
+and the team's plan is more for small
+businesses or if you're in charge of
+well a team it's 25 bucks a month and
+gives you everything in the pro plan
+plus dedicated account manager access to
+60 cards a month and transaction limits
+that are tailored to your business needs
+privacy.com is pci dss compliant uses
+military grade encryption to secure your
+information and offers two-factor
+authentication and because they make
+money from merchants there's no cost to
+you on the free plan so sign up today
+and you'll even get five bucks for free
+at privacy.com forward slash linus
+that's privacy.com forward slash linus
+thanks for watching guys if you're
+looking for another video to watch maybe
+go check out our review of the pro
+display xdr an apple product that unlike
+the mac pro so far doesn't have much in
+the way of clear competition i'll see
+you over there

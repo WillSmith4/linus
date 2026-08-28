@@ -1,0 +1,302 @@
+--- Video Title: Legends Never Die ---
+--- Video ID: ea3EvwkW_28 ---
+--- Language: en ---
+Discussing the greatest GPU of all time
+is a lot like discussing the goats in
+women's tennis. In both cases, the older
+sister asserted a level of dominance
+that could only be surpassed by the
+younger. Both of them burst onto the
+scene completely obliterating anything
+else that came before them, and both
+maintained their competitiveness well
+beyond traditional best before dates.
+But,
+the sun does set eventually, and in both
+cases, the glory days are a pretty long
+time ago. And in the cases of the 1080
+and the 1080 Ti,
+we're talking 10 years to be exact. Are
+they still worthy of their PCIe throne
+then in your gaming rig? Surprisingly,
+maybe.
+Sure, both are a little slow by today's
+standards and don't get the latest
+drivers anymore, and the most modern
+games that demand cutting-edge hardware
+features may even refuse to launch at
+them. But, come on, I can literally
+count those games on my fingers, and
+most of the tens of thousands of games
+on Steam will simply fire up on these
+bad boys without any complaint. How did
+this happen? Well, part of it was skill,
+and Nvidia was riding a huge wave of
+gaming success in the lead-up to their
+Pascal architecture, but [music] part of
+it was also luck. The 1080 series
+delivered on that forward-looking
+feature set and cutting-edge performance
+4 years before the PS5 would arrive
+powered by a newer AMD GPU that was
+faster, but not that much faster. And
+[music]
+that part's really important because
+developers would end up targeting that
+hardware for upscaled 4K gaming for the
+following 7 years. Also, during that
+time, games as a service would go from
+niche to normal, and with gamers playing
+the same games forever, there was less
+incentive than ever to upgrade their
+hardware. And on top of that, hybrid
+handheld consoles like the Switch family
+and more recently handheld PCs would
+result in multiple generations of
+high-quality games designed for modest
+hardware. [music] And the trendiness of
+retro pixel art graphics didn't hurt the
+1080 family's longevity, either. It
+really was a perfect storm for these
+things. But,
+all good things must come to an end,
+>> [music]
+>> even the GTX 1080 and 1080 Ti. The only
+questions are,
+how long do they have left? And when
+will I now finally do the segue to our
+sponsor? Ugreen, their Nexode Pro 160 W
+is a compact charger with a retractable
+USB-C cable that powers up to four
+devices at once. Save 20% off one today
+by using our link in the video
+description.
+Since a GPU is one of the easiest DIY
+upgrades, we're going to assume that
+most of these folks running a 1080 or a
+Ti these days probably haven't changed
+their other core components, either. So,
+we started with some baseline testing to
+see just how viable a period-accurate
+machine from 10 years ago still is
+today.
+And as it turns out, pretty viable,
+especially if you went Intel. You're
+looking at nearly 60 FPS on average on
+the 1080 Ti and nearly 45 on the 1080,
+with both of them staying above 30 FPS
+even for the most demanding moments. We
+didn't even have to turn the settings
+way down, guys. I'm talking 1080p ultra
+with no fake resolution and no fake
+frames. Not that these cards support any
+of those features, anyway. There are
+exceptions, of course. The 1080
+struggles in Forza Horizon 6 and Last of
+Us Part 1. And Blackmyth Wukong brings
+both of our cards to their knees. But,
+even in those cases, by turning the
+in-game details down, we could
+absolutely achieve a playable
+experience.
+And all of this is on CPUs that are also
+almost 10 years old. What if we paired
+these with something more modern? Will
+they get a fresh lease on life?
+No.
+No, they won't. It turns out that, no
+matter how much 3D V-cache and DDR5
+memory you throw at the problem, the
+1080 family is going to be your
+bottleneck when you're running modern,
+demanding games,
+even at 1080p.
+And sometimes, that bottleneck will go
+all the way to
+0 FPS.
+I mentioned before that I could count
+the number of games that require ray
+tracing on my digits, but
+they do exist, and if you wanted to
+play, say, Indiana Jones and the Great
+Circle or Doom the Dark Ages, you're
+going to be greeted by a message like
+this. But, with that said, not that many
+people are even playing those games
+compared to popular live service titles.
+Rocket League alone eclipses all of the
+games that require ray tracing on Steam
+charts. And we're talking how many
+concurrents there are on Steam charts.
+That's a game that hasn't been available
+on Steam since Epic made it exclusive to
+their store 6 years ago. And never mind
+the kinds of numbers that something like
+Minecraft is doing. And these games,
+Rocket League, Minecraft, games like
+Fortnite, they all still run very well
+on the 1080 family. All of which raises
+the question, why did anyone even bother
+to upgrade these cards then?
+Well, not everyone did. Over the next
+few generations, Nvidia shifted their
+price bands so much that shoppers who
+picked up a 1080 for $500 later on in
+its life cycle found themselves shopping
+for a 70 class or even a 60 class card
+for that same budget later on down the
+line. And that also assumes that they
+were even able to get anything at MSRP.
+Given how the 20 series went down as a
+skip generation, it wasn't until the 30
+series landed that many 1080 buyers were
+even looking at upgrades, meaning that
+if they didn't pull the trigger right at
+launch, they likely got caught in the
+second great crypto winter. But,
+eventually, even lower weight class
+fighters would bring enough performance
+and features to make our 1080s look a
+little tired. Uh quick disclaimer, by
+the way, while we normally retest every
+GPU for our performance charts, in this
+case, the differences are so large and
+so obvious that we felt comfortable
+using older data as long as it was
+tested on the same platform. So, I'll
+have the companion lttlabs.com article
+linked down below for more details on
+our methodology. In a nutshell, though,
+even though on paper, the CUDA core
+counts, the memory size, and even the
+memory bandwidth of these cards looks
+competitive with more modern hardware,
+it turns out a lot of development took
+place in that time to make those newer
+CUDA cores both more effective and more
+efficient. And I haven't even gotten
+into tensor cores yet. What made the RTX
+20 series RTX rather than GTX was the
+ray tracing hardware.
+But what has increasingly given those
+cards their longevity is actually the
+tensor cores.
+Tensor cores are dedicated matrix
+multiply hardware that are designed to
+dramatically accelerate machine learning
+tasks. And the most useful application
+of these cores for gamers, uh outside of
+like cool little extras like background
+audio suppression, has got to be DLSS
+upscaling. Now, at the beginning, DLSS
+kind of sucked. But nowadays, it ranges
+from actually pretty usable on older
+hardware to downright amazing on the
+newest GPUs. I mean, you could credibly
+say that by turning on DLSS 4.5 on
+something like a 5050,
+it is way faster than a 1080 Ti without
+giving up too much in the way of image
+quality.
+And while old GPUs can sometimes find a
+second life outside of a primary gaming
+rig,
+unfortunately, the 1080 family didn't
+get as lucky there, either.
+As a dedicated media encoder, either for
+game streaming or for streaming media
+from a NAS, it's outdated encoding
+engine and its high power consumption
+make it a pretty tough sell. As for
+crypto mining, that's mostly a dead meme
+at this point. And even for AI,
+>> [music]
+>> Nvidia made some decisions at the time
+that limit their consumer Pascal GPUs
+effectiveness here, mostly by
+hamstringing their FP16 performance.
+They are still usable for highly
+quantized models that rely on 8-bit
+integer math, and the 1080 Ti actually
+kind of hangs for the 3060 for token
+generation, but it lags way behind for
+prompt processing, meaning that
+basically every possible AI workload, a
+3060 is going to be a way better choice,
+thanks both to its more modern CUDA
+cores and its second generation Tensor
+cores. But I mean, hey, if LeBron can
+accept a more limited role to make room
+for the new generation, then so can the
+1080 family, right? And the good news is
+these are still usable for light
+moderate gaming at 1080p.
+The only bad news is that everyone else
+seems to know that, too. 1080 cards are
+still being listed for over $200 on
+marketplaces like eBay. Guys, don't buy
+those ones. While I am a strong advocate
+for the wisdom of sniping second-hand
+deals,
+this hardware is getting old enough that
+even if it offers up acceptable
+performance for your needs, there's a
+serious risk of failure. And even
+something as small as a bad fan bearing
+can retire your card for good since
+these are all well beyond their warranty
+coverage, meaning that a new cooler plus
+shipping would probably cost more than
+replacing the card itself. Be like this
+buyer who held out for a 1080 Ti for
+under 150 bucks. And my local Facebook
+marketplace has more realistic sellers,
+too, with 1080 non-TIs for under $75.
+At that price, knowing that I can still
+get the most out of it in modern games
+with an older DDR4 platform, I think
+there's life in this old dog yet. And I
+don't think that's going to change until
+the next generation consoles land and we
+start seeing games that are optimized
+for that much newer hardware, at which
+point um
+>> [clears throat]
+>> it might be time to Old Yeller these old
+dogs. Now, it's time to Old Yeller this
+segue to our sponsor.
+UGREEN. If you love your charging
+cables, you need to trust them. Let them
+leave the nest. Fly. And if they love
+you, they'll always come back. Just like
+the Nexode Pro 160-W charger from
+UGREEN. Its retractable USB-C cable will
+always come back home. The charger
+offers 140-W output through just one
+cable, which is enough to get your
+MacBook above 50% in about 30 minutes.
+Or, if you're charging two to four
+devices at once, you're going to get the
+full 160-W total output. The retractable
+cable is over 2 ft in length. And the
+on-screen display of the Nexode Pro
+shows you per-port power, current,
+voltage, temperature, and more. You can
+even adjust the settings via Bluetooth
+or Wi-Fi. UGREEN also has a Nexode Pro
+300-W desktop charger if you need a
+little bit more for when you're not on
+the go. So, head on down to our link and
+grab yours today. And because, you know
+what? I love you. I know you'll come
+back.
+Fly free. If you guys enjoyed this
+video, why not check out our first look
+at DLSS 4.5? It really did impress me,
+and it really is the strongest argument
+I've seen yet for a more modern card
+versus uh
+one of the goats.
+Uh uh uh Oh. Sorry. Sorry. I'll put you
+down.
+Sorry, goat.

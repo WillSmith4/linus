@@ -1,0 +1,442 @@
+--- Video Title: Backing Up Your Life is THIS Easy ---
+--- Video ID: mpxBmxj5mP0 ---
+--- Language: en ---
+Once you get to a certain point with
+these all-in-one NAS units, you're
+basically buying a full-fledged, super
+compact computer, except that everything
+you don't need for storing data has been
+removed, and it comes with software
+that's optimized for storage. So, this
+one right here is basically that. This
+is the DS918 Plus. It's got a quad-core
+Celeron processor, 4 gigs of RAM, four
+hard drive bays in the front, and
+actually dual M.2 got two slots which
+you can install SSDs in if you want to
+use them as a cache. Physically, man,
+there's not much to it. It's a NAS. So,
+you've got dual 1 gig LAN ports, an e
+SATA interface if you wanted to add
+additional drives off the back of the
+device, and you've got a USB 3 port for
+the same purpose. Finally, there's DC
+power in, and a couple of 92mm cooling
+fans. Drives are mounted toollessly, and
+we're going to be loading this thing up
+with four Iron Wolf Naz 14 TBTE drives.
+So, that's going to give us a total of
+56 tab of raw storage. And how much
+we're left with is going to depend on
+what level of data redundancy we
+configure our software with. So, that's
+it. All our drives are installed. Hi.
+So, now all we got to do is power it up.
+And this thing is surprisingly
+functional. Uh, it's got everything from
+personal cloud backup features to the
+ability to use their office suite to
+edit and share documents. They've got a
+mobile app that allows you to again
+share files. You can set a password. You
+can set a time restriction. It acts as a
+fully functioning home media server. So,
+you can handle up to two 4K H.264 H.265
+streams off of this device at once. It's
+really amazing how far entry level, you
+know, Celeron hardware has come in the
+last 5 10 years. And of course, you can
+use it to protect your data. So the 321
+principle of data protection stipulates
+that you should have at least three
+copies of your data on at least two
+different storage mediums and one of
+them should be offsite. So the big
+feature we're looking at today is
+Synologyy's super easy off-site backup.
+And you can do this in the cloud. But
+the problem with the cloud is that
+depending on what you're trying to store
+and just how much freaking data it is,
+that can get really really expensive in
+monthly subscription fees. I mean, part
+of the point of owning your own data is
+that you don't have to pay a
+subscription fee in order to store it or
+access it. So, this not only keeps your
+data safe and only in your hands instead
+of giving it to uh large cloud storage
+providers, it also means that you can do
+it on the cheap. All you need
+is a Synology NAS
+and a friend who also has a Synology
+Naz.
+Excuse me, sir. I need that. So, I've
+gone ahead and plugged in both of my
+Ethernet jacks. That gives me failover
+in the event that, you know, a port on
+my Switch dies or something like that.
+And now I'm going to go ahead and fire
+this puppy up. Oh, I missed this before,
+but there's another USB 3 port for
+expansion on the front there. So, the
+first thing we're going to do is install
+the Synology Assistant. This is going to
+help us find our Synology NAS on the
+network. So, you can see it shows up
+twice. That's because we plugged in both
+of our ports. So, we're going to go
+ahead and connect to this one. I have
+read and agree. Set up. Install the
+latest disk station manager. So, this is
+basically their operating system. It's
+wiping my drives right now, but that's
+okay because these are brand new. 10
+minutes later, we're setting up our
+administrator account and a quick
+connect web account with Synology. Quick
+Connect allows us to connect to external
+devices without setting up port
+forwarding, which I mean, obviously, I
+can do that, but for some people might
+be complicated. So, we can actually test
+this real quick on my phone by popping
+off my Wi-Fi.
+[Music]
+Hey,
+now that we're fired up, we're going to
+head into our storage manager here and
+we're going to create a storage pool and
+a volume. H, we're going to go for
+better performance and we're going to go
+with the recommendation, which is RAID
+5. That gives us three drives worth of
+space and we can lose up to one entire
+drive without losing any of our data.
+Man, it's crazy to think you can have
+just about 40 terabytes of usable space
+in that. How much is that going to cost
+you in uh Dropbox subscriptions? All
+right, let's create a volume.
+So, our safe volume is created. We got
+36 terb of storage space. But if we
+navigate to our Linusology Naz, there's
+nothing in there and there's no way to
+create a folder. That's cuz we need to
+actually create our shares from within
+the Synology software. So, we're going
+to go to our control panel here, shared
+folder, and create. Why don't we call
+this super safe? We can make this uh an
+encrypted folder.
+Encryption is good. Sure is.
+all defaults. There's no way to rescue
+this encrypted data. Yeah, that's right.
+One way to rescue it, though, would be
+to save this key file somewhere safe,
+like on a USB drive that you put in a
+security lock box somewhere. Now, we've
+got our super safe share, and all we've
+got to do is find some data to put in it
+that we need to keep super safe. How
+about some dank memes?
+And there it goes. Everything is working
+as intended. These are now backed up on
+the network. Of course, not everyone
+wants to manually select the files they
+want to back up. So, we're going to open
+up the package center here, and we're
+going to look for the Synology Drive
+server.
+We're going to install this puppy. We're
+also going to need the Synology Drive
+client on any computers that we want to
+back up. So, I'm go ahead and install
+that. We verify that Synology Drive is
+installed on the server by going to
+installed. We open it up. Just head over
+to team folder. We're going to use our
+encrypted drive here and enable this
+guy. So, we're going to enable version
+control up to 32 versions.
+Yes, our user account does have the
+appropriate permissions. Now, we go back
+to the desktop software, key in all of
+our credentials, and theoretically, it
+should connect. Yeah, we'll use quick
+connect. Hey, look at that. Now, all we
+got to do is pick what our most
+importantest
+essential data is. you make sure we, you
+know, save all those pictures and uh,
+you know, save games. As for our
+destination, team folder, super safe
+minus XPS. Now, you could just back up
+everything, but there's a lot of stuff
+on a Windows PC that is not exactly
+essential. Continuous backup. Yeah,
+sure. Let me do that. Woo. So, the
+client's running, which means if we pop
+into Linusology, go to Linus XPS
+and drill down to our pictures folder.
+Let's give this a second and it should
+populate. All right, let's give that
+yield refresh. And boom, there it all
+is. My dank memes no longer need to be
+manually backed up. Of course,
+everyone who knows backup knows that
+what I have done here is not quite
+enough. In the event of a house fire,
+for example, both my laptop and my
+Synology NAS, which as you can see is
+located in my house, would be burned to
+a crisp. So, I want one copy of my data
+offsite. Fortunately, I have friends,
+or at least people that I pay to help me
+with things. So, I'm going to give Jake
+a call and we're going to show you guys
+how to take our backup that we've done
+here and replicate it to a buddy, but
+without that person having access to
+your dank memes thanks to the magic of
+encryption. Hey, Jake.
+Say what now? Andy,
+while those guys are fooling around, we
+can have a look at the package center.
+There's a lot of stuff in here. You can
+set up a mail server. You can set up a
+Plex server, for example, so that you
+can stream media to yourself anywhere
+throughout the house or anywhere around
+the world, whether it's to your phone or
+your laptop or whatever the case may be.
+You can use it to run a surveillance
+system in your house. You can set it up
+to back up selectively to a cloud
+service provider like a Dropbox or
+Google or whatever the case may be. So
+that way, you're not paying the entire
+bill of like, you know, all of your, you
+know, media backups and stuff like that
+if they're things that can be easily
+replaced.
+You just about ready over there?
+Yeah, I'm ready to go.
+Okay,
+what do I do on my side?
+So, you want to download
+Hyper Backup.
+Hyper Backup. Wow. Regular backup isn't
+enough.
+And then on my side, I'm going to
+download Hyper Backup Vault. Um, and I'm
+basically creating a vault for you to
+hyperback too. You know,
+sweet. So the use case we're showing
+here is let's say Jake and I are
+techsavvy friends or at least people
+that I pay and we want to kind of help
+each other out. All we've got to do is
+buy an extra drive or two for each
+other, put them in each other's NAS and
+then we can act as backup targets for
+each other so we both have safe off-site
+backups without resorting to paying a
+cloud storage fee on a monthly basis.
+Okay, I've got hyper backup. Okay, so
+because we're not using Synology's quick
+connect system, we're actually going to
+have to port forward a TCP port. Now,
+for some people, this might sound a
+little scary, but because the Synology
+NAS already have UPN, we can pretty much
+do this automatically for most types of
+routers.
+The advantage of not doing it with quick
+connect is that the person on the other
+end won't have access to my data.
+Yeah.
+So, chances are if you're at a
+residential address, you might have an
+IP address that is dynamic or changing.
+So maybe every week or every month your
+IP address will actually cycle to
+something new. Now for Lionus connecting
+to me remotely, this is not good because
+every month or week or whatever, he's
+going to have to change my IP address in
+his settings to be able to access the
+files again. So instead, we're actually
+going to set up called something called
+dynamic DNS. Now, Synology includes this
+by default in their system, and they
+even have their own service for it. So,
+we can just go in the software, set our
+host name. Let's say jakeen nastest.me
+and we just click okay. At some point
+here, we should actually get our own
+domain name that's tied to my external
+IP address. So, when Lionus goes to put
+it in on his end, he can just put that
+domain name in and then never have to
+worry about it again. Okay. So, now that
+it's set up, if we just want to go in
+and double check, you can actually go
+back into the wizard and just click test
+connection and it should say status
+normal if it all worked. And it looks
+like it did. So now we can move on to
+actually port forwarding. We're going to
+head over to the router configuration
+tab and click setup router. Now this is
+going to check your internal gateway to
+see if it can actually do the UPN port
+forward. There's an error, but I think
+it worked last time anyway, so we should
+be good to go. Okay, we can see that
+it's found a UPN compatible router,
+which is awesome. It's a Ubiquiti
+something or other. We click apply. Now
+we have the router set up. So now I can
+go in and actually create our port
+forwarding rule. For all of Synology's
+built-in applications, they actually
+have the ports already defined. So we
+can just go in here and say we want to
+do hyper backup vault. It's going to say
+our local port is 6281, which is
+perfect. Click apply and then just click
+save. It's going to do some stuff in the
+background with your router and
+theoretically when it's done, we should
+be able to access this application
+remotely. Hey, connection. Okay, cool.
+So it looks like it worked. Now you can
+do stuff on your side there, Linus.
+Yay. Okay.
+So, I'm going to backup destination
+remote NAS device.
+Yeah.
+And then instead of entering the server
+IP, I'm going to enter the server name.
+So, Jake, do you want to hit me with
+that? Uh,
+okay. My host name is Jakenas
+test.me.
+Now that I've entered that, I'm actually
+going to allow Jake to remote into my
+machine. This is, as far as we can tell,
+the simplest way for him to validate the
+credentials for his Naz without ever
+actually sharing them with me.
+Type in my super secret username
+and then theoretically once I enter the
+password, we should be able to see my
+shared folders. There we go. So Jake
+share is where I'm going to back up all
+of Linus' top secret data. Just hit
+next. And the rest of it's up to you.
+Okay. So now what I do here is I take my
+super You know what? I'm going to take
+my whole super safe folder. Boom. Now
+I've got the ability to back up my
+applications. Uh, obviously I could
+download HyperBackup again from the
+Sonology Store, but what I don't
+necessarily want to deal with again is
+configuring all my settings. So, I'm
+going to go ahead and get both
+HyperBackup and Drive Server. I'm going
+to back those up as well. I'm going to
+enable client side encryption. And I'm
+going to go ahead and enter a password.
+Encryption is good.
+Oh, you just gave me your password. What
+the heck?
+So, normally I would not do that.
+Did you leave some memes in there for me
+this time?
+Oh, there we I got it on my side.
+Mine says waiting backing up. Here it
+goes.
+Okay.
+Yeah, I see the running task here. It
+says waiting to back up. So far, you
+have a total of 60 kilobytes on my
+system. You're welcome.
+So, on my side, it shows up actually as
+like a folder. And then if I go to open
+the folder, it has a password
+encryption. So, I think you can say if
+you do a backup every night, it'll have
+them all within there. So, that's pretty
+cool.
+So, you can see I'm uploading at around
+12 megabytes a second. Not bad. That's
+what I'm receiving. That's pretty good.
+Yeah, that's like very usable. Like,
+obviously, I'm not going to be backing
+up, you know, my entire library of
+Blu-rays to Jake's house or anything
+like that. That's kind of silly. The
+idea is that I've already got a copy of
+that. If I really wanted my Blu-rays to
+be safe, I'd drive to his house and
+leave them there. Um, so now, Jake, when
+it comes time for me to go ahead and
+restore that data, do you want to go
+ahead and enter that password and see if
+it works?
+Boom. processing. Sweet. I see all your
+data. Oh, and so it shows me two
+versions. So that's cool cuz you backed
+up twice, right?
+Uh, yes.
+Oh, that actually brings us to something
+pretty cool. Um, Synology's backup
+software actually makes use of something
+called dduplication. So when you're
+backing up over data that has already
+been backed up, say you've added a few
+photos and it runs its weekly backup,
+it's not going to transfer all of those,
+let's say, 10 GB again. So, if you only
+added 5 megabytes of photos, all it's
+going to do is add the new photos and
+leave the rest of the data intact. So,
+you don't actually have to worry about
+screwing up your bandwidth cap every
+month. So, that's basically it. In less
+than an hour, I was able to configure
+backing up my system on a regular basis
+to my Synology Naz and backing my
+Synology Naz up to a friend's Synology
+Naz, or at least people that I pay
+without him or her having any access to
+my files, but me being able to sleep
+better at night knowing that everything
+is safe somewhere offsite. So, massive
+shout out to Synology for sponsoring
+this video. Their hardware NAS solutions
+are available in a broad variety of
+configurations and their software really
+does make it that easy even if you're
+not super techsavvy to get powerful
+functionality that otherwise you'd have
+to familiarize yourself with some
+command line wizardry in order to do
+I mean is that fair to say?
+Yeah, I think so. I mean if you were
+doing this on Unrade you'd be setting up
+arync and cron tabs and
+so go check them out at the link in the
+video description guys. uh giveaway,
+remember?
+Oh, that's right. We've got a giveaway.
+We're actually giving away a Synology
+Naz and a couple of I think it was 14 TB
+drives. Is that right, Jake?
+Yeah, we're giving away a double bay na
+or dual bay Naz with two 14 TB Iron Wolf
+drives. Woo. So, go check that out at
+the link in the video description as

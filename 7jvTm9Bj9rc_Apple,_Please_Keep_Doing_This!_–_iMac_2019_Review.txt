@@ -1,0 +1,283 @@
+--- Video Title: Apple, Please Keep Doing This! – iMac 2019 Review ---
+--- Video ID: 7jvTm9Bj9rc ---
+--- Language: en ---
+i'm gonna be upfront with you guys when
+i saw that apple had updated the imac i
+didn't really think about it twice i
+mean it's just a refresh and they didn't
+make a bunch of noise about it
+but then
+i saw that it came with up to a core i9
+8-core processor
+at that point i had all kinds of
+questions like
+how the heck are they going to cool one
+of these in a standard imac
+does this make the imac pro basically
+pointless and how quickly can we get one
+well let's answer that last one first it
+takes about a week
+as for the rest of it stay tuned because
+we are about to find out
+the hot docs uses the ergodox design
+which keeps you comfortable typing away
+for long periods of time and features
+qmk firmware and hot swappable
+keyswitches check it out at the link
+below
+[Music]
+within its iconic trapezoidal box and
+sandwiched between three pieces of
+protective styrofoam we find the beast
+with its glossy 27-inch 5k retina
+display front and center i've got a
+praise apple for their multiple layers
+of protection to ensure that your imac
+reaches your desk without any scratches
+or scuffs but i do think that there's
+room to improve on the amount of
+non-recyclable material that they use
+for packing the same can also be said
+for the i o
+it's mostly great actually we've got two
+thunderbolt 3 ports and more than enough
+type a super speed usbs for the average
+desktop especially when you consider
+that wi-fi is integrated and the magic
+keyboard and magic mouse need to be
+charged so infrequently that they can
+share a cable but dang it apple if we're
+gonna shower you with praise for
+including 10 gig ethernet on the imac
+pro and the mac mini then you've got to
+expect the opposite when you don't do it
+it's not even an option here which is a
+real shame because you're stuck either
+accepting 2005 level network speeds or
+shelling out several hundred dollars for
+a thunderbolt to 10 gig ethernet adapter
+as for the rest of the design apple has
+taken the if it ain't broke don't fix it
+approach remaining fundamentally
+unchanged since 2009. in fairness it
+somehow still looks pretty sexy but the
+bezels and especially the chin bar are
+just
+massive for a modern machine and we feel
+like even
+timeless designs do need to be refreshed
+once in a while
+that said the 2019 imac does have one
+welcome remnant of that bygone era
+user expansion
+apple's still rocking it with four
+easily accessible ddr4 sodium slots
+which means unlike anthony when he
+purchased this machine for review you
+can skip the apple tax and install your
+own memory to not only save yourself a
+little cash but to push your system ramp
+capacity to a staggering 128 gigs that's
+double what apple has available on their
+store for about the same price
+so apple
+i don't want to beg it's not dignified
+but i will
+whatever the next imac looks like
+please don't take this away from us
+between this imac and the mac mini
+you've shown us that there are still
+some people there who care
+it's not too late to change
+enough about the future though let's
+take a look at the machine we have today
+so we kitted ours with the top end core
+i9 9900k
+f
+and that f means that it omits the intel
+hd graphics that typically come along
+for the ride in consumer chips in favor
+of slightly improved thermals
+unfortunately while our unit also has
+dedicated graphics we opted for the
+radeon pro rx 580x figuring that if we
+needed a lot more horsepower we could
+get more with our radeon 7 in an
+external enclosure
+no on-board gpu means that intel's quick
+sync video encoding is out of the
+question here it's a good thing that
+apple is big on opencl
+so on to our performance analysis then
+we're going to focus mainly on the
+imac's cpu performance with emphasis on
+how well apple managed to cool our
+beastly eight core hyper threaded cpu
+if they managed it at all
+and
+actually
+it keeps our core i9 going over even
+long workloads with core temperatures
+hovering around the low to mid 90 degree
+mark
+now to be clear that's higher than what
+i'd be comfortable with and that's
+especially true once there's some dust
+in the cooler a couple of years later
+but it's actually better than i expected
+and if like us you have concerns about
+the long-term health of any machine
+that's running hot enough to cook
+instant noodles you can use a piece of
+free software called max fan control to
+bump up your fan speed so then at full
+our temperatures looked a lot more sane
+without our machine becoming
+unreasonably loud
+but
+not all of the news here is good or even
+necessarily bad some of it's just kind
+of weird
+while our cpu frequency is constant
+which would indicate that we're not
+throttling
+let's just overlay the base clock on
+this graph and
+we're a little off there aren't we
+let's zoom right in on the first minute
+of the temperature and cpu speed graphs
+and that's weird too
+it's not even thermal throttling
+so
+it kind of smells like a power limit
+issue
+sure enough then if we look at the
+package power using intel's power gadget
+were actually running at around 80 watts
+sustained instead of the 95 that they
+rate this chip for
+now it's unclear whether this is a
+deliberate measure to protect
+constrained vrms or if it's because of a
+firmware bug but what we do know is how
+it impacts performance
+so in some of our tests we got similar
+performance to our comparison 9900k
+but heavier loads like cinebench
+revealed the six percent difference that
+we would expect from lower clock speeds
+so
+it looks like apple managed to tame the
+beast but they only did it by removing
+some of its venom which is
+sort of cheating
+we did find out liars the other way
+though this is really interesting so in
+this blender render we managed higher
+performance than our reference
+comparison cpu
+this one took us a little while but
+here's what happened remember that
+controversy over motherboard
+manufacturers basically
+factory overclocking intel cpus by
+removing some of intel's recommended
+constraints
+well around that time we switched to
+running all of our benchmarks at intel
+recommended turbo boost settings which
+is something that we can't manually
+control on the imac so then it looks
+like what apple has done is played
+around with the turbo clock speed dials
+a little bit
+provided that the chip does not exceed
+their power limit which actually
+resulted in a continuous boost clock
+speed of 3.8 gigahertz in this test as a
+sanity check we ran our comparison 9900k
+with its limiter disabled and a beefy
+cooler and it performed better still
+so
+now you know
+which leads us then
+to the price it's
+actually pretty reasonable compared to
+building your own comparable desktop
+setup with the same features this is
+something we've talked about before and
+it's happening again
+if you want that hardware
+macs are generally actually not that
+expensive
+so the question then becomes should you
+buy one
+at 2700 us dollars for the core i9
+version
+you're looking at someone who needs the
+high per thread performance of the core
+i9 9900k as well as excellent if not the
+best multi-threaded performance eight
+cores really is a nice sweet spot and an
+excellent 5k display so we're looking at
+photographers video editors and other
+visual media professionals
+looks like they kind of nailed it in
+fact ironically in some ways they nailed
+it a little too hard because it's
+actually a better machine for a lot of
+those users than the imac pro and that
+computer is nearly twice the price
+so then if you're one of those people
+who needs that magic blend of
+performance and dorm friendly form
+factor you really can't go wrong unless
+paying for computers that don't perform
+quite as the specs indicate and come
+with a mouse that you can't use while
+you charge it
+[Music]
+just
+straight up rubs you the wrong way
+you know what rubs me the right way
+though our sponsor for today's video
+ting is the mobile carrier that's
+focused on customer service and customer
+satisfaction they've even got real
+people working at their customer service
+center and not robots you pay only for
+what you use with the average ting bill
+coming to just 23 bucks a month per
+device if you're stuck in a contract and
+switch to ting they'll cover 25 of your
+cancellation fee up to 75
+they've got lower mobile data rates than
+ever just 10 dollars per gig be on the
+second gig and every single ting
+customer can reap the benefits of
+changes like that one so head over to
+linus.ting.com to try out their savings
+calculator we used their voicemail to
+text service and published our number
+one eight three three five six five ltt
+vm to hear some messages from our fans
+did we now i unfortunately don't have
+access to sync here in the uk uh but i
+would love to get it would save me
+roughly around about
+10 pounds if you were to convert it so i
+really hope they're able to come over
+here into the uk so they'll lower your
+phone bill at linus.ting.com and get 25
+bucks in ting reddit or off a new phone
+in the ting shop we'll have that linked
+below
+so thanks for watching guys if this
+video sucked you know what to do but if
+it was awesome hit that like button get
+subscribed or check out the link to
+where to buy the stuff we featured in
+the video description also down there is
+our merch store which has cool shirts
+like this one and our community forum
+which you should totally join

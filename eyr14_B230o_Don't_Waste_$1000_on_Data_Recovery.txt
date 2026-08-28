@@ -1,0 +1,621 @@
+--- Video Title: Don't Waste $1000 on Data Recovery ---
+--- Video ID: eyr14_B230o ---
+--- Language: en ---
+deepspar located in ottawa ontario is a
+data recovery company
+but not in the way that you might think
+like you can't just
+drop in with your dead hard drive and
+ask them to fix it for you
+their business is developing the
+software hardware and the techniques
+that are used by everyone from mom and
+pop shop technicians to huge data
+recovery houses right on the other side
+of this wall is actually the classroom
+that they use to train police and other
+government agencies on data recovery
+so they sponsored our trip out here to
+do two things one to show consumers how
+to save money on data recovery service
+and number two to show repair shops how
+they can dramatically improve their
+chances of recovery for their customers
+[Music]
+scenario one of hard drive failure is
+clicking and clacking noises
+sometimes without being detected by the
+system
+okay if this happens
+it's probably a physical problem so if
+the data is important don't do anything
+unplug your drive and send it to a pro
+immediately or your chances of a
+successful recovery will be dramatically
+lower or possibly even zero
+a pro is going to use tools like these
+and a laminar flow workstation like this
+one or even a full-on clean room like
+the one that i checked out over at drive
+savers to physically swap components
+into the failed drive from donor drives
+sometimes this needs to be done multiple
+times in cases where one bad part is
+causing the other ones to fail
+prematurely they'll also use
+professional tools from companies like
+deepspar so i didn't know it but i was
+actually using disk imager 4 when i
+performed my own head swap in that video
+scenario number 2 is an electronics
+problem maybe a broken sata connector or
+a burned chip on the pcb could be
+causing the drive to not be detected by
+your system
+the most common symptom here is
+total silence
+now sometimes you will need to call a
+pro for this and if the data is mission
+critical you should always call a pro
+but for nice to have rather than need to
+have data this type of failure actually
+exposes the platters of the drive and
+therefore the data to much less risk so
+in some cases you can attempt a home
+repair if you're handy with a soldering
+iron now
+deepspar had this whole demo planned for
+me the the tvs chip actually handles
+over current protection for the drive
+and can fail due to an external issue so
+just removing it from the pcb can
+possibly brick the drive because you're
+removing the over current protection but
+in many cases it can allow the data to
+be recovered if it's hooked up to a
+known good system and power source but
+we are throwing that demo out the window
+because
+i brought deep spar an unexpected
+present
+this
+is taran's personal dead hard drive that
+failed when we hooked it up to a faulty
+power supply cable while he and i were
+at the office late upgrading his system
+now he would likely be quoted three to
+500 us dollars minimum to fix this
+and since he's taren and he doesn't
+remember exactly what's on it he's not
+going to pay that much to get it back so
+we're going to see how we do with a diy
+grade repair eric you ready
+so what we're going to do first is we're
+going to verify the diagnosis now i'm
+already pretty sure that we're going to
+power up this drive
+and we're going to hear a whole lot of
+nothing
+so
+that means there's a good chance that
+this is an electronics problem then
+that's what usually happens when you
+use that power supplies okay so we power
+down now let's
+try to replace the board now
+unfortunately swapping out a pcb on a
+drive isn't as simple as going to the
+hard drive pcb store and buying one
+yeah if only life were that easy right
+yeah
+look at him he's defeated he's defeated
+so ebay and craigslist
+are your friends now fortunately in
+terence case
+he already had a donor drive that looks
+like it's going to be suitable so
+there's a couple things to watch for you
+need the drive model to be the same
+so
+not just this drive model but also this
+model number right here so these look
+good and
+you even need the pcb revision to be the
+same now these two are a slightly
+different color here but that's not
+important what matters is that they're
+both revision a and they both have
+exactly the same model so these should
+theoretically be suitable
+okay now we're at the point where most
+amateurs would screw up this kind of a
+recovery they'd go okay well now we take
+the good pcb put it on the bad drive and
+bippity boppity off to the races right
+wrong
+data density on modern drives is so high
+that the manufacturing tolerances are
+nowhere near good enough that every
+drive will
+just work out of the factory so they
+have to build in compensation and
+calibration that is unique to your
+individual drive it's usually stored on
+a little eight pin rom chip that looks
+like this
+and that specialized data has to be
+brought over so
+wanna show us how to uh desolder and
+re-solder a rom chip yeah all right
+let's do it let's not screw these up
+which one's which oh d d d on this one
+okay we're good
+okay
+yeah it's better
+there's a pro tip right there my friends
+better to mark it first
+[Music]
+now
+we're ready to put the pcb back on and
+we can go test it right yep all right
+here goes nothing
+it's not picking up
+do you want to have a look at it
+[Music]
+okay so unfortunately sometimes when you
+hook up to a bad power source it kills
+more than one thing so we fixed our pcb
+problem
+but we're still getting this zero
+capacity nonsense here and we're getting
+kind of like a a chirping noise
+and
+yarrick
+like drive whispered with the horse
+whisperer for hard drives over here and
+told me that what he thinks is that it's
+the pre-amplifier chip
+is that right
+so that's a component of the drive head
+which means that we actually need to dig
+a little deeper on this thing we're
+going to take it over to the laminar
+flow workstation and tear it apart
+so what this station does is it uses a
+really thick filter here to pull all the
+dust out of the air and then you've got
+this constant flow of clean air so that
+none of the contaminated air around us
+can get into the drive that's really
+important with how close the head is to
+the platter even the smallest speck of
+dust could cause catastrophic damage to
+the platter as it's flying over it
+so now we're swapping the known good
+heads from the working drive
+into our bad drive
+and actually now that i come think of it
+by known good i mean i have no idea i
+have not actually tested this drive
+presumably taryn checked it before he
+gave it to me if it helps at all for the
+tension of this situation i i still
+don't know that this will actually
+work the way we want i mean we could
+have screwed something up right what's
+your confidence level right now
+i would give it
+uh
+80
+that's not bad all right let's go give
+it a shot
+so this is it
+moment of truth i'm not superstitious
+but i'm gonna cross my fingers i'm not
+gonna knock on wood though cause then we
+might like bump the drive
+hey
+no
+i think we're gonna get it now that's
+actually a really important point just
+because we are able to read data off of
+this drive
+does not mean that taran can
+take it pop it back in his system and
+start using it again this is still
+a dead drive so what we're doing right
+now is we're pulling a bit for bit copy
+of all of the data off and we're putting
+it on to a new one we are imaging the
+drive 97 megabytes a second keeping your
+fingers crossed
+no
+sorry sorry okay so i won't have to do
+this for another six hours
+scenario number three is a firmware
+problem now for unusual issues
+deep knowledge of hard drive firmware
+design and a professional tool like a
+pc3000
+is necessary but the fees that you can
+expect to pay to someone who can
+interpret this matrix level stuff right
+here would be anywhere from 500
+to easily thousands of dollars depending
+on the complexity of the problem the
+good news is that many common firmware
+issues can actually be solved with
+pretty much a button press and that is
+where deepsparse tool the rapidspar
+comes in
+wow this is taking a really long time to
+detect
+the drive still works
+kind
+we've got three partitions off of it
+already though and then we're just
+waiting on addition it's deloading what
+a frustrating and tedious line of work
+but
+you get to deliver people their data
+back well that's our customers right but
+but someone gets their data back
+so it only took five minutes here we go
+okay so now then we're good it's just
+that every time we have to plug in this
+drive it takes a long time to detect oh
+sure yeah let's let's see what happens
+when we try to pop the files so wait so
+everything is slow like this
+funny story i was actually here two
+weeks ago but we lost
+part of the data from that shoot
+last time we were able to show that the
+data was transferring at such a speed
+that it would take infinitely long to
+get it off meaning that the drive would
+be guaranteed to be dead by the time we
+actually managed to recover anything
+from it but it's going even slower why
+it's just getting bogged down doing
+something that it's not supposed to be
+doing so instead of giving us the data
+it's just kind of running in circles
+eventually it's just not gonna identify
+whatsoever but we'll still be able to
+fix it because it's only a firmware
+problem so we are going to stop this
+process and we're going to connect our
+drives
+and this is completely custom hardware
+and software is that right correct we
+built everything from this from scratch
+it's made in canada
+we coded everything from scratch and
+assembly code the reason is that
+off-the-shelf operating systems make
+certain assumptions about the hardware
+namely that it works so as soon as the
+hardware doesn't work it starts running
+into issues and that's why any software
+product is going to get stymied by
+certain drive malfunctions whereas when
+you build your own thing from the ground
+up that expects problems
+well you can have a different experience
+so what surge is doing right now in
+their software is he's running a
+diagnostic test on the drive to
+determine what exactly the firmware
+problem is so this process takes a
+couple of minutes and what it's doing is
+it's going through and it's finding any
+discrepancies in the firmware of this
+drive compared to what's supposed to be
+there and then it's overwriting them and
+that doesn't make it so the drive loses
+any data no no okay
+so now all that's left is power down the
+drive um
+touch interface
+nice touch
+huh
+then
+theoretically
+we pop this guy
+back into our drive dock here
+and now
+oh
+i thought i hurt
+sorry okay
+power on the drive
+hey there it is oh that's way faster of
+course though the acid test
+is a file copied
+can we get data off of this drive now
+now that discovery process is going
+faster hey there we go
+this is much better
+awesome
+here we go there we go
+fantastic so with the rapids bar we went
+from not being able to copy the data at
+any kind of reasonable speed to now we
+are copying all the data off this drive
+now
+one of these guys does cost about two
+thousand dollars so end users aren't
+expected to buy one but since it's so
+simple to use
+if you the end user can find a shop that
+has one you should expect to pay about
+300 bucks for a recovery that it can
+handle so i mean maybe that's still not
+worth it for photos of that night of
+binge drinking or whatever but if your
+tax records and your will are on your
+hard drive
+it's worth considering in scenario
+number four we're going to see another
+solution that you can actually try at
+home and this time without any
+specialized tools
+all we need is a usb drive dock our
+drive and a computer so this is an
+example of logical corruption we're
+gonna go ahead and plug in our drive and
+power it on and you're going to see
+something that you might have seen
+before so this can be caused by
+accidental formatting viruses or windows
+errors see this you need to format the
+disk and drive d but hold on a second i
+had data on this okay step number one
+don't click format
+click cancel then we're gonna use a
+software called rstudio but there are
+actually free options out there that are
+somewhat similar we're gonna go ahead
+and we're gonna click on our drive here
+we're gonna double click empty space and
+if it's not actually a hardware issue
+so no bad sectors and look at this
+here's all our files they are ready for
+recovery fantastic this type of software
+can also help us diagnose scenario
+number five
+so the thing is is that unless you drop
+it or something a hard drive doesn't
+generally go from working perfectly to
+completely dead in an instant
+read instability almost always comes
+first and these types of drives these
+mostly dead drives that haven't fully
+failed yet make up the majority of cases
+that get sent in for data recovery the
+symptoms of these drives can include not
+being detected in the bios
+preventing the computer from booting
+spitting out random errors or just
+getting so slow that you can't do
+anything with them anymore you shouldn't
+have any noticeable knocking or clicking
+yet
+and that's exactly the situation so
+we're gonna fire up our studio here
+and oh
+that's interesting
+our computer is completely frozen up one
+of these partitions has shown up but
+this one's just not populated
+here's a little windows hack that you
+might be able to use to get access to a
+drive like this
+all you need to do is start up the
+command prompt as an administrator
+start up windows built-in partition tool
+oh i gotta right the computer is
+completely locked up i gotta power down
+this drive first there we go now
+everything see how everything comes back
+then we just need to run a couple of
+commands auto mount disable and auto
+mount scrub
+with our tweak what's going to happen
+here is that windows isn't going to try
+to load a drive letter and that's
+actually a good thing because it can
+hang the entire operating system while
+windows tries to mount the file system
+and it'll it'll try and then time out
+and then it'll restart and do it forever
+doing more damage to what is already a
+damaged drive in the first place so now
+that we've done this we can open up disk
+management and boom there it is there's
+our 300 gig drive and we can actually
+launch our rstudio software now because
+the system isn't completely locked up in
+cases where the drive doesn't have a ton
+of bad sectors
+we actually can attempt a recovery
+that's looking for
+oh
+this is taking longer than it should
+so this is the point where as a data
+recovery technician your gut feeling
+should be to stop what you're doing
+because we're only 17 of the way through
+and this drive has many bad sectors
+which are taking
+anywhere from one to three minutes to
+detect each time
+now the problem here is that this is a
+typical software behavior where the
+drive encounters a read error and it
+just keeps trying and keeps trying and
+keeps trying this puts a lot of strain
+on the drive
+and can cause it to fail right in the
+middle of this type of recovery attempt
+so we're going to switch over to the
+rapids bar and talk about that method
+so all we're going to do is plug our
+drive in here
+go ahead and power it up and then there
+are a couple of things that
+might make us think that this the rapids
+bar is going to work better than a
+standard computer
+for one thing
+if it encounters a bad sector instead of
+re-attempting and re-attempting wearing
+out the drive it will actually cut off
+its three attempts after a couple of
+hundred milliseconds this dramatically
+reduces the stress on the drive
+for another it actually borrows a lot of
+dna from their higher end product so
+this is the disk imager so when we set
+our source drive parameters here we
+select the brand and the interface
+and what it's doing is it's actually
+taking information about the behavior of
+our drive as it scans it and it's
+uploading it to deepspar servers where
+it compares it against a database their
+server then sends our rapidsbar some
+recommendations for how to deal with it
+to help accelerate the recovery pretty
+cool right so we can double click
+partition one here
+and boom we're running a scan so you can
+see here we already hit one of those bad
+sectors but instead of trying for two
+minutes it's only going to try for a
+couple of seconds before it moves on now
+we're never going to get back any data
+that was on those sectors but at least
+we can get back whatever's on either
+side
+so check this out we didn't get
+everything you can see there's some
+corrupted stuff here but
+even though this drive had hundreds of
+bad sectors instead of taking
+two minutes every time it hit a bad
+sector this whole scan only took us
+about seven minutes much less wear and
+tear and there's some other cool stuff
+too for this trick we need a drive that
+is in much worse condition let's go
+ahead and power this on
+that's the hard drive
+that's less fine that's not fine at all
+ah yeah turn it off
+but the rapid spar has another borrowed
+trick up its sleeve
+so all we got to do is plug this in but
+we're not going to power the drive on
+right away because we don't want it to
+start thrashing instead we're gonna let
+the software interface power on the
+drive and then start issuing commands to
+it immediately so that it doesn't get a
+chance to
+try to
+click itself to death here
+so it's powering it on and then
+hopefully we're not going to hear a ton
+of clicking because that would mean
+the potential for our dead head to cause
+our other head to fail that's something
+that's really common once you've got one
+head gone the other ones tend to follow
+suit
+smart failed okay that makes sense
+now in a moment here it's gonna start
+checking the heads and media we're
+probably gonna hear a couple of clicks
+here because you can't check if the head
+works without trying to move it
+ooh not good
+diagnostics are done now so 19 of our
+tested sectors do contain data there's
+something to recover here as we expected
+one of our three heads is at 46
+health now we're not getting back
+anything that's on that platter with the
+bad head unless we do a head swap and
+put a new head in the drive so if this
+stuff isn't mission critical what we're
+going to do is we're going to build a
+head map here then we're going to
+disable that head and see how much of
+the data we can pull off all we gotta do
+is click this
+skip anything on head one click apply
+and now we're getting a new sector map
+by heads here comes our files and
+directories and boom there it is file
+tree baby love it and through all this
+accessing you don't hear any clicks
+anymore because that head has been
+parked
+as long as we're using the rapid spa
+so this thing is really cool but to be
+clear the rapid spar is also not magic
+so
+of the jobs that come into your shop
+some of them are going to be solvable
+with software
+and then of the ones that remain about
+half of them can be dealt with with the
+rapids bar and then the other half are
+still going to have to be outsourced to
+a professional that's armed with more
+powerful tools and probably a clean room
+so disk imager 4
+along with the software that accompanies
+it allows very fine control of things
+like the re-attempt threshold it has a
+ton of configuration knobs that a
+professional can tune and can be used to
+work on drives that the rapids bar can't
+even interface with yet like for example
+a pci express nvme ssd the rapidspar can
+handle a regular sata ssd which by the
+way can have bad sectors as well
+so that's pretty much it so hopefully
+whether you're an it manager or you run
+your own shop or you're just an end user
+you've gained some knowledge about the
+data recovery business and how it works
+behind the scenes now of course deebs
+bar just want to throw this in deep spar
+values your business but any video about
+data recovery would be incomplete
+without a reminder that in a perfect
+world you wouldn't need it please back
+up your data because the deepspar guys
+would love nothing more than to live in
+a world where no one loses their data
+and they can just sit on a beach
+somewhere drinking cocktails instead of
+hanging around with me all day
+so thanks for watching guys if you
+disliked this video you can hit that
+button but if you liked it hit like get
+subscribed maybe consider checking out
+where to buy the stuff that we featured
+in the video description this would be a
+great addition to any tech shop out
+there while you guys are at it we've got
+our merch store listed in the video
+description as well and a link to our
+community forum which you should totally
+join
+you look very satisfied right now
+it's like yes this drive is broken
+exactly the way i wanted it to be for
+this demo

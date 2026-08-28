@@ -1,0 +1,572 @@
+--- Video Title: This is the FASTEST Server I've Ever Touched... HOLY $H!T - Liqid Badger Den ---
+--- Video ID: 9MXhGABtuCA ---
+--- Language: en ---
+- It's not exactly unusual
+for us to dabble in the extreme,
+the insane, the top of the line.
+So, when I say this might be
+one of the fastest servers
+in the entire flipping world,
+I mean it.
+You guys might remember
+when we took a look at
+Liqid's Honey Badger,
+a PCI express card capable
+of housing eight MVM SSDs
+with speeds in the 28 to 30
+gigabyte per second range.
+Well, this box dubbed, the Badger Den
+sent over by our friends at Liqid
+has five honey Badgers in it
+and can supposedly maintain
+sequential reads speeds
+in excess of 100 gigabytes per second.
+That is bytes, not bits.
+Holy (beep).
+And today I get to put my grubby
+little fingers all over it
+and you're gonna help me.
+(bangs server)
+Just like Pulseway's gonna
+help us sponsor this video.
+Pulseway is a real-time remote monitoring
+and management software solution
+that allows you to control systems
+and support your users from anywhere.
+It helps you fix problems,
+even when you're on the go
+by sending commands from any mobile device
+with their app.
+Go check them out at the link below.
+(upbeat music)
+(gasps)
+- [Jake] What do you mean,
+you can't even see anything yet?
+- I can see the Honey badgers.
+Look at them.
+One, two, three, four, five.
+So that's a total of 40 M.2 drives.
+40!
+So, to put those numbers
+I threw at you in the
+intro in perspective,
+you can copy your average 4K Blu-ray
+which is somewhere between
+50 and a hundred gigabytes
+in a second, or even less.
+It would happen so fast,
+there wouldn't even be a
+windows transfer dialog box.
+It's just moved.
+Bam!
+Just like that.
+Now Windows, isn't
+actually a great example
+of how this performance would
+behave in the real life,
+because I guarantee you,
+there is no way we will get
+anywhere near that figure on Windows,
+regardless of what the
+physical hardware can do.
+But we're still gonna try our best.
+I have Windows installed on here, right?
+- Yeah.
+- Yeah,
+it's the dumbest thing
+ever, but let's do it.
+- [Jake] It's not even a Windows server,
+it's a Windows 10 Pro.
+- It's not like it's different.
+Look at these fans, they got
+their own built-in shots.
+These are finger cutters,
+ladies and gentlemen,
+3.3 amps.
+These are 40 watt fans.
+40 Watts.
+Wait, wait, what, is that right?
+- What is the-
+- 12 volts, 3.3 amps.
+- [Jake] Yeah.
+At full speed.
+- One, two, three, four, five, six.
+This is 250 Watts of fans.
+Oh, the whole thing comes out.
+Look at that.
+That's my...
+Look at that.
+They're hot.
+You gotta be kidding me.
+They're hot swap here,
+and they're hot swap there.
+Like what?
+Oh, oh, I simply couldn't be arsed
+to replace just one fan
+at a time in this server,
+so I'll just, you know what, screw it.
+We'll just toss it and we'll
+get a whole new bank of fans.
+Yeah, there we go.
+That'll take care of it.
+Now we got 250 Watts of cooling.
+Let's go boys.
+Holy mackerel.
+This has just got a plain face plate.
+Got that Liqid silk screening on there.
+This is pretty typical
+having like modules in
+the front of these things.
+So if we didn't have all
+the PCI express slots full
+and we could actually allocate
+more lanes to the front bays,
+we could put another
+couple of these in here
+and have a total of 24 drives
+in the front of this thing.
+And unlike our last
+attempt to put 24 NVMEs
+into a 2U server,
+we've got dual CPU's this time.
+So hopefully we got enough
+PCI express and enough CPU.
+- [Jake] Ooh.
+- Yeah, okay, all right.
+It's only a little broken there.
+Just throw the whole thing away.
+I'll get too mad to build me a new one.
+- Nah it brokey.
+- Ooh.
+Look at this.
+What you're looking at
+here ladies and gentlemen
+is 128 CPU cores,
+256 threads.
+So these are each 64 core EPYC processors
+and 32 sticks of 32 gigs of memory
+running at 3200 megahertz.
+That is no mean feat
+when you consider that both
+CPU's are fully populated.
+That is fast memory for a server.
+But as we learned before
+it makes a big difference
+when you're trying to
+do something like this.
+So wait, what even is that?
+32, 64, 128,
+256.
+- Terabyte.
+Holy shnikeys.
+That's a terabyte of RAM.
+I'm install me some Call of Duty.
+- [Jake] On RAM?
+- Why not?
+I could.
+So two of our Honey Badgers
+are fully kitted out
+with eight by four terabytes.
+So that's 32 terabytes of
+storage on a single card.
+The other three just have some poop mix
+of whatever SSDs Liqid sent over.
+So we are gonna end up
+leaving some performance
+on the table today,
+but we'll talk about how
+we plan to rectify that
+in the future.
+I should pull out a Badger.
+So if you guys aren't familiar
+with what a Honey Badger
+looks like, you can see it.
+What the devil connector is this?
+This is so cool.
+So that's gonna be a PCI
+express 16X interface, I guess.
+- [Jake] Isn't it two?
+- Yeah, it's two of the,
+no, one's a blank on this one, I think.
+'Cause there's only one
+slot on this daughterboard.
+But I think it probably
+uses the same connector
+as the other one's.
+No, the other ones definitely
+use different connector.
+Oh my goodness.
+This thing is so cool!
+This is a Liqid Honey Badger.
+It's got a PCI express 60
+next-gen four interface
+on the bottom and then a very
+expensive PCI express switch
+so that it can use those 16 lanes
+to address eight 4X NVMe
+drives that are installed,
+you can kind of see them.
+Ah, yes,
+here, here, here, and, well,
+basically under this heat sync.
+And you might be asking yourselves
+why would they do it in
+such an expensive manner,
+when you can get cards like this
+that'll take four M.2s for
+a fraction of the price.
+And the reasons for this are twofold.
+Number one, because well,
+twice as many drives per slot.
+Hey, who's gonna say no to that.
+It allowed us to effectively
+double the capacity
+of this server without having
+to add, well, more servers.
+So that's good.
+And number two, a big part of Liqid's jam
+aside from just sending
+us cool toys to play with
+is what they call
+composable infrastructure.
+So instead of having servers
+that have all the CPU, GPU
+and storage in one place
+you'll have entire boxes
+that are just dedicated to one thing.
+So if this was one of our storage boxes
+then these resources could
+be allocated dynamically
+through software to this server over here
+or that application or that workload
+all on the fly and all at full speed
+as if that server was built physically
+using the hardware here,
+but it's actually somewhere
+else in the data center.
+Pretty cool right?
+Finally, how do we power this thing?
+Look at that.
+That's it?
+That's 1400 flipping Watts of power
+and like a gum stick.
+- Here to kick ass and chew bubblegum.
+This is awful gum, so.
+It's not even pins anymore.
+It's like slabs of contacts.
+These are 12 volt only,
+which is interesting.
+So that means like those
+12 volt only power supplies
+that I showed off that
+are coming to desktops
+for improved efficiency,
+the server world already beat us there.
+They always get the cool
+stuff in the enterprise first.
+I'm waiting for my composable
+gaming rigs in my house.
+So it's all on a rack
+and I can just be like,
+okay, boy, you don't need, you know,
+all the powerful GPU, I'll take that.
+I'm playing among us right now.
+You can have more GPU later
+for your Minecraft or whatever.
+All right, let's put
+this thing back together
+and fire it up.
+- Are you ready to click the button?
+- Yeah, I'm ready to click the button.
+- Look it's even got lights
+on the power switch, wow.
+- Okay.
+Three, two, one.
+I wanna hear 250 Watts of cooling fans.
+- I did actually set the fans
+to the lowest noise level.
+- Okay.
+Oh, hello.
+- There's the power supply.
+- Oh, that's not bad.
+- These are the high-performance fans too.
+This is an upgrade.
+- Oh.
+- Yeah.
+- All right.
+Oh, there we go.
+(fans whirring)
+It's not so bad.
+- That's the quietest.
+- Oh, that's not bad at all.
+Where's the lid?
+(fans whirring)
+Oh, that's not too bad.
+- [Jake] Yeah, it's not terrible.
+- Well, we'll have to Cinebench it, right?
+- [Jake] Oh 100%. (laughs)
+- See you later.
+- [Jake] Oh my God.
+- 14, 15, 16,
+18 seconds ladies and gentlemen.
+Like what?
+- [Jake] What's the score?
+- [Linus] 49944.
+(Jake laughs)
+Now you guys might look at that and go,
+well, gee that doesn't seem that great
+'cause a 32 core thread ripper
+can do over half of that.
+And that's only 32 instead of 128 cores.
+But you gotta understand guys
+this is 64 cores on a single CPU.
+So you're gonna have some limitations
+in terms of the clock
+speeds you can run on that.
+So on that note,
+why don't we see what this thing can do?
+- [Jake] There's a couple options.
+We can either use storage spaces.
+- Yeah, 'cause right now all
+the disks are individual,
+oh my goodness.
+There's 41,
+42, there's 42 discs in here.
+To see how this goes we're gonna create
+a gigantic striped volume across-
+Windows doesn't even manage
+to get past the first hurdle
+which is combine the disks.
+- Oh.
+- Hey, there we go.
+- [Jake] So this is just
+16 4 terabyte drives, yeah?
+- Yeah. 59 terabytes.
+All right, CrystalDiskMark,
+here we go.
+Let's pull up our task manager
+and let's see how hard
+we're going to hit this CPU.
+Settings.
+- So do-
+- Threads.
+- [Jake] Do 32 threads, 32 queues.
+- 32 threads, that's it?
+- Well two per drive.
+- I have so many
+threads though.
+I'm gonna have 32 threads for everything.
+- Sure.
+- Go.
+- [Jake] This isn't even
+all the drives, but.
+(Jake laughs)
+- All right.
+- [Jake] Holy (beep).
+- All right Windows, touche.
+You touched me.
+- You touched what?
+- That's what it means.
+- Oh okay.
+- Touche.
+- All right.
+- It means touched,
+it's a fencing thing.
+Oh, we can see IOPS too.
+- Oh.
+- Oh, that's pretty gross.
+- [Jake] That's abysmal.
+- Yeah.
+So lots of gigabytes per second
+but our IOPS are actually terrible.
+Which means that there's,
+there's definitely, you know, bottlenecks.
+I think it's time for us to go to Linux.
+You ready?
+You ready.
+- Yeah.
+Well I'll see you in 10 minutes
+when this thing reboots.
+- Yeah, it takes a while to reboot.
+Now we've got a BUN-2 server
+fired up and this is the part
+where things get a little
+less visually interesting.
+But I promise they're interesting.
+Hey, okay, here's something visual.
+Let's just fire up HTOP
+Hey, look at that.
+We got too many CPU cores
+to fit on the screen.
+Hey!
+All right, Jake,
+this is your time to shine.
+- I'm just gonna give
+it a Lysol wipe here.
+So we pre-made a few scripts with Liqid.
+We have sequential
+reads, sequential right,
+4K random, 4K read.
+Are you ready for me to do it?
+- Yeah, I'm waiting, I
+wanna see big numbers.
+- Big numbers.
+- That's all I like.
+I just like big numbers.
+- Even if they don't mean anything?
+- [Linus] No, I want big numbers that mean
+that my (beep) is really big, you know?
+- [Jake] Okay, well I
+can't help you with that.
+So that's the right speed.
+- [Linus] All right, so 57, dang
+One Blu-ray per second.
+This is how my Blu-rays go.
+- That's a lot of Blu-Ray's, bro.
+- Now, now, now, now.
+We're now five Blu-rays.
+Here we go, here we go, here we go.
+91 gibibytes.
+98 gibibytes.
+What?
+It's Crazy Town, you guys.
+Of course while these
+numbers are very impressive,
+they are not necessarily indicative
+of real-world performance.
+If we were to set up some sort of
+software raid configuration
+on these drives.
+That's because these tests are set up
+to run the IO for each NVME drive
+on the CPU that that NVME drive
+is physically, actually connected to.
+In the real world,
+very few applications are NUMA aware,
+meaning that they don't
+really pay attention
+to which cores or CPU's the
+processing is occurring on.
+So in those cases it's very possible
+that the CPU selected to
+run a given IO operation
+for a specific NVME device
+may not be the one that
+is directly connected
+to that NVME drive.
+So if that happens,
+the transfer has to go
+across the infinity fabric
+that connects the two CPU's
+which can significantly
+impact performance.
+Now, we could remedy this
+by virtualizing New New Wonick server
+into 2VMs and only
+passing through the drives
+that correspond to a CPU.
+But then that would
+leave us with two shares
+for our poor editors to keep track of
+and a lot of added complexity,
+especially given that
+in this configuration,
+we are still expecting
+numbers somewhere in the range
+of 20 to 30 gigabytes per second,
+which is way more than our 100 gigabit
+per second networking.
+Did I even mention that?
+We have a new 100 gigabit per
+second network switch coming.
+We're gonna hook all that up.
+We're gonna have all the
+editors running 25 gig.
+Make sure you're subscribed
+so you don't miss that.
+So anyway, it's already way more
+than we could possibly take advantage of.
+Just like I'm gonna take advantage
+of your attention watching this video
+to tell you all about Pulseway.
+Sorry, I needed a second to
+get Pulseway fired up here.
+Check it out.
+Got our one terabyte of memory.
+I'm covering up our external IP here.
+Got our 0% CPU usage.
+Here, I'm gonna try running
+a sequential read test
+and see if that jumps up a little bit.
+Hey, there's a CPU working
+a little bit there.
+Pulseway allows you to monitor
+your servers in real time,
+gives you a remote desktop functionality.
+You can check system
+resources, logged in users,
+network performance.
+You can manage Windows
+updates and so much more.
+And the best part is you can do it
+on the go from your Android or iOS device.
+You can even create, deploy
+and automate custom scripts,
+so you can automate your IT tasks
+like deployments, patching and
+security, backups, and more.
+And their endpoint protection
+allows you to install Pulseway
+antivirus across systems
+and ensure they're fully
+protected at all times.
+So try it for free at
+pulseway.com or through the link
+in the video description.
+Let's show some other interesting
+stuff that you can do.
+So you can see your storage.
+You can get notifications and alerts
+like if the editors use up all the storage
+and we can set a threshold like 90%,
+it'll ping me or Jake on our phones
+and be like, hey, can
+you tell those guys to
+get rid of that stuff?
+Run automation scripts,
+you can see all the running processes.
+Actually, we had an issue
+recently with old Wonick
+where the CPU was pinned
+at a hundred percent
+because of some application gone haywire.
+And that's exactly the
+kind of thing that Pulseway
+is specifically designed to help prevent.
+So it'll tell you proactively
+when something is sucking
+up all your CPU cycles.
+So if you guys enjoyed this video,
+maybe check out the previous video
+on the deployment of New Wonick.
+which this ultimately is
+probably going to replace.
+So I christen this one, New New Wonick
+and New Wonick is just dead
+because those Intel drives it turns out
+are just shoddy garbage and
+they weren't made for us.
+So,
+- Wonick Three.
+- Yeah, no I don't,
+I'm not gonna call it Wonick Three.
+This is New New Wonick.
+New New Wonick
+All right, see you later New New Wonick.
+Should we game on it,
+in a future video?
+Do you guys want us to
+put a graphics card here?
+- Yeah.
+- No.
+- [Jake] Yeah.

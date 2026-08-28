@@ -1,0 +1,311 @@
+--- Video Title: This Video Card Costs Over $5000 ---
+--- Video ID: 8EcMKg7awXg ---
+--- Language: en ---
+97 4runner 08 crv ooh 2011 sonata with
+only 100 000 clicks on it
+oh sorry i didn't see you there i was
+just checking out what kind of vehicle i
+could purchase for myself for around
+5500 us dollars and then i thought
+vehicle
+who wants a vehicle for that kind of
+money
+meet
+the nvidia quadro rtx 8000 a 5500
+us dollar graphics card yes my friends
+this is the most powerful and most
+expensive single gpu in their lineup
+but what could possibly
+justify
+it i will tell you
+after this message from our sponsor
+glasswire glasswire lets you instantly
+see your current and past network
+activity detect malware and block badly
+behaving apps on your pc or android
+device use offer code linus to get 25
+off glasswire at the link below
+[Music]
+i wouldn't blame you for thinking that
+the dual titan rtx gpus in our
+compensator 2020 build is
+the pinnacle of desktop gpu performance
+i mean
+watch this watch this guys okay so i've
+got a
+live blender viewport here i'm just
+going to switch to the rendered view
+holy smokes
+that's freaking incredible as a digital
+artist or animator being able to see
+what i'm working on in darn near real
+time opens up
+just about unlimited creative
+possibilities i can change the color of
+my lighting and boom i can see what that
+looks like in the reflections off the
+armor or his glasses or whatever the
+case may be
+and i could change things like my
+lighting source i could go from an area
+light to the sun
+um let's see what else can i do here oh
+yes i can change the angle you know
+maybe we're more into like
+you know a sunset versus the sun being
+you know directly over top of them
+change our intensity oh man it's so
+bright out need these glasses
+changing gears to the junkyard scene
+this is how long it takes without the ai
+acceleration that is built into the
+titan
+and you can see it's actually still
+quite noisy we fire up our ai
+accelerated denoising head over to our
+camera options here now we can play
+around with things like the focus
+distance so check this out i'm now
+focused on the cat helmet and you can
+actually see we've got a very filmic
+looking bokeh down behind it this is a
+technique that animators use to make
+their animated films look and feel more
+like live action films where they can
+adjust the iris as well as the focus of
+the actual lens and what it helps do is
+draw your attention to the correct part
+of the scene that you're supposed to be
+looking at like maybe this guy with the
+dialogue here is what we're supposed to
+be focused on you can really see how it
+changes what i'm drawn to depending on
+what's in focus now we fire up this test
+scene in autodesk maya we're going to
+switch over to the arnold renderer now
+when you're rendering at this kind of
+detail level with this many light
+bounces like look at these great subtle
+reflections in the armor there's nothing
+that you can do to get game-like
+performance you know many many frames
+per second
+but
+being able to do it even this fast gives
+me a much better idea of what i'm
+working with when i make changes to my
+dude here or do debt we have no way of
+knowing what gender the armor wearer is
+finally we can look at our performance
+in a broader range of professional
+applications including things like 3d
+rendering but also things like uh energy
+exploration simulation all that kind of
+good stuff this is view perf and it
+takes about 45 minutes to an hour to run
+which gives us plenty of time to talk
+about
+the actual subject of today's video
+this sucker has 4
+608 cuda cores
+576
+tensor cores so those are for like
+ai and stuff
+it's coming out 76 ray tracing cores it
+can be configured with up to two of them
+using the nv link fingers on the top and
+it's got a whopping 300 watt tdp so that
+is the amount of power we would expect
+it to consume in your system but wait
+all that is basically identical to the
+titan rtx for more than double the price
+what's going on here well there are a
+couple differences first up the power
+plugs are at the back rather than the
+top of the board this improves
+compatibility in certain low profile
+chassis and gives them room to put ah
+these connectors so right there is the
+stereo connector so you would use that
+if you were using your graphics solution
+for working in stereoscopic 3d and the
+sync connector which we've actually used
+in the past to sync up multiple quadros
+so they can all output as one gigantic
+mosaic display so if you actually needed
+this much gpu horsepower on a gigantic
+video wall this would be the only way to
+do that also the display connectors on
+the cards themselves are actually
+slightly different so instead of three
+display ports a usb type-c their vr link
+thing and in hdmi we actually get four
+display ports along with vr link the
+cooler is completely different so
+instead of a tacky golden black dual fan
+affair we've got a tacky
+silver green and black single fan affair
+so this probably comes down more to the
+types of chassis they expect this card
+to be installed in where it'd be more
+important to draw in your cool air over
+here and exhaust it out the back rather
+than recirculating it inside the case
+finally the biggest
+probably most relevant difference
+instead of 24 gigs of gddr6 memory this
+sucker has a whopping 48 gigabytes of
+dddr6 memory and its ecc memory which
+means that it's error checking and
+correcting so while you wouldn't expect
+a solar event to cause a bit to flip in
+your memory all that often on this one
+when that happens it should account for
+it and correct it enough chitter chatter
+though
+our before test is run
+so it's time to shut this puppy down and
+see just what a 5500 graphics card is
+capable of are you taking both cards out
+are you just leaving one oh i got to
+take both out because remember
+these are
+equivalent solutions in terms of their
+cost
+for the price of both of these and an
+sli bridge all i can get is one of these
+so it better impress the pants off me
+that's right brandon
+it's possible that i will have no pants
+by the time we are done shooting this
+video but only if it impresses the pants
+off me so don't freak out yet i mean it
+could also scare the pants off me or
+disappoint the pants off me
+okay there's a high possibility i will
+have no pants brandon i think this might
+be the single most expensive component
+in the compensator it somehow looks even
+gaudier than the
+titans
+okay i'm ready to
+oh wait no no shoot so it's not as big
+of a deal as it used to be now that they
+have their studio drivers for the
+geforce and titan cards but if we want
+to give this thing the absolute fairest
+shake then i should really be installing
+the quadro drivers which include all the
+certifications for professional
+applications and some performance tuning
+apparently
+curious i did expect the quadro driver
+to be a slightly older version so in
+this case it's
+436.30 instead of 442.50
+but what i wasn't expecting was for it
+to be so much smaller it's about 150
+megs smaller than the geforce driver
+it's less stuff included i guess so
+we're going to do the same things that
+we did last time around except i want to
+see if it is any different well just
+like before without the aid noising it
+does take quite a while to render a new
+view of blender man here that's fine you
+can turn that on
+and
+that
+feels about the same okay and gpu usage
+sitting in a comfy 20 to 25
+range now we can play around with our
+lighting color again get some blue light
+on there maybe do something similar to
+last time i mean all this kind of feels
+the same when we're manipulating blender
+man here
+except
+this is the gotcha so come on in here
+guys over the last few years the
+difference in features between g-force
+and quadro cards has actually
+narrowed
+but where quadro still stands alone is
+in the total amount of gpu memory so
+this scene loading it all in only takes
+around 7.6 gigs of ram so what would
+happen is as soon as we load in a much
+much larger more complicated scene and
+we exceed our 48 gigs it would start to
+have to swap to system memory which is
+quite a bit slower where the quadro
+stands out is with two of them using an
+envy link bridge you can have up to 96
+gigs of ram enabling you to load up
+gigantic scenes and there might be some
+places where we do find performance
+differences let's go on well i didn't
+expect a difference here and i didn't
+get one so that's good
+yeah that feels very similar but once
+again this scene only takes 10 gigs of
+gpu memory so
+we're not constrained by it time to give
+spec view perf a crack at this
+okay here we go so whether we're talking
+computer assisted design where we see as
+much as a
+20 25 performance improvement or the
+medical imaging benchmark where actually
+it's getting close to double it's about
+70 percent faster the quadro really sets
+itself apart from our titan setup
+because a lot of these workloads don't
+really benefit from a second gpu much
+like
+well gaming with that said not once was
+our quadro fully double the speed of our
+titan setup so
+if you were looking for bang for the
+buck i mean you probably weren't
+then this is
+not really what you're after but
+if you're looking for the most validated
+thing that gives you the best
+performance and in certain edge cases
+like when you need 96 gigs of ram for a
+gigantic scene it's basically what
+you're stuck with
+speaking of stuck with you're stuck with
+this segway to our sponsor vesey
+footwear messy footwear is 100
+waterproof yes my friends you could
+actually dip it in water even though it
+uses a nice breathable knit material you
+can walk through rain snow mud and slush
+without worry and on hot days it'll keep
+you cool and on cool days it'll keep you
+warm they're flexible and stretchy kind
+of like wearing a second pair of socks
+and they actually don't weigh that much
+more than socks they're one of the
+lightest sneakers in the world at just
+175 grams they've got women's and men's
+styles in a wide variety of colors you
+can check them out at veseyfootwear.com
+linustechtips you can get 25 off using
+code linus tech tips
+if you guys enjoyed this video maybe
+check out the full video of the
+compensator
+you're looking for something else to
+watch this machine is come on i don't
+have to tell you guys it's sick look at
+it it's amazing
+and now it's even more expensive
+i got into computers before shaving so
+it was like confusing to me that nvidia
+had a card called the quattro i was like
+not like the razer
+different razor
+i'm funny

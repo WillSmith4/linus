@@ -1,0 +1,362 @@
+--- Video Title: Intel sent me an early laptop sample and it's…………… ---
+--- Video ID: Wfd3cO2gVHE ---
+--- Language: en ---
+over the last 10 years intel has made
+massive improvements to the graphics
+performance of their mobile processors
+the problem is that while this
+is in fact better than this
+it's nothing compared to this
+fortunately for intel amd's cpu
+performance not to mention their power
+consumption were both terrible that is
+until a couple of months ago when amd
+upended the industry with their 4000
+series ryzen mobile chips that put intel
+in the unusual position of needing to
+give us a reason
+any reason to recommend them which seems
+to be what prompted today's 11th gen
+tiger lake performance preview
+i call it a preview because this
+reference design laptop isn't one that
+you'll ever be able to buy but
+apparently intel is so confident that
+it'll wow us in terms of both cpu and
+graphics performance that they couldn't
+wait for partner designs to put it in
+our hands
+so then is it a warrior
+or more of a corpse
+only our benchmarks will tell
+you know what exceeds every benchmark
+though
+my segways to sponsors like origin pc
+whether you're working from home or just
+won a game origin pc has got you covered
+their high-end desktops and laptops can
+be equipped with up to two terabytes of
+fast storage with samsung 870 cuvo ssds
+learn more at the link below
+lttstore.com we should just have the
+editor inject that somewhere i forgot to
+mention lttstore.com in this script
+uh
+before we begin one thing to remember is
+that on mobile amd's lead isn't nearly
+as drastic as it is on the desktop intel
+does have working 10 nanometer four
+laptops and apparently tiger lake's 10
+nanometer plus process is very
+comparable to the tsmc 7 nanometer
+process used by amd so the small cpu
+performance uplift could be enough to
+get out ahead at least if the claims of
+two times better graphics with no
+increase in power consumption also hold
+true let's take a closer look at our
+test laptop here it's got an intel logo
+but it was made by msi presumably based
+off their prestige 14 laptops just with
+some intel specific changes now normally
+with engineering sample laptops we
+aren't allowed to do much more than
+look at them but here we can do
+everything except show you the insides
+or test the battery life since those are
+both subject to change once this turns
+into a real product
+we were allowed to open the device and
+tell you about it however and what
+interested us most was the thermal
+solution one of our concerns was that
+intel would send us something with a
+roided out cooler in an attempt to paint
+11th gen performance in the most
+positive possible light but as it turns
+out that wasn't the case and inside here
+is a pretty bog standard affair
+under the cooler we found the brand
+spanking new intel i7 one
+sorry i mean uh i7
+1185 g7 guys it is really time for our
+branding refresh here ignoring the bad
+name this is one very interesting little
+chip with 4 cores and 8 threads it
+targets thin and light laptops sipping
+between 12 and 28 watts of power it has
+a base clock of 3 gigahertz a max all
+core turbo of 4.3 and a single core
+turbo of 4.8 gigahertz that's a fair bit
+of information to process and that's a
+good thing intel has finally thankfully
+begun advertising both single and all
+core turbo frequencies for their mobile
+chips as well as providing a range of
+wattages to give us a much better idea
+of how these cpus are going to perform
+in various workloads just based on the
+specs
+other fun features include support for
+higher speed ddr4 ram and thunderbolt 4
+with the requisite pci express gen 4
+support yes my friends pcie gen 4 on
+intel is finally here
+in
+laptops huzzah now for the truly fun
+part validating intel's marketing claims
+they say the new and improved integrated
+graphics take the things that intel has
+learned while developing their discrete
+grade z graphics and toss it in their
+new cpus they say two times the
+performance without more power draw but
+we've all heard that before
+let's fire up a game shall we
+peel it while i wait for the loading
+now that's a gimmick someone launched a
+laptop with a built-in fidget toy for
+while you're waiting for loading screens
+now it's pretty clear we're not going to
+be running at nightmare quality but like
+let's get realistic here so let's try
+medium medium
+1080p
+this is kind of crazy this has got to be
+running at around 30 fps or so we can
+turn on performance metrics this is doom
+31 fps
+i mean who plays doom for the story
+yeah i play it for the articles
+oh okay so there's some graphical bugs
+now anyone used to laptops with
+dedicated graphics cards might not be
+super impressed right now but for
+everyone rocking a current gen
+integrated gpu
+this is quite literally
+a game changer previous generation igpus
+were lucky to hit playable frame rates
+at medium settings at 720p and here
+we've managed to turn the resolution all
+the way up to 1080 and like look at this
+this is rainbow six seed you're looking
+at here running at around 80 fps
+there might be more graphics power on
+tap here than a last generation console
+even when compared to amd's latest
+mobile cpus whose historical selling
+point has been their superior radeon
+onboard graphics our tiger lake i7 pulls
+off a convincing lead in every game that
+we threw at it
+now to be clear
+i definitely wouldn't recommend either
+of these solutions if you're a hardcore
+that's set on playing the latest and
+greatest aaa titles a real gpu from
+nvidia or amd for that matter will
+absolutely shred even the best on board
+but there's enough power here to unlock
+a large enough pc game bat catalog to
+keep pretty much anyone but the most
+hardcore happy for a long time
+so the integrated gpu darn good maybe
+even great
+but uh
+turning our attention to the cpu we see
+that
+that's real fortunate
+because if raw cpu horsepower is what
+you're after
+you are still better off going for the
+amd ryzen 7 4800u and i don't even need
+to look at the benchmarks to know this
+in front of me i've got two cpus with
+comparable tdps but the amd one has
+quite literally twice as many processing
+cores
+now
+during intel's press conference for 11th
+gen they were all like
+unlike our imitators using benchmarks
+like cinebench which has a really niche
+usefulness in real life to
+downplay the importance of it as a
+benchmark and
+yeah
+i get it it is niche
+but another reason you might bring that
+up is because
+getting your butt kicked is not a lot of
+fun in fairness to intel their point not
+terrible cinema 4d the program that
+cinebench is based on
+isn't exactly mainstream
+but
+what it is is a pretty good indicator of
+multi-core muscle which can at least
+translate to other uses besides intel
+how can you complain about amd's use of
+cinebench as being
+niche when half
+half of your representative usage guide
+is focused on ai photo tagging i mean
+okay okay okay okay someday ai
+performance is going to matter on
+consumer notebooks but for now well how
+does tiger lake fare in cinebench
+not great
+i absolutely love this graph that
+gamersnexus made showing the number of
+times that intel mentioned amd
+and the 4800 used specifically in their
+tiger lake presentation instead of you
+know i don't know maybe talking about
+the 11th gen processor that the
+presentation was supposedly about
+and
+it's this result that shows why intel is
+so worried about what their competition
+is doing
+in anything multi-threaded intel gets
+chokesland and the only thing that makes
+the battle somewhat interesting is that
+intel has spent a lot of time and money
+creating dedicated accelerators for a
+variety of common workloads for example
+hevc video exporting or working in
+premiere using intel quick sync will
+give tiger lake an edge even if the raw
+cpu power wouldn't make you think it
+so then if you primarily use premiere or
+photoshop you might want to consider
+a completely different laptop with a gpu
+in it
+but also tiger lake i guess you know the
+funny thing actually is that
+right now the z graphics performance
+isn't even the most compelling reason to
+go
+11th gen tiger lake over amd's renoir
+here are my top two real reasons that
+you will buy a tiger lake laptop
+first the best laptop designs have intel
+processors in them i mean look at what
+we have for comparison here representing
+intel's 10th gen is the dell xps 13
+possibly the best thin and light laptop
+on the market with a stunning 16x10
+display a keyboard that's shockingly
+good given its short throw and a design
+that rivals apple and then you contrast
+that with the amd powered lenovo ideapad
+slim 7 which the verge lovingly referred
+to as an unremarkable laptop with a
+remarkable chip i mean to be clear the
+performance you get for 900
+incredible but if you want the best
+laptop designs you need to go with intel
+for the time being and that's probably
+largely in part due to the second reason
+that you're gonna buy tiger lake
+you can actually buy it ever since our
+video on the asus zephyrus g14 it has
+been basically impossible to find that
+laptop in stock anywhere and the same
+thing goes for the hp envy 13. there are
+reports that amd is facing massive
+supply shortages of their mobile
+processors and those chips are only
+available in mid-tier laptop designs
+because someone like dell can't go and
+invest the time to create an amd-powered
+xps 13 only to sell out of their entire
+quarter's allocation in one day and piss
+off everyone with a three month wait
+time for their freaking laptop
+so until amd is able to get their supply
+act together we're gonna be stuck with
+whatever intel gets us
+which
+fortunately this time is pretty decent
+before you run out and buy one though
+there are a couple more things to keep
+in mind
+we don't have a finalized laptop sample
+so thermals could vary drastically
+depending on
+which one exactly you get
+one thing we can assume though is that
+in almost all cases you'll be hitting
+100 degrees celsius under heavy loads
+something that probably isn't changing
+anytime soon on intel or on amd here's
+why
+after i complained about the thermals in
+our xps 15 review a systems engineer
+reached out and said well
+he'd have been more disappointed if dell
+didn't hit 100 degrees because it would
+have meant that there was potentially
+performance that was left on the table
+cpus these days are expect to operate at
+100 degrees and if it was killing chips
+the way that we've been worried it will
+we'd see piles of macbooks dying on
+their fifth birthday that's fair enough
+i suppose so then i still don't like it
+but moving forward we will be likely
+quoting sustained power numbers in
+laptops rather than thermals so for
+tiger lake anything above 15 watts all
+core is going to be the goal
+also possibly the most important
+deciding factor for a lot of people
+buying a thin and light is going to be
+battery life and since we were unable to
+test the battery life of our system we
+really can only guess
+currently amd is in the lead for
+efficiency the hp envy 13 with a ryzen 5
+processor has longer battery life than
+the hp spectre 13 with intel despite the
+spectre sporting a larger battery
+now it's possible that intel has
+improved here but given that they aren't
+banging a drum talking about it i think
+it's more likely that they just haven't
+lost any ground rather than that they've
+pulled off some kind of win you know who
+did win today though children like you
+know mom or dad is they're still gonna
+run out and buy a thin and late for
+boring adult stuff but now when they
+bring it home at the end of the day
+little timmy is going to be able to play
+real 3d games on it at reasonable
+settings in a way that previously just
+wasn't possible on integrated graphics
+and
+that's awesome
+what a weird outro you know what else is
+weird the segway to our sponsor
+microcenter micro center is open to
+supply all your work from home or learn
+from home technology needs right now
+they have several main gear laptops
+available for purchase the vector 2
+element 2 and 3 all featuring intel 10th
+gen processors nvidia graphics and 16 to
+32 gigs of ram check out micro center
+for all their specials at the links down
+below
+if you guys enjoyed this video and
+you're looking for another one to watch
+go check out our review of the asus
+zephyrus g14
+you can't buy one but you can definitely
+just watch it and appreciate that
+there's
+at least on paper competition in the
+mobile space now

@@ -1,0 +1,428 @@
+--- Video Title: Valve Accidentally Made the Best Desktop PC I’ve Ever Used ---
+--- Video ID: 5fXAELrljqs ---
+--- Language: en ---
+When Valve announced the Steam Machine,
+everybody, including Valve, saw it
+primarily as a competitor to living room
+consoles like the PlayStation 5. But, if
+you ask me,
+everyone, including Valve, got it wrong.
+To be clear, it's perfectly okay for
+couch gaming. It's just that, in my
+opinion, as a desktop PC or as a
+workstation, it's [music] a way better
+product. Maybe the best desktop PC that
+I've ever used. To be clear, it's not
+the fastest. Oh, that's my Teams.
+Uh yeah, you might want to close that.
+I've been daily driving it.
+To be clear, it's not the fastest or the
+flashiest. It doesn't offer
+industry-leading upgradeability or
+repairability. And the price, the price
+is a big challenge. [screaming]
+But, the thoughtful hardware design and
+the seamless integration with Valve's
+SteamOS makes this the closest thing
+that I have ever experienced to a a PC
+Mac mini. And it's made me go from
+well, I'd like to like Linux to
+I don't know how I can go back to
+Windows now. Guys, the year of the Linux
+desktop is 2026 and the Steam Machine is
+leading the charge. And if you don't
+believe me, stick around for a few
+minutes and I think I can probably
+change your mind. I can also tell you
+about our sponsor.
+>> UGREEN, their DX 2800 GT is a great NAS
+for backing up anything from family
+photos, your entire movie collection, or
+even security camera footage. Learn more
+or grab yours by clicking the link
+below.
+>> If you somehow missed our previous
+coverage of the Steam Machine,
+everything I've already said about it
+remains true. What Valve designed here
+is an outstanding little desktop cube PC
+that manages to offer up some expansion
+in the form of an M.2 slot and two DDR5
+SODIMM slots, along with reasonable
+repairability through a partnership for
+replacement parts with iFixit, and an
+unassuming design that manages to be as
+quiet as it is adorable.
+>> [music]
+>> The one area where it falls short,
+ironically, is gaming performance.
+But,
+that's not really an issue when I'm
+using it as a workstation. And for
+day-to-day use, it doesn't [music]
+feel slow. And a big part of that comes
+down to the excellent Steam OS software.
+Now, it's worth getting this out of the
+way early. A lot of what I'm about to
+say about Steam OS is really about Arch
+Linux, the KDE Plasma desktop
+environment, or Flatpak, the package
+manager that makes browsing and
+installing applications on Linux very
+App Store-like. [music] But, Valve has
+made meaningful contributions to making
+these things as good as they are,
+including sponsoring upstream
+development. And, maybe more
+importantly, Valve is doing the work of
+curating all of the elements that make
+up Steam OS, and validating the
+experience of how they work together.
+Take, for instance, the switching
+process between the default gaming Steam
+OS interface and the desktop when you're
+looking at here. All it takes is a quick
+reboot-to-desktop mode button, and
+within seconds, Game Scope is gone, to
+be replaced by a lightly customized KDE
+Plasma that is made to be just so
+friendly to Windows refugees like
+myself. I would say that customizing it
+to your liking should take no longer
+than, like,
+10 to 30 minutes. Like, my oddball 6K by
+2 and 1/2K monitor resolution was
+detected immediately. And, while I was
+checking that, I was struck by just how
+simple the configuration menus are.
+Like, why does Microsoft feel the need
+to hide HDR settings within a submenu?
+And for that matter, why is refresh rate
+an advanced option? It's 2026.
+This is more like it. Oh, and by the
+way, thank you for having pointer
+acceleration off by default. Like, duh,
+right?
+Grabbing my frequently used programs was
+painless. Chrome for browsing, Zap-Zap
+for WhatsApp messages, OBS Studio for
+screen cap, VLC, a calculator since one
+wasn't included for some reason, and
+Windows snapping works exactly like
+you'd expect. Actually, better than
+Windows in some respects. Have you guys
+ever had a window that's like stuck
+snapped to a virtual display somewhere
+off screen and thought, "Ah, darn it.
+Now, is it control arrow or is it
+Windows arrow to move it over?"
+Well, on Steam OS, I don't know. Just
+close it and reopen it. A freshly
+launched application will pop up
+somewhere sensible, like, I don't know,
+maybe in the middle of the screen.
+Love it. The whole experience feels
+familiar, but better with thoughtful
+features like wiggling the mouse to
+embiggen it like on a Mac, the ability
+to ping your speakers simply by clicking
+the volume slider rather than dragging
+it. Why did you remove that
+functionality, Microsoft? And, barring
+the odd weird frame drop, well-tuned
+animations that look and feel modern,
+but are fast and subtle enough that they
+don't get obnoxious.
+A recent Samsung One UI update is
+actually the perfect example of the kind
+of animation bloat that Steam OS issues.
+Why are five tiles wiggling every time I
+swipe a notification? That's not to say
+that everything went perfectly. This is
+my desktop setup at work. Like that
+blissful looking mouse pad, by the way?
+Coming soon. lttstore.com.
+Anyway, I ditched having a desktop the
+better part of a year ago because I have
+two desks at our two offices, and it's
+way easier for me to carry all of my
+stuff around with me on a laptop. So,
+I'm a big fan of USBC docking in order
+to hook up all my peripherals and charge
+my battery.
+Well, the Steam Machine has a USBC port,
+and it's pretty high-speed at 10 gigabit
+per second,
+but unfortunately, it is not wired up as
+a display output, nor does it have USB-4
+capabilities to allow it to work with
+Thunderbolt peripherals.
+And this is a great example of the kind
+of thing that can end up
+overlooked in the rush to get an embargo
+day review out, but might come up during
+the weeks or the months that you spend
+daily driving a device later. It's
+unlikely to be a huge issue for you
+since you likely won't be carrying your
+Steam Machine back and forth to the
+office in your backpack, but still, I
+wouldn't have minded a better Type-C
+port or, while we're at it, a 2.5 gig
+network port. I suspect Valve knew what
+they were doing [music] when they
+focused instead on high-speed wireless
+networking and left off 2.5 gig LAN. I
+mean, they do after all run the Valve
+hardware survey, but on a CPU with six
+Zen 5 cores, I should be able to exceed
+gigabit download speeds without buying a
+separate 2.5 gig USB NIC. [music]
+On the subject of networking, you might
+recall that Elijah really struggled with
+accessing network shares in our recent
+Linux challenge series. Mounting network
+locations as though they are a
+physically attached disk is not well
+supported, especially on immutable OSes
+at this time. I'm happy to report though
+that the KDE team has found funding to
+chase down this issue, and I'm also
+happy to report that if your needs are
+less complicated than his, on Steam OS,
+SMB shares are easy to find,
+authenticate, and bookmark for future
+use. Though, I did hit a small snag when
+I was transferring files off my phone.
+First of all, I want to shout out the
+way that I get prompted when I drag and
+drop for whether I want to copy-paste
+cut-paste. I really like that, but what
+I don't like is where the devil are my
+thumbnails? It looks like Dolphin, the
+default file explorer, needs to be
+configured in order to show previews for
+network files, and you can tell it um
+anything under, you know, some given
+size, which fixed it. But I did find it
+to be a little slow to generate them
+sometimes.
+The bigger issue when I was transferring
+files was when I plugged in my other
+phone from Apple.
+Turns out that um
+out of the box, iPhones can't be
+accessed over USB at all. And this is a
+real problem for ingesting video.
+KDE Connect was the most common
+suggested fix, and [music] it's a pretty
+neat piece of software that integrates
+with your iPhone wirelessly to provide a
+more seamless experience. But, when I
+tried to copy like 100-plus files, it
+just
+stopped.
+No obvious errors, no way to pick up
+where I left off, it just stopped.
+[music]
+I suspect the problem is mostly Apple,
+since I've seen the same preparing
+[music]
+hang issue when uploading third-party
+cloud storage providers,
+but it doesn't change the conclusion.
+Copying big files from an iPhone is
+basically unusable without jumping
+through silly hoops, and I ended up
+having to do the transfer on Windows.
+Since I was playing around with file
+transfers, I also found a comically bad
+workflow where Arc was failing to
+extract a Google Drive download to a
+network
+>> [music]
+>> Like, why? Just copy it. And while I'm
+at it, dragging and dropping files into
+Google Drive doesn't work in Chrome for
+some reason. On the plus side, though,
+once I had the files on my NAS at home,
+a quick AI guide had me using Tailscale
+to remotely transfer those files from my
+Steam machine to my work NAS in less
+than 2 minutes. So, say what you want
+about AI, sometimes it really is a total
+waste of sand. It has made switching to
+Linux easier than ever before, because
+what used to be just endless wading
+through outdated Reddit threads or or
+even worse, Steam forum arguments, is
+now usually just a quick prompt and a
+>> [music]
+>> probably helpful if over-the-top Glazy
+response.
+Coming back to that Steam forum
+conversation for a second, though,
+there's another Linux issue, this one
+raised by Luke during our challenge,
+that does not appear to be addressed by
+SteamOS. And that's auto scrolling.
+Windows has this great feature that
+allows you to click with your middle
+mouse in the blank space on a scrolling
+webpage or application and then just
+move the mouse to start a smooth
+continuous scroll. The more you move,
+the faster it scrolls. And it even works
+horizontally for my spreadsheet lovers
+out there. If you've ever experienced
+repetitive strain symptoms in your
+wrist, I'm not a doctor, but you need to
+start using auto scroll right now. It
+majorly cuts down on unnecessary mouse
+movements or scroll wheel scrolls when
+you're reading documents
+and just plain doesn't work properly on
+Steam OS. And you know what, Ryblade?
+Responses like this aren't constructive.
+I'm really happy for you that middle
+clicking to paste text is more useful to
+you.
+It isn't to me. This is a critical issue
+for 66%
+of our last Linux Challenge participants
+and in my opinion, it needs to be
+addressed. Moving on. A couple of years
+ago, we tried to use Steam OS to
+troubleshoot a driver issue on an old
+printer and what I discovered was that
+it straight up didn't have built-in
+printer support.
+Well, fast forward to today and it took
+me just about 30 seconds to go from no
+printer to this delightful booklet of
+wasted paper when I tried to print a
+test page.
+Progress.
+In all seriousness though, with a little
+bit more work, I could have had my
+printer working and when I really tried
+to throw it for a loop and I threw my
+Fuji ScanSnap at it, I got that working
+in less than 3 minutes. [music] Okay,
+the free software I used got a little
+confused trying to save my scans as an
+image rather than a PDF, defaulting to
+bitmaps and then spitting out errors
+about how bitmaps are not supported, but
+PDFs worked. So, progress.
+>> Okay.
+>> And as much as I'm kind of taking the
+piss a little bit, I'm actually serious
+about that. Every Linux issue that I can
+think of over the last 10 years has been
+meaningfully improved since I found out
+about it. Like I remember flagging
+crappy GoXLR audio interface support
+during our first Linux challenge.
+Nowadays, it works as well on Linux as
+it does on Windows, maybe even better
+due to TC Helicon abandoning their
+software support. To be clear, SteamOS
+is not going to be the right choice for
+everyone.
+Um
+>> [music]
+>> the lack of, you know, facial
+recognition through Windows Hello kind
+of sucks, and it's an immutable OS,
+meaning that it kind of resets every
+time you reboot. For a lot of people,
+this won't be a problem, but to show why
+it could be, part of getting my GoXLR
+interface configured [music]
+involved installing utility that was not
+available in a flat pack. So, I did some
+hacky stuff and got it to work, but then
+when I rebooted my system, it caused it
+to stop [music] working. But, while
+that's a downer for me, for gamers and
+application users who want to be
+protected from system-destroying
+modifications, I feel this was a very
+smart choice on Valve's part. And that's
+what SteamOS really boils down to. It's
+not unique. In fact, I was sitting with
+Jordan pointing out how OneDrive isn't
+prompting me to buy a subscription, and
+Edge hasn't asked me today if I'd like
+to switch to it now or later, and it
+occurred to me that there's an easy
+answer to all of that. Windows can be
+configured to not do any of those
+things. And I I really do want to
+explore Windows debloating, but
+I got to confess, I get almost like a a
+PTSD type of response to those
+interruptions at this point.
+Like SteamOS has some annoyances, too.
+Tediously clicking away notifications
+that pile up in the bottom right, that's
+one of them. But, because everything
+about it feels well-intentioned,
+I have [music] so much more patience for
+it. Like by contrast, I feel constantly
+on edge.
+Pun 100% intended. When I'm using
+Windows, just from all the past
+experiences. And And besides, why should
+I have to debloat? Remember I told you
+you could probably have this set up in
+10 minutes? I meant that. A product that
+I pay for should [music] feel
+comfortable out of the box. Do you
+remember when technology was made to
+make our lives better instead of
+existing only to sell us
+I remember. And the dumbest part of this
+is SteamOS totally does exist just to
+sell us And it still manages to be
+that much better than Windows. Okay,
+last thought here. Valve, um can you
+please add a button to default to boot
+up in desktop mode so that I don't need
+to use a terminal command? Uh it was the
+one normal thing I did on this system
+the entire time I was using it that
+required the console. And that is really
+high praise indeed. Just like I will
+praise our sponsor,
+Ugreen. Security camera footage only
+sticks around for so long, and this is
+usually result of limited storage. Or
+maybe you're looking for a way to back
+up all those important videos you made
+on your last family vacation. Either
+way, Ugreen's NAS DXP2800GT
+is a great centralized storage system
+for all your files, images, and videos.
+You can get up to 80 terabytes of
+storage with support for two SATA drives
+and two SSD slots, which is enough for
+tens of thousands of videos. If you just
+wanted to back up security footage, just
+connect ONVIF IP cameras on your
+network, and you get a live view, local
+recording, playback, all accessible from
+a single app. Ugreen even allows you to
+sync other aspects of your smart home to
+your NAS. Don't worry about setup.
+There's a step-by-step guide that's
+beginner-friendly. So, hurry up and grab
+your Ugreen NAS DXP2800GT
+using our link below.
+If you guys enjoyed this video, why
+don't you check out the review? It was a
+lot less focused on the SteamOS desktop
+experience and a lot more focused on
+gaming, which
+was not quite as rosy a picture.

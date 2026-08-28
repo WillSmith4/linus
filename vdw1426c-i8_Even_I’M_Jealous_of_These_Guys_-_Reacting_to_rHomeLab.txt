@@ -1,0 +1,648 @@
+--- Video Title: Even I’M Jealous of These Guys - Reacting to r/HomeLab ---
+--- Video ID: vdw1426c-i8 ---
+--- Language: en ---
+[LINUS]
+We love building home servers, and apparently so do you. They're great. But
+what on earth are you supposed to do with them?
+Okay, you might need the odd virtual machine or storage vault or media streamer,
+and that would explain, you know, something like this. But what is this? And this?
+And this? Y'all clearly either got too much money,
+or you just love your day job managing IT so huggy muggy much
+that you just can't wait to do it some more when you get home.
+I mean, that's clearly the vibe with our first setup here. This looks incredible.
+[JORDAN]
+You spent some time on this.
+You've got a little bit of consumer-level gear down there, an old
+nook and what seems to be just, like, an office UPS. But, like,
+what does he need a Fortinet firewall for at home?
+[JAKE]
+You're like my mate, Kevin. Shout out, Kevin. He loves his Fortinet.
+[DAN]
+Yeah.
+[JAKE]
+Comes with backdoors pre-baked in, baby. (laughs)
+This dude is a total, total dork.
+Like, in a good way, though.
+[DAN]
+This is his toys.
+[JAKE]
+This is his outside. You don't touch grass, you touch cables.
+[LINUS]
+Seems like you're doing good work.
+[JORDAN]
+He's doing interesting stuff.
+[LINUS]
+And I'm doing an interesting segue
+to our sponsor.
+[DAVID]
+UGreen,
+they've partnered with the makers of Genshin Impact to bring you a limited edition
+bundle themed after the character Keenish and his dragon companion, Ahau.
+Learn more about the high performance charging solution it comes with using our link today.
+[JORDAN]
+This is the back of it. Do we have a front picture?
+[LINUS]
+Well, yeah, do we-
+[JORDAN]
+Wait, this is kind of... What?
+[LINUS]
+Is this even plugged in?
+[JAKE]
+This is all zip ties, though. Oh, no.
+[LINUS]
+How do you have this many zip ties for cable management
+and still end up with it looking like this? (laughs)
+Oh, man, you need so many tips,
+tech tips even.
+Don't put your access point on a metal surface.
+[JORDAN]
+Yep.
+[DAN]
+I mean, this looks like a cobbled together rack for learning-
+[JAKE]
+Yeah. Yeah.
+[DAN] which is totally respectable.
+If they're doing it for learning, maybe learn how to not use zip ties.
+[JAKE]
+You can even see that the problem has already
+propagated 'cause these were the first two cables he
+had, and then he had to add a third.
+So he just zip tied over the existing two, plus the third.
+[LINUS]
+Oh, no. Is this in a shipping container?
+[JORDAN]
+In a steel box.
+[LINUS]
+Whoa, buddy!
+Dude, I love it.
+[JORDAN]
+That is awesome. Look at the servers just sitting in the side there on the back shelf.
+[LINUS]
+This is sick.
+[JAKE]
+Yo!
+[DAN]
+Oh, it's got a little workstation, too.
+This is the dream.
+[JAKE]
+Dude, this is, like, so clean.
+[DAN]
+Yeah, look, it's got the tool organizers. Everything's in, like, nice little buckets.
+[JAKE]
+Wait, wait, wait.
+[DAN] This is what I wish our server closet could look like.
+[LINUS]
+I buried 100 meters of fiber up the driveway. Oh, that's awesome!
+[JAKE]
+Yeah, that's the coolest one by far so far.
+[DAN]
+You win.
+[JAKE]
+(laughs) Wait, is there a before and after? Oh.
+[DAN]
+I thought this was a shelf.
+Sorry, I thought you were getting to the post.
+[JAKE]
+No, this is, this is the shelf. (laughs) No, this is the post.
+[DAN]
+Oh.
+[JAKE]
+This is the home lab setup.
+[DAN] This is the whole thing.
+[JAKE]
+This is respectable. He's, he's running Proxmox. A lot of Proxmox out here.
+[LINUS]
+What is your setup, dude?
+[JORDAN]
+What is he doing?
+[LINUS]
+Before and after.
+[JORDAN]
+Oh, is it before or after?
+I mean, it's not much better.
+Is this like a Faraday cage he's built?
+[JAKE]
+Oh. Oh, these might be, like, small cells.
+[DAN]
+They are.
+[JAKE]
+He works in the cellular space and does a
+lot of testing. If you're not familiar, it's basically like your own mini cell tower.
+[DAN]
+Which is extremely illegal.
+[JAKE]
+Well, unless you have
+a Faraday that.
+[DAN]
+Yeah.
+[JAKE]
+I mean, I don't think that's how that works, but...
+[DAN]
+I don't know.
+[JORDAN]
+That is sick.
+[LINUS]
+(gasps) That is so cool.
+[JAKE]
+This is really sick.
+[DAN]
+I'm gonna write this one down.
+[LINUS]
+But why do you have two, what appear to be identically configured
+switches up here? 
+[JORDAN]
+I think they're the same. They're just different labels of different generations.
+[LINUS]
+Yeah, is this, like, a fully redundant, like, high availability setup at home?
+[JAKE]
+So what do you do with all this networking? There is no servers in here. (laughs)
+[DAN]
+Is there not?
+[JAKE]
+There's none. r/Homelab, it's not like r/Battlestation
+where you just, you know what they're doing with it. There's a VR headset there, you know, doing some stuff.
+This is like, "Look at all the stuff I have."
+Guess, b****.
+[JORDAN]
+Wow, that's a lot of storage.
+[LINUS]
+That's a lot of two-and-a-half inch bay storage.
+[JORDAN]
+Wow.
+[LINUS]
+Ugh. So these are like SAS drives. (imitates drive whirring)
+[JORDAN]
+Yeah, the, the frequency in there keeps teenagers away.
+[LINUS]
+Yeah.
+[DAN]
+This one's really clean.
+[JAKE]
+It is.
+[DAN]
+Show me, show me your back fat, but, like-
+[JAKE]
+(laughs) Jesus, okay. He's got a lock. It's where he keeps the drugs, I guess?
+[DAN]
+It's where he keeps the receipts from his wife. "Yeah, it cost me 12 bucks."
+[JAKE]
+You, you spent... Well, it probably did. (laughs)
+[DAN]
+Oh, it's a Christmas lab.
+[JAKE]
+Ah.
+[DAN]
+With better cable management than most of the things that we've seen so far.
+[JAKE]
+And you notice, like, the lack of zip ties.
+[LINUS]
+It's a Christmas tree.
+[JORDAN]
+I mean, that's more use than some of these people are doing with their home labs, it seems like.
+[LINUS]
+I almost wish it was AI, because somehow it's more painful for me that the human
+effort, rather than the electricity,
+was wasted building this.
+[JORDAN]
+This is why your support tickets aren't being answered.
+[LINUS]
+This is your home lab? This is nicer than our infra.
+[JAKE]
+Still technically a home lab, but I think home data center is more appropriate.
+Why are you making me feel inadequate like this?
+[DAN]
+Oh, okay, yeah, I'm, uh...
+[JAKE]
+Dan needs to go to the bathroom for a minute. (laughs)
+[DAN]
+I just need everybody to leave.
+[JAKE]
+Wow.
+[DAN]
+Wow.
+[JAKE]
+What?
+What do you have plugged into this?
+What is all this stuff?
+[PLOUFFE]
+Some of the comments are saying, "Jeff, who is the OP, is the CTO of Surescripts."
+[LINUS]
+Okay.
+[JAKE]
+What are you doing in your house?
+Dude.
+[LINUS]
+Cool.
+[JORDAN]
+Okay.
+[LINUS]
+Oh, I love it.
+Very DIY, very functional.
+[JORDAN]
+Nice and small, out of the way.
+[LINUS]
+Yeah.
+[JAKE]
+Man. Oh, look, see, look, he's got a, a diagram. Wow.
+[LINUS]
+Now we can see exactly what's going on.
+[JORDAN]
+ISO repository.
+[LINUS]
+ISO repository.
+[JORDAN]
+Yeah.
+[LINUS] Sure.
+Very modest, very functional.
+[JORDAN]
+Yeah.
+[JAKE]
+Full view of the home lab. But do... Oh, oh, look, this guy's got captions. Wow.
+[DAN]
+Oh, it's in a built-in.
+[JAKE]
+No way.
+[DAN]
+Oh, that's f***ing sick.
+[LINUS]
+Custom soundproofing for silence and integration with home automation and energy management?
+[JORDAN]
+That's kinda cool.
+[LINUS]
+That's pretty cool. How do you have that much networking in your home?
+[JORDAN]
+Really? You're gonna ask that question?
+[LINUS]
+Hey, look. 
+[DAN]
+This has to be a whole house control or something.
+[JAKE]
+Yeah, like, he's got a smart house. It's all, like, Control4. That's why there's so many Ethernet cables.
+[DAN]
+And it's... He's built it dedicated new.
+[JAKE]
+When they built the house, they put the closet in. This is...
+[DAN]
+You knew what you were about, and I respect that greatly.
+[LINUS]
+Apparently the servers are inaudible.
+[JORDAN]
+Stable 30 degrees Celsius.
+[LINUS]
+Two-and-a-half gig to all rooms.
+[JORDAN]
+That's what you need, a leak sensor above the rack to shut off the AC.
+[JAKE]
+It starts out as, "I want a NAS." This is how he started?
+[DAN]
+I think this is called gateway drug.
+[JAKE]
+Bruh.
+[LINUS]
+Wow.
+What a battle station.
+[JORDAN]
+Yeah.
+[JAKE]
+I've never understood monitor setups like this.
+[DAN]
+No?
+[JAKE]
+'Cause it's too much. You can't, you cannot use that much monitor.
+It's not even efficient. Like, this actually makes you slower, unless you're, like, a stock trader.
+[DAN]
+Aren't those for, like, doing car detailing?
+[JAKE]
+What? Oh, those light bars? Yeah. 
+[DAN]
+Yeah, the, like, the hex lights?
+[JAKE]
+This is just... This whole subreddit is just, like, uh, wealth shaming.
+Like, it actually is.
+[DAN]
+Poor, poor, poor!
+[LINUS]
+That looks awesome.
+[JAKE]
+Uh, is this the same dude?
+[PLOUFFE]
+The CTO. (laughs)
+[JORDAN]
+The same guy?
+[LINUS] Oh, this is this freaking guy?
+[JAKE]
+I understand why this guy is so into it.
+Because he is the CTO of whatever company. So at some point, I'm imagining he used to actually get to do stuff,
+and now he just tells people to do stuff. Or...
+[DAN]
+This is like Linus, uh, who doesn't get to do things around the office
+because he has people for that now.
+And, and this guy goes home and like, "I remember when I started."
+[JAKE]
+Huh?
+[DAN]
+Seven terabytes of RAM.
+[JAKE]
+Huh? What are you doing? When is too much? This!
+you... This is, this is a rhetor-
+[DAN]
+$40,000 ago.
+[JAKE]
+This is a rhetorical question. 
+[LINUS]
+15,000 watts? 
+[JORDAN]
+What?
+[LINUS]
+What are you even doing?
+[DAN]
+I need to, like, check myself before I end up like this.
+[JAKE]
+75 to 90% of it is off most of the time. So, he just... He just has it.
+[DAN]
+Yeah, I have a home lab.
+(laughs)
+[JAKE]
+But I, I don't use it, but I have it.
+[LINUS]
+48-node cluster in the garage?
+[JORDAN]
+Whoa.
+(laughs)
+On $20 shelves.
+[LINUS]
+Uh, yeah, with $2 power strips. (laughs)
+[JORDAN]
+Oh, my goodness.
+[LINUS]
+The shelves are not the-
+[JORDAN]
+How have they not melted? 
+[DAN]
+Now, that looks like something that I would build.
+[LINUS]
+Spoiler, it doesn't perform great. (laughs)
+[JORDAN]
+Self-destruct after 20 to 24 nodes.
+[LINUS]
+I mean, this is a way of finding that out.
+You use cheap, old hardware, you try stuff and... Hey, at least we know what this was actually for.
+[JORDAN]
+He actually did something with it.
+[LINUS]
+Yeah.
+I love it, then.
+[JORDAN]
+Yep.
+[LINUS]
+Officially love it.
+Whoa! Designed my own storage chassis with 56 drive bays.
+'Kay, that's pretty cool.
+[JORDAN]
+Nice.
+[LINUS]
+This is some Frankenstein-level stuff. I love it. That is pretty sleek for a custom case.
+[JAKE]
+Th- this is really sick though. I mean-
+[DAN]
+Yeah, I wanna do that.
+[JAKE]
+I have, I have had thoughts of doing something like this so many times, and I've kind of
+been surprised that nobody else has done it.
+The big thing is the connectivity. 'Cause you can make something that's, like, mostly 3D printable.
+You could make a 3D-printed drive enclosure,
+but how do you connect them all? And this guy made some custom PCBs for it.
+That's not something that you can 3D print.
+[DAN]
+No.
+[JAKE]
+At least not in, in its entirety.
+[LINUS]
+No need to pay for birth control anymore.
+[JORDAN]
+Oh, my.
+[LINUS]
+Are you sure?
+Are you sure? Because when she comes over and sees this, she might be like, "Wow, that's a big scope."
+[JAKE]
+Siglent. We've got a
+digital storage oscilloscope. We've got a- another oscilloscope. We've got a- an-
+[DAN]
+Oh, there's another HP, like the vintage HP stuff.
+[JAKE]
+This is a spectrum analyzer.
+[DAN]
+That is, that is, like, the best stuff.
+National Instruments as well. Oh, my God.
+[JORDAN]
+Oh, this is interesting.
+[LINUS]
+This looks like a toy.
+[JORDAN]
+That is super cool.
+[LINUS]
+Monty...
+[JORDAN]
+3D printed mini-rack.
+[LINUS]
+What am I even looking at?
+[JORDAN]
+So, power supply on the side there.
+[LINUS]
+Yeah.
+[JORDAN]
+A whole bunch of Pi computer modules, maybe?
+[LINUS] It's, like, RasPis?
+Yeah, server rack for Pis. That's so cool.
+And some Intel NUCs as well, seven inches wide. So, it's only about this big,
+which is a perfectly okay size.
+[JAKE]
+I'm no hardware engineer, so this is likely a fire hazard. 
+[DAN]
+I am feeling very inspired.
+[JAKE]
+Right? To do stuff. What are you gonna do with the stuff though, Dan?
+[DAN]
+Well, I mean, one of them is a machine learning server,
+and I use it to learn full-stack dev and Prox-Mox and stuff like that, so... And then, of course-
+[JAKE]
+So, what you're saying is-
+[DAN]
+Piracy. (laughs)
+[JAKE]
+Okay. (laughs)
+[DAN]
+Everything always comes back to piracy.
+[LINUS]
+Is this a little lighting rig?
+JORDAN]
+This little lighting truss is interesting.
+[JAKE]
+Whoa!
+[DAN]
+That is hot.
+[JAKE]
+This is kinda up your alley too, eh?
+[DAN]
+Yeah. He's got the, um, the-
+[JAKE]
+Yep. Mm-hmm.
+The, The that.
+[DAN]
+I wanna do that.
+[JAKE]
+Truss. 
+[DAN]
+I've never even considered doing truss.
+[JAKE]
+Yo!
+[DAN]
+Whoa.
+[JAKE]
+What a f***ing nerd. He's using the truss to mount his monitors.
+That stuff's expensive.
+[DAN]
+Yeah, it's f- pretty... Yeah, uh-
+He's got RODE cases.
+That's all audio equipment.
+[JAKE]
+Yo!
+This is what Dan wishes he was.
+[PLOUFFE]
+Don't forget to plug the merch.
+[LINUS]
+Oh, right. Uh, lttstore.com.
+The, the hat.
+[JORDAN]
+And the shirt.
+[LINUS]
+Oh, yeah, and the shirt. It's just a blank black shirt, but it's nice.
+[JAKE]
+It's a Pi cluster. It's a Kubernetes Pi cluster.
+Uh, see, I love these things. They're so cute when people do Pi clusters. They're not
+cost-effective in terms of, like, the performance
+per dollar, in any way, shape, or form.
+[DAN]
+Yeah, but they're performance per square foot.
+[JAKE]
+Nope, still not that.
+[DAN]
+Oh.
+[JAKE]
+Yeah, they're just cute.
+[JORDAN]
+Are they sharing the heat sinks between, like, two machines each?
+[LINUS]
+And it looks like they just
+took these heat pipes
+and just friggin'
+sent it on here? 100% unnecessary work, the best kind of work.
+I could
+just put a fan on it.
+[JORDAN]
+But why?
+But why do that when I could-
+[JORDAN]
+I have these heat sinks.
+[LINUS]
+Exactly, and these heat pipes. And I've always wanted to learn how to bend heat pipes.
+[JORDAN]
+Yeah.
+[LINUS]
+I'm in your head.
+(laughs)
+I get you. I see you.
+[JORDAN]
+I have been you. 
+[JAKE]
+Home lab meets battle station. Ey!
+[DAN]
+That's cute. I love it.
+[JAKE]
+That, that is, that's sweet.
+[DAN]
+And the desk lighting, desk lighting matches the rack lighting.
+[LINUS]
+As long as this isn't too loud, I love this setup. Wait. Okay,
+help me.
+[JORDAN]
+Wait, is that an Alienware?
+[LINUS]
+You're a home labber. You bought an Alienware desktop?
+[JAKE]
+Mobile home lab. Okay, sick.
+That is a very rugged crate.
+[DAN]
+That looks military.
+[LINUS]
+(laughs) That's pretty cool.
+[JORDAN]
+That's cool. Little 4U or so?
+[LINUS]
+Yeah.
+[JAKE]
+Working overseas for the next year and had to miniaturize, most of my normal setup 
+so I can take it with me.
+[DAN]
+To do what with?
+To do what with?
+[JAKE]
+It's like a laptop, but 100 pounds. (laughs)
+[DAN]
+Why?
+[LINUS]
+What's a grandpa home lab?
+[JORDAN]
+Whoa, that's ancient.
+[LINUS]
+Oh, that is a grandpa home lab.
+Early '90s?
+Maybe mid-'90s?
+[JORDAN]
+Yeah, maybe late '80s even.
+[LINUS]
+No.
+[JORDAN]
+Are those five-inch bays?
+[LINUS]
+The color's not right for late '80s.
+[JAKE]
+It was EOL in 2007.
+Yeah, this is ancient. It's probably older than me.
+[JORDAN]
+Is there a lab here somewhere?
+[LINUS]
+I think so.
+[JORDAN]
+Oh, there's a monitor.
+[LINUS]
+There's some networking.
+Um, there's definitely some servers.
+[JAKE]
+Oh, my God. This is me. This is what I'm... Well, I'm not this bad, but I'm, I'm close to this bad.
+There is stuff actually running in here. Oh, God.
+[LINUS]
+You know who I think can help you with this, though?
+[JORDAN]
+(laughs)
+[LINUS]
+Our sponsor.
+[DAVID]
+Ugreen.
+Travelers, hop into the world of Teyvat
+now for even longer, thanks to Ugreen's charging solutions.
+They've partnered with the makers of Genshin Impact to bring you a unique bundle themed after Kinich,
+the five-star Dendro DPS character, and his dragon companion with an attitude problem, Ahao. 
+It's got an output of up to 100 watts through a single port,
+or up to 130 watts if you're charging two devices at once.
+It even has a TFT display for you to check your charging status
+and remaining battery life. The bundle also comes with a 65-watt Nexode GaN charger
+that can charge three devices at once, a MagFlow 3-in-1 Qi 2 certified wireless charging station,
+a 100-watt USB-C cable, and a cable tie organizer. What more could you want?
+So, whether you're logging in on the go
+or sitting comfortably on your couch, the Ugreen Genshin Impact Kinich bundle
+can keep you adventuring for longer.
+Pick up one using our link and get up to 30% off. And check out their massive giveaway while you're at it.
+[LINUS]
+If you guys enjoyed this video, make
+sure to check out the one where we looked at r/TechSupportGore. That was a whole pile of nightmare.

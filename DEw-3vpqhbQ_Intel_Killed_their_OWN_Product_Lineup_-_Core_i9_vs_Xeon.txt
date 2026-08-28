@@ -1,0 +1,297 @@
+--- Video Title: Intel Killed their OWN Product Lineup - Core i9 vs Xeon ---
+--- Video ID: DEw-3vpqhbQ ---
+--- Language: en ---
+if we look back intel's high-end desktop
+or hedt lineup has for the most part
+been pretty clearly segmented from their
+mainstream lineup it's enjoyed
+processors with higher core counts and
+larger caches and the motherboards have
+had more ram slots taking advantage of
+the bandwidth and capacity benefits of
+hedt's beefier memory controllers
+and of course on each edt workstation
+users have been able to count on being
+able to install a greater number of high
+bandwidth pci express devices without
+running into bottlenecks
+but
+i would actually make the argument that
+in the current environment
+intel has actually damaged if not mostly
+destroyed the value proposition of their
+own entire high-end product stack
+so what happened exactly
+i will tell you
+after this message from our sponsor
+thursday boots thursday boots is a
+bootstrapped startup haha that
+handcrafts boots using high quality
+materials and sells them at honest
+prices check them out at
+thursdayboots.com
+forward slash ltt
+contrary to what you might think you can
+wear them on casual fridays
+[Music]
+intel had a really good thing going in
+the absence of any competition they were
+able to stick with quad-core processors
+for consumers for 10
+years making the argument that well
+mainstream workloads like gaming ah they
+don't need more cores and anyone who
+does need more course they've probably
+got real work to do and they can justify
+ponying up for hedt
+but then
+amd happened getting eight true cores
+with ryzen at the beginning of 2017 was
+a shock for the industry and i don't
+blame you if you've forgotten that eight
+core rising started at
+329 us dollars with performance that
+compared favorably to intel's hedt
+processors where eight cores at that
+time was going to cost you over a grand
+now intel responded to that threat and
+they met amd's high-end threadripper
+lineup head-on by dramatically
+increasing the core counts of its atdt
+lineup from 10 in the previous
+generation all the way to 18 with their
+7000 series core i9 cpus
+but that wasn't enough
+while mainstream core i7 was still the
+clear leader in single threaded
+workloads for anyone who did anything
+other than just gaming on their machine
+consumer ryzen had a huge price
+advantage thanks in part to its
+affordable motherboards
+so intel finally had to bump their
+consumer chips as well
+first came the six core core i7 8700k at
+the end of 2017. now it didn't quite
+bridge the gap in budget workstation
+performance with ryzen but it did reduce
+amd's lead somewhat and thanks to its
+superior single threaded performance it
+kept intel on top for gaming and some
+other key workloads then fast forward
+another nine months and we got the core
+i9 9900k
+the first intel branded a core consumer
+cpu and the first cpu ever on intel's
+mainstream platform with core i9
+branding along with the core i7 9700k
+also eight cores but without smt or
+hyper threading technology
+and then with those cpus we've got the
+real reason that intel has been
+sandbagging consumer core accounts for
+so long
+because the hedt lineup has been
+traditionally based on intel's
+workstation and or server platform
+where by the nature of these markets
+tech actually tends to move a little
+slower it has tended to lag behind their
+consumer processors architecturally
+sometimes as much as by two generations
+so compounding this performance
+disadvantage is the fact that hedt
+processors don't hit such high clock
+speeds due to power or thermal
+constraints and that they don't have an
+onboard graphics processor which over
+the last five years in particular has
+come to act as a co-processor for
+certain workloads on the consumer chips
+so we're at a very interesting
+crossroads right now
+think about it when we benchmark cpus
+for our reviews or whatever we tend to
+go out looking for workloads that help
+us demonstrate the potential difference
+in performance from one chip to another
+but in the real world how many
+workstation tasks like even workstation
+tasks do you actually perform in the
+course of a workday that require more
+than eight cores
+and of those how many of them can't be
+gpu accelerated in some way
+that is the ace up the sleeve of
+consumer chips and we'll be
+demonstrating that using the platforms
+you're looking at so with consumer chips
+you now have up to 16 threads enough to
+handle h.264 encoding without breaking a
+sweat and the same goes for light
+rendering for your 3d modeling and cad
+applications along with other
+traditionally cpu intensive tasks and
+this is especially true if you have a
+gpu that can be used to accelerate them
+so just look at how little our high-end
+desktop cpus affect spec view perfure
+it's basically just run to run variants
+in most scenarios in fact what's really
+interesting here is that our mainstream
+processors enjoy a significant advantage
+in applications like solidworks which is
+a traditionally workstation workload
+thanks to their much higher clock speeds
+this is again apparent in the case of
+adobe premiere where as we've tested
+before
+more cores does matter but only to a
+point so here we've reached that happy
+medium where the thread count the
+superior per core performance and the
+integrated graphics of the core i9 9900k
+put it in a league of its own
+way out ahead of intel's own hddt chips
+even though some of them have more cores
+i mean
+this is amazing when you recall again
+that just two years ago we were stuck
+with four cores on intel's consumer
+platform and had to pay a huge premium
+to get six or eight let alone the 10
+core 6950x that actually cost more by
+itself than the entire mainstream test
+bench that we are running here because
+remember the difference in cpu price is
+just part of the story the price
+difference between the platforms
+themselves can also be significant so
+all it'll take now is for amd to
+continue to press the advantage of their
+modular cpu design and push core counts
+even higher with zen 2
+and then
+assuming that intel follows suit and we
+know by now that they will have to
+the likely result we think is going to
+be the contraction and eventual
+disappearance of the traditional hedt
+lineup from intel like think about it
+for light workstation use honestly apple
+hit the nail on the head with the imac
+photographers haven't really needed
+powerful workstations for a very long
+time
+now in video production hedt has offered
+clear performance improvements even as
+recently as two to three years ago and
+has also leveraged the increased pci
+express bandwidth with expansion cards
+like red rocket accelerators
+but gpu compute has eroded the market
+for devices like that very significantly
+i mean how many expansion cards do you
+have in your system
+so we're not saying that chips like
+thread ripper and intel's own high core
+count cpus won't continue to have a
+place in desktop workstations there are
+workloads for them
+we're just saying that the use cases for
+those chips are not very mainstream
+anymore and that hedt is the wrong
+product for those kinds of customers and
+the reason is ecc memory support
+ryzen supports ecc from the ground floor
+all the way up to threadripper2 which
+makes it perfect for an entry-level
+workstation that has a need for ecc
+by contrast intel has desperately clung
+to the paradigm of removing ecc from its
+consumer and hedt processors to force
+anyone doing more mission critical work
+to spend still more on a xeon
+that obviously isn't going to last so
+the bottom line is this
+we were wrong when we did our review of
+the xeon w
+we said xeon w had no reason to exist
+with only ecc to differentiate it from
+hedt because the performance was the
+same but actually hedt has no reason to
+exist if it doesn't support ecc because
+it's getting eaten away at from both the
+bottom and the top by intel's own 9000
+series consumer chips and amd's
+threadripper so here's our new proposed
+lineup
+you continue to expand the consumer
+chips with more cores when possible but
+don't compromise single threaded
+performance that's still your key
+advantage in certain workloads like
+gaming and solidworks then once that's
+done you replace the high core count
+lineup wholesale with xeon w so that's
+the lower end single socket only
+workstation z online and while you're at
+that you get your head out of your butt
+when it comes to the pricing of those
+chips they should end up in line with
+the core i9s that they will replace
+that way you cut out one entire platform
+to support which makes life easier on
+marketing teams and board partners and
+consumers now i suspect intel won't take
+my advice they do like making money
+after all but there may come a time when
+it's absolutely necessary just like
+they're eventually going to have to
+bring coffee lake refresh to their lga
+1151 xeons threatening even xeon w
+but that's a conversation for another
+day
+for now the bottom line is this let's
+give credit where credit is due amd
+brought more course to the table and
+intel responded in kind so there has
+never been a better time to build a
+value-oriented desktop machine that can
+do serious workstation work and if this
+is what the death of hedt as we know
+looks like then i am super okay with
+that
+tang is the mobile carrier that's
+focused on customer service and customer
+satisfaction when you call ting you
+don't speak to a robot you get put
+through directly to a person and it
+doesn't cost extra you pay only for what
+you use with the average ting bill
+coming in at just 23 a month per device
+and they've got lower mobile data rates
+than ever at just 10 a gig beyond the
+second gig and if you're stuck in a
+contract and you switch to ting they'll
+actually cover 25 of your cancellation
+fee up to 75 so head over to
+linus2018.ting.com
+we're going to have that linked below
+and try out their savings calculator you
+enter your last couple bills and how
+much you paid and find out how much
+you'd save on ting then when you sign up
+with our link you get 25 bucks in
+service credit or towards a new device
+sweet right linus2018.ting.com
+down there so thanks for watching guys
+if this video sucked you know what to do
+but if it was awesome get subscribed hit
+that like button or check out the link
+to where to buy the stuff we featured in
+the video description
+also down there is our merch store which
+has cool shirts like this one and our
+community forum which you should totally
+join

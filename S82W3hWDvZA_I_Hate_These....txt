@@ -1,0 +1,838 @@
+--- Video Title: I Hate These... ---
+--- Video ID: S82W3hWDvZA ---
+--- Language: en ---
+Our production team has a major problem.
+Every SD card on this wall is going to
+die and I have no idea when. And the
+most frustrating part is that it didn't
+have to be this way. See, at one point,
+premium digital cameras used compact
+flash, which was faster and more
+reliable than SD, but it was more
+expensive. And while consumers love
+spending money on shiny fancy new
+camera, they hate blowing money on
+expensive storage. So, ultimately SD won
+the format war, which is really bad.
+See, when they're empty, SD cards, even
+the fast premium ones, are among the
+cheapest solid-state storage that you
+can buy. That was the whole point. But,
+as soon as you put a few hours of
+footage on them, suddenly they're worth
+the sum total of every hour that every
+person put into that production. And
+when those now very valuable SD cards
+die, it can be devastating. Now, there
+is a way to proactively measure the
+health of an SD card. It's just that,
+ironically, it involves writing a whole
+bunch of data to it, which
+is kind of like measuring a person's
+lung health by having them smoke a
+carton of cigarettes.
+There is progress on this front. The
+latest SD Express cards can be equipped
+with smart monitoring, which tracks
+health metrics like power on time and
+total drive rates, but to this day,
+nobody has implemented it and we need a
+solution now.
+Now, if you ask around online, the
+conventional wisdom is, "Well, those are
+consumables. You should just junk your
+SD cards every few years and buy new
+ones, even if they're functioning well."
+BUT, WHEN YOU GOT THIS MANY CARDS, it
+seems pretty wasteful, doesn't it?
+That's where Compact Flash or CF Express
+comes in. If you're in the industry,
+you're probably already familiar with
+these cards because they are quickly
+becoming the standard for filmmakers
+around the world and for good reason.
+But, we have actually put off
+transitioning to them because A, they've
+traditionally been very expensive, and
+B, as soon as we switch to these, we
+also need to look at every other part of
+our footage management chain from card
+readers to networking. But,
+I think, for a couple of reasons, it is
+finally time.
+Just like it's time to check out this
+message from our sponsor.
+>> Saley, they offer eSIMs for over 200
+destinations, and you only need to
+install it once. Stay connected with
+ease and convenience next time you
+travel. You can save 15% by using code
+LTT at checkout, or click the link down
+below.
+>> Before we start
+Before we Before we start reorganizing
+this, we should probably No, okay.
+Before we
+Before
+Before we organize this, I do have a few
+questions. When was the last time we
+organized this space?
+Yep.
+Yep. I'm just trying to wrap my brain
+around the current system. So, Shawn is
+relatively new, so he just has
+a squiggled spot to put all of his
+in-use SD cards. But, also, Shawn's
+actually been here a while.
+So, he actually has a spot over there.
+>> Yep. Yep. But, guess what? Guess how
+many Shawns we have working here?
+>> Yeah, but do they all check out SD
+cards?
+>> Maybe three of them do.
+>> Three of them do. Okay.
+>> What is PC?
+>> I think that's PL for Peter Lee.
+>> Oh, man, do not use Sharpie ever.
+>> Yep. Yep. That was Mark.
+>> That was This is in Sharpie.
+>> Yep. That was Mark.
+>> So, you're saying Mark
+marked the board.
+>> Mark marked Mark the board.
+>> it all up.
+Okay.
+This is clearly part of the project
+today.
+This battery organizer seems
+well-intentioned.
+>> This is It's the best battery charger
+we've had in a long time.
+Dead battery. It sorts it out. Pretty
+cool. Oh.
+>> Oh, really?
+>> Super dead battery now.
+>> Oh, so it just like craps out ones that
+are like bad bad?
+>> Yeah, yeah, yeah. Really cool.
+>> I noticed it's nowhere near the battery
+charging cage.
+>> Yeah, that also needs love over there.
+>> [laughter]
+>> You guys are aware that we have like
+headphone budget, right?
+>> [laughter]
+>> That also needs love.
+>> The state of this particular pair of
+headphones.
+>> Yeah.
+>> Pretty [laughter] rough. You know what?
+This I don't even actually mind.
+>> This was kind of the intention, but I
+couldn't help noticing these are not the
+workstations we gave you guys.
+>> Yeah, they gave us standardized
+workstation.
+>> Right, you guys had thread rippers
+before.
+>> We had thread ripper before? What do we
+have now?
+>> These are just our standard
+workstations, like you said. These are
+just
+>> I did just say it. Sorry.
+>> I think these are [laughter] 12 gen.
+Oh, lordy. We also used to have fiber
+optic networking over here. Is that
+before your time?
+>> Yeah, it is before my time. Do you
+actually not know any of this?
+>> No, I don't. I mean
+I feel like
+>> it's still there.
+>> Yeah, actually you can get a shot of
+Don't climb it, please. [laughter]
+Please don't do this.
+>> Fine.
+>> He's getting a He's getting a fist bump.
+>> I got it. I found it.
+>> You found it. Perfect.
+>> What the hell happened here?
+>> [laughter]
+>> That's raw.
+>> What happened to this?
+>> That needs some love, too. Don't look at
+it.
+>> No, don't touch it.
+>> Oh, don't touch it.
+>> This is what it's supposed to look like
+back when it was Yeah, there we go.
+>> This is why we can't have nice things.
+>> But, we're going to try anyway as part
+of our little project today reorganizing
+the space. Oh, you guys just used
+double-sided tape. You just like VHB'd
+this. You know, we sell an entire
+magnetic cable management line. Bottom
+line, as part of the reimagining of this
+space, there's both some workflow and
+some ergonomic challenges that I think
+we could probably address. We also had
+some issues with the systems themselves.
+Well, at least that's what the camera
+department was telling me.
+You guys are having issues like Windows
+Explorer crashing or your ingest station
+crashing, but you were also complaining
+about how you'd be the last ones to
+leave after a shoot because it just took
+so doggone long to transfer all the data
+from your SD cards to [music]
+the server.
+>> Very true.
+>> So, more card readers, faster card
+readers, faster networking,
+>> better ingredients, better pizza.
+>> And just general organization.
+>> And a lot of luck.
+>> And [music] luck.
+>> Since we're pulling these computers out
+of here, there were a few ideas that we
+threw around for potential upgrades.
+Like, why not move to Thunderbolt 5? In
+particular, on something like the Mac
+mini. I don't think that there is a
+better price to IO ratio on the market,
+at least as far as speed's concerned.
+But also, Apple in their infinite wisdom
+doesn't make computers with expansion
+slots anymore, so
+high-speed networking was going to be a
+major bottleneck, or it was going to be
+a major unnecessary expense.
+>> How you doing over there?
+>> The dust, [laughter] dude.
+>> I didn't even see the front of these
+things.
+>> What the What are you doing, BRO? WHAT
+IS THIS?
+>> WHY NOT?
+>> HE'S JET-LAGGED. HE CAN'T THINK TODAY.
+>> WHY NOT?
+>> WOW, what a good cleaning.
+>> Another thought we had was replacing
+these with like small form factor PC
+servers, which could help with
+reliability, but
+if you're looking for compact, quiet
+server hardware, it does exist, but it's
+not common and not cheap. And besides,
+our standardized workstations are
+already pretty reliable. 12600K CPU is
+fine. And if we just pull the GPUs out
+because it turns out we don't need that
+for spot checking footage at all, then
+we can just replace those cards with
+these ConnectX-6 network cards, which
+will give us 25 gig networking.
+Just perfect for faster transfers to the
+server, which um by the way, was totally
+what we had before. So, times a flat
+circle. Technically, if we really want
+to, we can twin these. Yes.
+We don't really want to, though.
+>> Well, some people want to.
+>> Do they? Who wants to do
+>> I would like to. Why not?
+>> If it's anything like every other
+network bond we've ever used, then it
+will be working for like a couple
+months, and then it will not be working
+for some reason, and no one will ever
+fix it.
+>> Just like our ingestations.
+>> So overbuilt. This is a 5060, right?
+>> It's a 3050.
+>> We've got a lot of those.
+>> Thing is that mine's this big, but it
+does not get hard anymore.
+>> [laughter]
+>> Glenn, you're so helpful.
+>> Hey, Glenn's just making annoying noises
+so that the editors will have to deal
+with.
+>> Glenn's the type of guy that leave
+garbage at the movie theater. You're
+like, "Well, there's somebody's I'm
+[laughter] keeping them employed, you
+know?"
+>> we're keeping them employed.
+>> Someone's got to do the job.
+>> to be that guy.
+>> There's another time flat circle thing
+here. I was informed in the lead-up to
+this that, "Oh, it'd be great if we
+could move the ingestations right next
+to the server room. That would mean
+shorter cabling runs, and it's just so
+convenient." I was like, "You know
+that's where they used to be, right? And
+exactly the reason that that's why they
+used to be there. Did you guys know
+that?"
+>> I've heard it from you about 10 times.
+>> That's because every time someone brings
+up moving them back there, I'm like,
+"Come on!"
+>> Then why'd you let those past idiots
+make the decision to move them over
+here?
+>> Yeah.
+>> We hate the past idiots.
+>> Yeah.
+>> No, we love past idiots.
+>> No, we love past idiots.
+>> past idiots.
+>> Yeah. Where are you going?
+>> Uh I'm seeing if I have a key for the
+server room. I don't.
+>> Yeah, you should have access to like
+everything.
+>> Oh my god, I have to sign in again. I
+don't know if it's our IT team or if
+it's Ubiquiti,
+but off with that
+>> Yeah, those present idiots.
+>> we're in. Man, I haven't been in here in
+ages.
+>> They completely redid this. That's wild.
+There's no networking in the back
+anymore. Everything's patch panel, and
+in order to do that,
+>> [laughter]
+>> THEY HAD TO PUT COUPLERS ON EVERYTHING.
+AH, maybe I shouldn't have looked.
+>> I'm going to need you guys's help to
+figure out sort of where you want to put
+all this stuff.
+>> This is going to move to where the old
+ingestations going to be.
+>> Okay, so I do I just start moving stuff?
+>> Yeah, let's go.
+>> Okay. All right.
+I can do that.
+OH YEAH, I'M GOING TO OH GOD.
+BRO, IT HIT EVERY EXPENSIVE thing on the
+way down.
+>> [laughter]
+>> Who puts this stuff up?
+>> You don't like our art?
+>> I see stuff like that and I go
+I paid for someone to take that picture.
+>> see Glenn over there?
+>> I paid for someone to print it, and I
+paid for someone to put it up.
+>> No, that was digital. He didn't pay
+nobody nothing except for the service
+that we pay monthly for to keep that up,
+but [laughter]
+>> The other part of Linus that sees it is
+like, okay, that's that's cool, you
+know. We have a culture where even
+people who don't work anymore, I can't
+walk around the office for an entire day
+without finding a dentist sticker
+somewhere. And then I it actually warms
+my heart. It legitimately does.
+>> Yeah, we can Oh, THAT.
+I'M LINUS.
+>> [laughter]
+>> ARE WE GOING TO HAVE ANY COMPUTERS over
+here anymore?
+>> No.
+>> Okay, so network cables will go.
+At least not for another few years, and
+then someone's going to come up with the
+brilliant idea of moving computers over
+here again, and I will explain that we
+used to have them there, and they'll go,
+oh yeah, but this is
+this is a really good idea. We should
+definitely do this, and I'll go, okay.
+Can totally come on.
+Yeah.
+>> You were on that
+Adam.
+Adam.
+>> There you go.
+>> Yeah.
+I would.
+>> Approved.
+>> Why do we need the wood?
+>> We don't. All right, no, well It's heat
+conductive. Okay, the reason I like the
+wood is it doesn't bang and creak and
+stuff like that.
+>> Okay, well then let's get the white
+let's get the metal stuff out. Nice.
+>> Cuz it yeah, it doesn't creak.
+>> So, my plan
+is that the computers are going to be
+behind the monitors.
+>> Where's the keyboard?
+>> [laughter]
+>> Well, that's a great question. Here, let
+me show you. Well, Glenn, we got these
+keyboard
+>> Woah.
+>> trays. This is a slide out keyboard
+tray. It's going to mount underneath THE
+DESK.
+AH.
+>> [laughter]
+[sighs and panting]
+>> SO, YOU'RE GETTING A FIST BUMP.
+>> ARE WE GOING TO KEEP everything to the
+side, or are we going to center
+everything?
+>> We're going to keep everything to the
+side because this is where we're going
+to have all of our
+>> [music]
+>> actual ingest, like our card readers and
+stuff.
+>> All right. Okay.
+>> to have a dock for the tentacles as well
+as our card readers.
+So, they'll all be easily accessible
+here. Basically, you shouldn't have to
+like
+interface with the computer.
+>> That's what I That was my next worry.
+Was like, we use a lot of these cables
+to put the tentacles or the SD card
+readers in.
+>> You're not going to believe what we made
+for you.
+>> Oh.
+Oh.
+>> [music]
+>> Does it go in that?
+>> I hope so.
+>> I don't believe it does.
+>> That's what it says.
+>> You got a supervisor and a manager.
+>> [laughter]
+>> Two guys looking at it confused at the
+instructions while the one guy who
+understands it is actually doing the
+stuff. I was thinking we needed more
+managers here. I just want to make sure
+that I want to be able to track
+>> if the keyboard is going to be able to
+be under here. Just can we put that in
+our table?
+>> I I don't like the idea of the keyboard
+tray at all.
+>> You know what? Get rid of the keyboards,
+actually.
+>> I ran this past you. I sent this I sent
+this up to Glenn. Did Glenn not send it
+to you?
+>> Who's Glenn? Who the hell is Glenn?
+>> All right. Who got the drill?
+>> That's right in front of you.
+>> I don't want to do it. Power tools scare
+me.
+Yeah. Give her. Strip the out of
+it. We're never getting this out.
+They couldn't have chosen a a more
+slippery like material for this.
+>> I mean, well, that was the intent. It is
+a mouse pad, after all.
+>> Oh my.
+>> Did you break it somehow?
+>> Oh my goodness.
+>> Oh, it rotates?
+>> Is it supposed to do that?
+>> That's cool.
+>> I had a feature I did not know it had.
+>> Yes, it's supposed to do that. Okay.
+>> We got extensions, baby.
+>> Oh, yeah. So, we've got this huge tray
+full of USB-C extensions through hubs,
+and it's all for these. These are
+Tentacle Sync Track E's, and they serve
+a few purposes for us. Uh one is that
+they make it really easy to synchronize
+our audio with our video using timecode.
+Another is that they record
+higher-quality audio than what goes
+straight into our camera. And then the
+third, actually you can see it in action
+right here, is that by daisy-chaining
+through the Tentacle Sync into our
+wireless pack, we have redundant
+recording. So, if there's ever some
+interference on the wireless, then
+we know we have the clean copy on the
+Tentacle. And if a Tentacle ever fails,
+or a microSD card, and then and then and
+then and then ever fails right there,
+then probably we have the track that was
+going into the camera. But,
+getting audio off these and charging
+them is a hassle. So, we made these
+3D-printed docks. It's just so
+convenient.
+Data
+is here. So, this could kind of go here
+without too much work.
+Have you seen this bin?
+This is nuts.
+>> How many CFE cards did we buy for this?
+>> We bought about 10, but then Lexar heard
+about what we were doing, and they
+decided to send us over a bunch of extra
+stuff as well as one of their Pro
+Workstation docks. Shout-out Lexar.
+>> There's more SD cards, dammit.
+>> Yeah, they they didn't realize that we
+were trying to get away from those.
+>> [laughter]
+>> Oh, they sent the SD cards.
+>> Yeah, we didn't order those. But, if we
+were going to buy SD cards, we may have
+bought them from Lexar.
+>> [laughter]
+>> All right. Let's talk Let's talk about
+the thing that we actually did buy. This
+workflow dock.
+>> We already had one of these, but it's
+only usable on one ingest station at a
+time. And while we did have other
+multi-card reader docks, not all of them
+do a great job of
+having the modules stay in when you try
+to pull your card out.
+>> We did have some creative solutions for
+that, like putting tape around them, but
+then they get really stuck. So, we
+thought, you know what, we're just going
+to get another one of these Lexar
+Professional Workflow Readers. This is
+the same one I actually unboxed on Short
+Circuit.
+>> The camera guys fell so in love with it
+that they were begging for a second one.
+>> Really?
+>> Yeah, because
+>> They know they don't have to beg for
+things, right? Like if you guys need
+something for work, you can just
+requisition it.
+>> Don't tell me don't tell me this.
+>> The different bays operate at different
+speeds. So, you've got four 10 gigabit
+per second bays and two 40 gigabit per
+second bays and it actually supports
+Thunderbolt daisy chaining as well. So,
+in theory, if six bays wasn't enough, we
+could add more bays in the future. So,
+we're still going to use SD cards for
+some stuff. So, we do still have a few
+SD readers, but the more interesting
+ones are of course
+our CFexpress 4.0 type A modules.
+That's what I actually love about these
+types of
+Where is it? Oh, yeah. So, some of them
+were taken.
+Some of them were taken.
+>> Yes.
+>> For CES.
+So, the interesting thing about these is
+that they act as their own separate like
+they're fully self-contained as a
+module. So, you can use them as just a
+Thunderbolt module.
+>> Those aren't the ones though. I think
+this one's on my desk.
+>> This is actually a very neat function of
+these things.
+Return to camera den.
+>> Please, please do.
+>> We're thinking for now this is going to
+be approximately our loadout. So, at the
+end of the day, the shooter can load up
+all the cards that they shot on the main
+camera and then while also having up to
+five regular SD cards and you know,
+maybe a micro SD card if they really
+need it for
+you know, like action cams or you know,
+extra cameras.
+>> Oh god.
+What kind of exit?
+>> Go in.
+>> Next one.
+>> Okay.
+>> That was being straight, right?
+>> I guess we didn't really think about
+like any like mouse room here, eh?
+>> Just use left-handed.
+>> I don't know how to use my left hand.
+>> Listen, every
+every guy here is a dude. I guarantee
+you you know how to use a mouse with
+your left hand, okay?
+>> got me there. You got me there.
+>> All right, I think I figured out why the
+fiber's not connecting. Instead of doing
+things the easy way, Infradit things the
+proper way, which is good. So, instead
+of just following this cable and using
+the old hole in the wall that we used to
+use, uh they ran it through this pipe.
+It goes into this fiber breakout box.
+And then Adam, you were saying there
+were four that were hooked up?
+>> Yeah.
+>> I think by hooked up he meant there are
+four that are ready to be HOOKED UP.
+>> OH.
+>> WAIT, NO. ONE to four are connected. One
+to four are connected. Never mind. Okay,
+well why aren't they connecting then?
+>> We have our fiber cables. We're plugged
+into the network card and they're not
+working for either.
+>> Uh apparently we have to reverse the
+polarity.
+>> To catch you guys up, we had to flip the
+sides around.
+All right. So theoretically this system
+should come online.
+>> Do we run ethernet and so they can
+ingest for today and then we pick this
+up tomorrow? [music]
+>> I'm so tempted to just harvest back the
+cables we used last time and then just
+run them on the path here and then just
+plug them in. Okay, let's just see how
+easily we can get this.
+Ooh.
+The answer is not very easily.
+>> Well, you can just run ethernet through
+the tiny hole. Or just get them on
+Wi-Fi.
+>> Oh my god.
+>> While we wait for Infra to double check
+the switch configuration, why don't we
+just take a look at the difference in
+speed ingesting off of CFE versus SD?
+>> So here we're going to copy from our SD
+card.
+>> This is just onto this system, not
+[music] to the server.
+>> Right. So 230
+megabytes a second, which I mean that's
+a lot of megabytes.
+>> Perfectly cromulent.
+>> However, [music] when you've been
+shooting all day and you got a lot of
+footage across a lot of cards and you're
+tired and you just want to go home, you
+want more.
+>> 440
+>> 520 540 550. Let's freaking go. Wow,
+we're clearing 600 now.
+>> That may actually be limited by the SSD
+in here at that point.
+>> Freaking awesome. Huge difference maker.
+>> And because it's Thunderbolt 4, we can
+probably copy two of these cards at
+almost full speed at the same time. This
+is actually slower than when the
+previous tests and I'm kind of surprised
+by it.
+>> Well, we turned the camera on.
+>> That is always how it goes, isn't it?
+Yeah, way to go, Shawn. Do do do do do
+do Time passing wipe. Oh, man.
+I know what I'm supposed to do is say,
+"Wow, this looks great. We've got all
+the tentacle charging in here. We've got
+our fiber box mounted. We have dual 25
+gigabit connections to each of these
+systems. That's flipping awesome. We've
+got our two Lexar docks." But, the only
+thing I can still see is these damn
+headphones. You know you can have better
+headphones, right? We love them.
+You don't.
+>> No, we don't. [laughter]
+>> But, realistically, they don't use these
+headphones a ton, and what this upgrade
+was all about was workflow. So, I mean,
+walk Show me.
+>> So, this CF card has a week's worth of
+all the stuff we shot, B-rolls, A-rolls,
+and all the sponsor spots. So, let's see
+how fast it goes. 6 minutes, that's kind
+of crazy.
+>> I don't know. I was expecting a little
+faster.
+>> Me, too.
+>> Why is it that every time I walk into
+set, things work worse?
+>> Well, there's a limit artificially set
+on the server, as well.
+>> Wait, we limited the server?
+>> Yeah, we limit it because otherwise the
+editors can't edit if we like slam it.
+>> A man has fallen into the river in Lego
+City.
+>> Cameramen still need love.
+>> Um
+>> Oh, for crying out loud. Okay.
+>> there's only one answer, then.
+>> He's got to upgrade the server.
+>> Upgrade the server. Upgrade the server.
+Upgrade the server.
+>> I mean, this seems pretty good. We're
+doing 630. I saw it almost as high as
+700 megabytes a second.
+>> It's supposed to go to 1,000.
+>> Theoretically, it could do 2 gigs a
+second plus. But, I think that would be
+beyond the speed of a CF card, anyway,
+wouldn't it?
+>> Yeah, actually it would be. I think this
+is rated at 18.
+>> Can we ask Infa to turn off the limit
+temporarily? Okay, I contacted Thomas,
+and he has no idea what we're talking
+about with any kind of limit, but the
+transfer's done, which
+>> it's great.
+>> is that faster than before?
+>> Yeah. What I would do was like split it.
+Right? And then do do do like 4 minutes,
+4 minutes, so it's faster.
+>> So, one system is faster than splitting
+it across two systems before.
+>> Yeah. Cuz that one was like 6 minutes,
+right? For the whole thing.
+>> Didn't take long.
+>> Yeah. So, can can we also split these?
+Like, can each of these do 700 MB a
+second?
+>> I believe so, yeah.
+>> Well, let's give it a shot.
+>> Okay, so I'm getting about 700 MB a
+second right now.
+Let's see if I drop when you start
+transferring. You're getting definitely
+the maximum speed that we would expect
+from that SD card about
+>> a second, yeah.
+>> 275 MB a second, and my speed didn't
+drop at all.
+>> That is so cool.
+>> So, it looks like what Elijah was told
+about the speed limiter may actually be
+accurate. So, we add another 275 MB a
+second. I am still at 700.
+So, now we're doing a total of 1.2 GB a
+second across these two systems. Okay,
+give me another card. Let's hit it
+harder. What else we got?
+>> Sammy. Here's Take Sammy's card.
+>> I'm going to start another one in
+Explorer now.
+Boom, I'm getting another 280.
+I'm still sitting at around
+Oh, I'm falling a little bit. So, I'm a
+little shy of 800 MB a second on this.
+What's our CPU usage like, though?
+>> Oh, not much.
+>> Yeah, it looks like we can't go much
+higher than that. But, can we give this
+one more beans? This one's doing a comfy
+700-750
+MB a second. So, we are throttled in
+terms of the total throughput from these
+systems, but across both of them, you
+guys are able to do about a gigabyte and
+a half a second. Can you live with that?
+>> Along with 2 GB.
+>> Well,
+All right, we'll look at me the
+upgrading the server.
+But, you also have these wonderful
+keyboard trays.
+>> Yeah, I guess we do.
+>> All right, I'll look into upgrading the
+server. This is a major ergonomic
+upgrade. Instead of storing all the
+stuff over there, everything's now like
+almost following like kitchen rules.
+Everything's on the triangle. You've got
+all your cameras here, you've got your
+build table here, you've got your
+accessories and cables over here.
+Would you say this is making things
+faster already?
+>> Oh, 100%
+>> 100% faster?
+>> 100% faster.
+>> You guys spent that much time walking
+between here and there?
+>> You have no idea.
+>> Oh, really?
+>> You have no idea.
+>> Well, tell me.
+>> No, I said you have no idea.
+>> No, I know, but
+>> No, you still have no idea.
+>> never know.
+>> You'll never know.
+So, stop asking.
+>> What I will know is that we'll be able
+to speedily ingest the footage from the
+Segway to our sponsor.
+>> Saily, it's time for summer break, which
+means new cities, gorgeous beaches, and
+adventures worth remembering for the
+rest of your life. Why muck up those
+good memories with egregious roaming
+charges on your cellular bill though?
+Saily is a convenient eSIM that you can
+download once, choose from one or
+multiple destinations, and you're free
+to make calls and stay connected.
+There's no need to wait in line at the
+airport or risk buying a SIM card from a
+scammer on the street. You can even
+bundle entire regions into your chosen
+plan, or opt into a global plan, all of
+which are affordable and work with the
+same eSIM. That sounds a lot better than
+trying to find the nearest coffee shop
+with free Wi-Fi just to request a ride
+share. Every plan works on all iOS and
+Android devices with a full refund
+available if for whatever reason the
+eSIM isn't compatible. Plus, they offer
+24/7 chat support all around the world.
+And you can get 15% off your Saily eSIM
+plan by downloading the Saily app and
+using the code LTT at checkout.
+>> If you guys enjoyed this video and you
+like just kind of improving behind the
+scenes vibes, why not check out our
+garage sale video? We found a whole
+bunch of stuff from old videos and sold
+it for like pennies on the dollar.
+I don't know what we were thinking.

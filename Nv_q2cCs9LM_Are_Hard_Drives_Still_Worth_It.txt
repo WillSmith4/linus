@@ -1,0 +1,279 @@
+--- Video Title: Are Hard Drives Still Worth It? ---
+--- Video ID: Nv_q2cCs9LM ---
+--- Language: en ---
+- Yeah thanks, oh--
+(hard disk dropping)
+Ugh, I didn't actually
+mean to drop it that hard.
+When I was a kid, SSDs
+barely even existed,
+I mean, compact flash barely existed.
+Then in college they were
+prohibitively expensive,
+and then for years, the play
+was to have one, two punch,
+a small capacity SSD
+for speed and, you know,
+a chungus HDD for the big files.
+But nowadays, it's more and more common
+to see systems with no
+hard drive whatsoever.
+Of course, hard drives are still cheaper,
+but with their myriad drawbacks,
+are they eve still worth it?
+I'll tell you what is worth
+it, our sponsor Glasswire.
+Keep track of the weird stuff
+that connecting to your PC
+even when you aren't using it.
+If a strange device joins your Wi-Fi,
+you'll be notified instantly.
+Get 25% off today by using
+code Linus at the link below.
+(upbeat music)
+We all know that for
+responsiveness and boot times,
+at the very least, any
+modern PC should have
+it's operating system loading
+from a solid state drive,
+even when a small one is like 32 gigs
+if you're using Windows 10.
+You might be able to get away with 16
+but that leaves zero wiggle room
+for file transfers on your C drive,
+not to mention Windows updates.
+But with setup, can you do
+multiple things at once?
+Can a single hard drive
+handle media playback,
+file transfers and light gaming
+across multiple monitors?
+Or will it become a jumbled
+hitching mess of mass media?
+In our testing, we had no problem
+running multiple applications
+off the hard drive
+while transferring a large video file,
+but just because you can
+doesn't mean you should.
+Too much multitasking
+can lead to thrashing,
+which is when data is quickly
+transferred back and forth
+between the drive and the memory,
+causing additional wear
+and tear on the disc.
+Remember, there's a
+physical read head in here
+that has to physically seek
+for every read or write
+and if there's a lot going on,
+especially across multiple files
+spaced out all across the disk,
+the head is going to be
+seeking a lot more than usual
+to keep up.
+SATA has had native command
+queuing for years now,
+which helps alleviate this
+problem a bit, but not entirely.
+It works by looking at the
+transfer of a large set of files
+and optimizing the order in
+which they're read or written to
+before executing the command.
+This is better, but it's
+still a physical limitation
+that SSDs simply don't have.
+If you want to start
+multiple file transfers
+from a hard drive,
+you'll be limited by how
+quickly the read head
+can move back and forth
+between all the files.
+With an SSD, response times
+are mostly limited by software,
+your CPU or the interconnect to the host.
+Your processing power
+no longer needs to wait
+for a physical head to find anything
+so it just simply gathers it all up
+and starts pushing it through just like
+some kind of weird hose.
+Kind of like how our new chocolate printer
+is going to be gathering
+and pushing chocolate.
+Make sure you subscribe
+so you don't miss out
+on this sweet confectionary creations
+we're abouts to create, mmh.
+(smacking lips)
+A strategy many people use
+is to put the games they play less often
+on their extra storage hard drive,
+because they're okay with taking a sip
+from their water bottle from lttstore.com
+while they sit through the loading screens
+whenever they actually
+do play these games.
+And fair enough, because as it turns out,
+once the loading is done
+hard drives are fast enough
+to feed games like GTA 5,
+or even Cyberpunk 2077
+with the necessary data
+as you zip through the streets at 1080P.
+However, with the new
+consoles coming with support
+for technologies like direct storage
+that allow the GPU to
+directly access a drive
+that ideally would be NVMe,
+hard drives may not only
+cause stuttering and hitching,
+but could limit the visual
+quality in your games as well,
+to say nothing of falling
+through the unloaded floor.
+But there's more to it than speed alone,
+not only are SSDs quieter because
+there are no moving parts,
+they consume significantly
+less power as well.
+If you want to add multiple
+hard drives to your build
+for extra storage,
+you're looking at a
+potential noise increase
+and an extra five to 10 watts per drive,
+whereas as SSDs can use
+as little as 30 milliwatts
+while not in use.
+While this isn't huge if
+you're the kind of person
+who likes to get the lowest wattage
+power supply possible for your build,
+it's definitely not nothing
+to say nothing of the extra
+heat generated inside your PC.
+I know that one all too well.
+I have so many hard drives.
+Hard drives are also fragile,
+hey, can I grab a hard drive real quick?
+Thanks.
+Oh--
+(hard drive dropping)
+(beep)
+How many times have you simply
+tossed someone a USB flash drive
+or carried one around in your bag
+without a care in the world?
+With the mechanical drive,
+even though things are locked in place
+when powered down properly,
+a drop of just a few feet could be enough
+to render it inoperable.
+There goes all your photos,
+and sensitive files,
+and 4k movies.
+Speaking of 4k, you may have noticed
+that media file sizes
+have been increasing.
+Let's say you just bought
+a 4k or even 8K TV,
+will your hard drive
+still be able to keep up
+with your other components
+to access and output
+that footage fast enough?
+Or are you going to get stuttering
+during the climax of the film
+ruining your home theater experience?
+Well, spoiler alert,
+unless The film industry
+switches to 48 FPS as standard,
+you probably have nothing to worry about.
+4K Blu-ray has a bit rate
+of about 70 to 80 megabits
+per second on average,
+still well below the expected
+100 to 120 megabytes per second
+sequential transfer rate
+of a mechanical drive.
+Even if 8K quadruples
+that bit rate number,
+you can really still get
+away with Mr. Spinner here.
+Our 7,200 RPM SATA 300
+drive was able to playback
+8K footage no problem.
+And let's be real,
+if you're processing
+an 8K display in 2021,
+you probably have a
+rig with an SSD anyway.
+These days, solid state
+drives are getting cheaper,
+but they're still typically twice
+as expensive as mechanicals,
+so we can understand why
+anyone would still be attracted
+to the older tech,
+especially since they're
+still an okay option
+for storing media.
+However, if you have the extra cash,
+we recommend shelling out for the SSD.
+They're faster, smaller,
+silent, usually use less power,
+can take more of a beating,
+and thanks to modern
+re-leveling techniques,
+they last longer too,
+even when I'm reading and
+writing somewhat frequently.
+And you know what else we
+do somewhat frequently?
+We get the best prices and best selection
+on computer hardware and
+everything else at Micro Center
+across 25 locations in the US.
+Check out the Micro
+Center custom PC builder
+to spec out your best PC for your budget.
+You can ensure all your
+parts are compatible,
+find stock available at your
+nearest Micro Center location,
+add it to your cart,
+and arrange for same day in-store pickup.
+For our fee, check the box
+marked same day pro assembly
+to have the Micro Center
+expert technicians
+assemble your PC for you.
+If you want help deciding what parts
+to put in your new custom gaming PC,
+join the new online
+Micro Center community.
+This is a great place to discuss tech
+with other enthusiasts.
+See the link in the description below
+for a free pair of wireless
+Bluetooth headphones, okay,
+valid in store only,
+no purchase necessary.
+Are you in the middle of a new build
+and trying to squeeze every last dollar
+by going mechanical for your storage?
+Let us know in the comments below,
+and if you like this video,
+check out our video about dry
+manufacturers sneaking SMR,
+shingled magnetic recording
+into their hard drives
+without telling consumers.
+It's a lot slower, and some
+people say less reliable.

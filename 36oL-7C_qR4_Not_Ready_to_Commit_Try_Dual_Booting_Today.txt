@@ -1,0 +1,623 @@
+--- Video Title: Not Ready to Commit? Try Dual Booting Today ---
+--- Video ID: 36oL-7C_qR4 ---
+--- Language: en ---
+If the last couple of years have shown
+us anything, it's that people are really
+sick of Windows [music] right now. Linux
+just hit an all-time high in market
+share on Steam, and corporate sponsors
+like Valve have invested literally
+millions of dollars to make it more
+usable for gamers. But, outside of
+gaming, there is a major roadblock that
+is keeping a significant number of
+people on Windows: incompatible
+software. But, what if I told you that
+there was a way to safeguard your cake
+and also dine on it. Not virtual
+machines. Those are cool, but they come
+with compromises in terms of both
+performance [music]
+and compatibility. No, I'm talking about
+dual booting. Dual booting allows you to
+install two or more operating systems on
+a single computer at the same time.
+Typically, one of them would be your
+main. Maybe that's Linux if you're
+trying to make the switch. But, if you
+run into [music] a specific use case
+that Linux just can't satisfy, well,
+then Windows is always there for a quick
+rebooty call. It's not a new idea, and
+it was very popular with MacBook users
+for many years before Apple Silicon.
+But, many dual boot solutions in the
+past have been a real hassle to set up
+and an even bigger hassle to maintain if
+something goes wrong. That's why during
+the most recent Linux Challenge, when
+Luke was talking about his dual booting
+adventures, I thought it would be a
+great idea for him to sit down with you
+guys and explain some of the various
+solutions for dual booting, as well as
+to show you guys the elegant [music] way
+that he both works and games across both
+of his operating systems nearly
+seamlessly. [music]
+Now, for me to seamlessly segue to
+today's sponsor,
+>> MSI Vector 16HX AI, Intel Core Ultra 9
+processor, GeForce 5080, 16 gig DDR5.
+Why waste time say long word when click
+link do trick?
+>> Hi, I'm Luke. I run Floatplane the lab
+and IT, and also uh keep Linus from
+walking off of cliffs.
+>> I'm talking like N-word hard R?
+>> What? No.
+>> I'm dual booting Cas OS and Windows 11.
+>> How long have you been dual booting?
+>> I've few months now. Pretty close to the
+beginning of the challenge. I wanted an
+emergency way to get back into my
+Windows more easily. I wasn't using
+Windows because of the challenge, but
+just in case some work thing came up or
+whatever where I would have to break it.
+I wanted to be able to do that without
+crazy hassle.
+>> And other than the example you just
+gave, why do you still keep Windows?
+>> Uh primarily for games. Uh it has
+actually never come up that I've needed
+Windows for work. Uh so that emergency
+scenario never happened and still hasn't
+happened. But the primary one was
+Battlefield 6.
+>> Got it.
+>> One of my buddies wanted to go play. I
+jumped on. Uh I didn't change secure
+boot. Tried to launch Battlefield 6. It
+wouldn't boot. I got annoyed, went into
+BIOS, turned it on, played Battlefield
+6, went to go back to Cas, everything's
+broken.
+>> We're going to get into that a little
+bit later because we do need to talk
+about secure boot. Obviously some games
+require it. Even some applications still
+require it.
+>> Now, if it wasn't for those select few
+Windows games and secure boot issues,
+would you be fully on Linux at this
+point?
+>> Not quite. I would still have it just in
+case for a couple things like video
+editing, which is still kind of a pain
+on on the Linux side of things.
+>> There are applications, but they're not
+quite
+Premier or whatever else is on Windows.
+>> And like you can get DaVinci Resolve
+working.
+>> Yep.
+>> But it is also fairly prone to breaking
+and is not quite 100% there.
+>> Cuz right now they're on CentOS
+>> as well as
+>> Rocky Linux.
+>> Which is more for like the professional
+side of things, movie studios and stuff
+like that, which is cool.
+Um but I'd I'd love to see it on the
+consumer side. I would still have it
+around largely as like a just in case,
+but I could see it shrinking the drive
+split that's going on.
+>> Sure. Yeah, let's talk about that cuz
+there's multiple ways to dual boot. You
+can share drives, you can have multiple
+drives, you can even put entire boot
+loaders on a separate drive. I'm curious
+on what your full setup is in this
+system.
+>> So, I have different SSDs running my
+different operating systems, you know,
+boot loaders completely separate. I
+didn't want an update on say Windows
+to be able to screw up how I can get
+into Kashi.
+>> It happens. It happens.
+>> And it didn't used to be an issue when I
+would dual boot like a billion years
+ago.
+Um but it is now, so I wanted them clean
+and separate. And then when I set this
+up, NTFS on Linux was a little bit
+rougher. Since then there's been
+updates, but I set it up before and I'm
+not about to change it now cuz I don't
+really care that much. But I also have
+completely separate drives. My Linux
+operating system SSD is running what I
+call butter FS, but it's BTRFS.
+>> Butter FS.
+>> Obviously, both the drives on Windows
+are are NTFS and then my I have a hard
+drive on Linux which is EXT4, which is
+just for like large storage. So, each
+operating system basically has its own
+SSD
+and its own hard drive.
+>> Got it.
+>> And everything is completely split. If I
+was doing it again now, I would have the
+hard drives together, usable in either
+operating system with the new NTFS
+driver on Linux and usable by Windows
+and all that happy fun stuff. I've never
+run into that being an actual problem,
+so I haven't been inspired to to like
+fix that.
+>> When you did it years ago, did you do it
+on like the same drive or separate
+drives as well?
+>> Yeah, I did it same drive. This was on
+both a laptop and a desktop back in
+probably 2009 to 2011.
+>> it would have been Windows and what?
+>> Ubuntu originally. It was the first
+setup I ever had, but I went over to
+Mint eventually. Honestly, I don't
+remember why. And then that has been my
+default use case. I'm also dual booting
+on my laptop. Forgot to mention that.
+>> two drives as well?
+>> That is also two drives. That's fairly
+lucky because I have two drive slots.
+>> Yeah.
+>> A lot of laptops don't.
+>> Yep.
+>> Um and also I would say I'm dual booting
+on the laptop. I haven't booted into
+Windows once since the beginning of the
+Linux challenge. Have never needed to
+and at this point I'm just thinking
+about wiping that drive and running pure
+Linux because I just said I've never had
+to boot into Windows for work
+>> Are you using Teams through the official
+like Linux
+application or you just using it through
+the browser?
+>> Yeah, Teams for Linux through like
+GitHub open source project. I'm using
+that. I wish there was a native solution
+from Microsoft. I do run into some
+clunkiness sometimes.
+>> That's just Teams.
+>> as well. Yeah, honestly that's that's a
+really good point though. Usually I feel
+like it's probably just Teams and I
+can't imagine Teams being as hard like a
+big of a problem as it is and then
+trying to build a third-party
+application to make it run on Linux has
+to be insane. So like props to the
+people who made that. I believe it's
+just a wrapped web app, but yes. It's
+still nicer to have it feel like a
+dedicated application instead of just
+another thing in a browser.
+>> I agree. Even though people will make
+fun of web apps or whatever on your
+desktop, they're way better than just
+running in the browser. I prefer it.
+Same with Discord, Teams, whatever it
+may be. I personally prefer a web app. I
+I am curious because we've been talking
+a little bit. When you are just booting
+into Windows, some people have enabled
+scripts that allow them to do it. Some
+people go into the BIOS and manually
+change it. How do you do it and let's
+just do it really quick. Let's boot into
+Windows if we can.
+>> Sure, yeah. I honestly boot into Windows
+so seldomly that it is like the
+intentionally a very low priority for
+me.
+>> Got it. So like make it like a script or
+anything like that is what you mean.
+>> Uh yeah.
+>> Okay.
+>> So I I literally just have it as a drive
+selector thing. So I added a slight
+delay to boot. Um so I can spam F11 when
+it's booting and then I just select the
+drive and go from there. There are
+fancier ways of doing it. I know you've
+done that.
+>> Yes, so the way I have it set up is
+because I use GRUB with my Cashe OS
+install. It added a Windows OS line to
+the GRUB menu. So now when I boot, it'll
+always just boot into Cashe and then I
+just have to catch it in that 5-second
+countdown and go, you know, down down
+enter and I just boot into Windows. I
+didn't even set that up, so I'm not
+really sure
+how it got grabbed, but it probably just
+sees the other boot loader when it's
+booting and it's like, "Hey, just in
+case you want to go this route, you
+can." So, I don't even go to like this
+boot menu. But, this is how you do it.
+>> Yeah, so I run into this and then I just
+go Windows Boot Manager.
+>> And you're in right away.
+>> And it'll just go, "Oh,
+hey, yeah, Windows."
+>> Oh my god.
+>> Slight side tangent here. Why do you
+have two cameras? Is one for Linux and
+one for Windows?
+>> [laughter]
+>> No.
+This one just I don't know. It works.
+>> Old faithful, you know.
+>> It's easy. It is C920s are just tanks.
+>> Look, Logitech webcams they're not the
+greatest, but the C920 reliable as hell.
+I've had one for like 10 years and it
+looks just as shitty as when I bought it
+in a good way.
+>> I've been genuinely thinking of starting
+up an Instagram just called C920 Spotted
+where I just take photos of all the
+C920s I see in the world cuz they're
+everywhere.
+>> dude.
+>> Is it rebooting?
+>> Oh, it might have caught
+Yeah, it might have rebooted or
+>> Windows update reboot.
+>> Uh Linux.
+>> And I don't mind that.
+>> Sure.
+>> To be completely honest because again, I
+so seldomly go into Windows and when I
+do, it's usually with a lot of
+intention. My buddy wants to play a game
+that requires Windows. I have an Nvidia
+card. It's a little bit not great for on
+Linux stuff. Um Maybe I'll boot into
+>> going away a tiny bit. There are some
+applications and games that work just as
+well across the board. Usually it
+depends on how long that Nvidia card's
+been out and if the kernel and the Mesa
+have been able to update in a way that
+allow that Nvidia card to work nicely.
+What are you on? Like a 50
+>> 4080.
+>> 4080. Okay, so you you're actually
+probably doing pretty decent.
+>> Yep. Usually it hasn't been a problem. I
+know with Forza on launch, Nvidia was
+like a big problem. That's the main one.
+Yeah. Well, yeah, yeah. Other than that,
+honestly, most games that I've wanted to
+play just work natively. I usually don't
+even check ProtonDB these days.
+>> Yeah.
+>> you were mentioning that in the Linux
+Challenge. You kind of were just like,
+it'll probably work, and then if it
+doesn't,
+>> then I'll look into things. But like,
+007 First Light, for example,
+I just installed on
+Windows, what are you doing?
+>> It's doing its third update. It's like,
+you haven't used me in so long.
+>> I I've talked about this before, but
+updating Cashe feels like fun and
+rewarding in some way. And I don't know,
+like, maybe that's just cuz I'm a
+freaking nerd. But seeing the little
+like Pac-Man thing crawl across the
+screen and like update everything for
+you.
+>> And the negative 28 megabytes when
+you're done, you're like,
+>> You get to the end and it's like, I
+removed space instead of gaining. It's
+like, what are you talking about? That's
+amazing. And then you go on Windows and
+it's like, I have to reboot four times,
+and also installing this update takes an
+hour.
+>> That actually wasn't planned. We were
+started the reboot probably like four
+minutes ago. It's just now we're finally
+into
+Windows. Hey, there we go. Going into
+the conversation of secure boot,
+you mentioned that you kind of messed
+around with it to get Battlefield. Do
+you have it enabled right now for both
+then?
+>> Yep.
+>> Okay. Now, what was the process like for
+that?
+>> I Googled, can you run CasheOS with
+secure boot? Uh, and then a Cashe wiki
+article came up, and it was like, yes,
+[music] and you can use the same keys as
+you use on Windows. And I was like, wow,
+that's not bad.
+>> I do actually want to call that out,
+because when I tried the CasheOS, you
+know, forum to help get it working, they
+list, hey, type this command here. So, I
+typed it, and then it said, warning, if
+you have this. And I was like, that
+would have been nice to know before I
+typed the command, because if you have
+Asus or Gigabyte boards, you actually
+need to leave off one of the tags when
+you're typing in the like, uh,
+when you're typing in the registering of
+the key. And so, I was like, oh yeah,
+I'll register the key.
+Damn it.
+>> [laughter]
+>> And it basically like locks up your
+system.
+>> I fully read the doc before I start,
+which is like,
+usually a waste of time, but I find it
+helps me dodge stuff like that.
+>> See, to me, when I'm reading a doc, it
+should be in the correct order of things
+to do.
+>> Yeah.
+>> That's how I read it.
+>> One of the problems I ran into was
+there's like motherboard specific
+instructions.
+>> Yes.
+>> My motherboard was not included in the
+list. This is something that I've been
+thinking like maybe I should contribute
+that information cuz you have to go into
+like secure boot setup mode and my
+motherboard didn't have an option for
+setup mode.
+>> Okay.
+>> Uh but it has another way that you can
+get it into setup mode. There's just no
+like, you know, click on the menu,
+there's setup mode, I'll click on that.
+It wasn't that simple.
+Did you go to sleep? Hold on one sec.
+Yeah.
+Hello.
+>> There we go. Sometimes it just doesn't.
+Uh but yeah, so
+I ran into some clunk there, but
+honestly, it was less than 30 minutes
+all in while I was like watching videos
+at the same time. It took me less than
+half an hour and it's been bulletproof
+ever since.
+Not bad.
+>> A good thing I will point out that was
+pointed out to me by another YouTuber is
+when you are entering the secure boot
+setup mode like Luke was just talking
+about, it does have a tendency to clear
+the current keys that you might have for
+your Windows install. You need to just
+keep that in mind because there are
+cases where then when you go back into
+the BIOS to enable secure boot, your
+Windows might then have some
+complications being like, "Whoa, where
+are my keys you had?" You reset up. I've
+never actually run into that issue and
+I've done this like a dozen times now.
+>> Yeah.
+>> Saying that, it can happen so it's
+important to just keep it in the back of
+your mind when you're doing it, but you
+might not even need secure boot for
+Linux. And if that's the case, you would
+probably just reboot into the BIOS every
+time, enable secure boot, go back to
+your Windows, do your Valorant gaming
+session,
+turn off secure boot, and then go back
+to Linux. Little bit clunky, not the
+greatest solution, but it is an option.
+>> I didn't need secure boot for Linux, but
+I did the setup anyways just because
+that is clunky and annoying.
+>> 100%.
+>> I set aside like a few hours and it took
+20 minutes or whatever.
+Um
+>> It's worth doing in my opinion.
+>> worth doing. I would I would highly
+suggest doing it. I think most of the
+times that you're going to run into
+issues is if you have BitLocker enabled.
+If you have BitLocker enabled, you need
+to back up your your keys, which you
+should be able to do. It's going to be
+different for every BIOS, so look it up.
+But you you should back up your keys,
+and you can you can re-import them
+later.
+>> I think the TLDR is dual booting is not
+as scary as some people may think it
+was, especially back in the old days
+when you did share drives often.
+I mean, it's not really relevant right
+now cuz drives are very expensive. You
+might not have two drives, but we're
+going to have some articles linked down
+below for how to set up dual booting on
+one single drive. And if you guys would
+maybe like to see that as a dedicated
+LTT video, make sure you guys comment
+down below so we know there's interest
+in it. The camera was off for about half
+a second, and we both realized the
+problem at the exact same time. It is
+not 9:54 p.m. It seems a little bright
+out. It does seem a little bright. I
+wouldn't be working right now.
+>> Yeah, true.
+>> Um you and I both have this issue with
+Windows. Every time we boot into
+Windows, the date and time is wrong.
+Have you figured out any solution?
+Because if you have, please let me know.
+>> I haven't looked into this yet because
+it's pretty easy and quick to fix. So
+it's it's in that realm of like is it
+worth the time to solve? And you have to
+turn set time automatically off and then
+turn it back on.
+>> Which is insane because it's on.
+>> It's on.
+>> Maybe Microsoft needs to make Copilot
+work with it for them to get some
+attention, because it's kind of insane
+that it's on and it doesn't work.
+>> Yeah.
+>> Saying this,
+having your time wrong in Windows can
+cause a ton of issues that you might not
+know about. I was actually playing a new
+game recently called Funnel Runners,
+which has in-game voice chat. In-game
+voice chat in a lot of games will break
+if your time is not synced correctly.
+It's one of those things where I was
+playing, I was like, "Why the hell can I
+not hear anybody in game? Why can't I
+talk?" I can see their little
+character's mouth moving, and [music] it
+was because my Windows time was
+6 and 1/2 hours out of sync.
+>> of updates, both Windows update and
+other application updates, will have
+issues.
+Um there's a surprising amount of things
+that work off of your computer's clock,
+or at least check it uh to see if
+something should be happening or
+whatever else. So it can be a pain.
+Um it is fairly easy to fix, but it can
+be a pain.
+>> If someone does have a solution though,
+maybe comment down below as well. Let us
+know cuz then we'll do it. Yeah, but
+it's such low priority that you would
+probably just reboot back into Linux.
+>> Well, now I want to fix it out of like
+embarrassment. I saw the time was wrong,
+I was like, "Oh."
+>> [laughter]
+>> "Okay, now I guess I'll look that up."
+>> But it's not you.
+>> Yeah.
+>> Windows.
+>> Yeah.
+ you, Microsoft.
+>> [laughter]
+>> All right, let's get back into Cashy.
+And for just rebooting again because you
+have it as your primary, you basically
+just hit restart.
+>> Yep.
+>> And it will pull you right back in.
+>> Yep.
+>> Cool.
+>> I usually still it should work that way,
+and I know if I was in Cashy before it
+always works that way, but I usually
+still manually go just cuz I don't want
+to go back into Windows.
+Uh I'm realizing that now that I'm
+standing here.
+>> It does for me cuz usually when I'm done
+in Windows, I'll get up and go to the
+washroom or get a drink of water, and
+then by the time I come back, I have
+Cashy ready to go. So.
+>> if that shows like how
+mentally ill about this I am because I
+will usually get back into Cashy, go,
+"Ah." And then go do whatever else I
+>> [laughter]
+>> wanted to do. Okay, it works just fine,
+yeah.
+>> Oh, so quickly again, it's going to
+disappear, but that loader right there
+is where my option for choose Windows or
+boot into Windows would be. And you can
+actually set that up so you could have
+multiple different instances there
+[music] if you were
+triple booting for some reason with
+Ubuntu as well, you could have your
+Ubuntu boot loader there and [music]
+many more.
+>> Yeah, Grub's pretty sick. And that's
+that is how it works on my laptop as
+well. I just never [music]
+bothered.
+>> Just like I can't [clears throat] be
+bothered to segue properly.
+To the sponsor.
+>> MSI, their Vector 16HX AI series of
+notebooks are designed for STEM
+professionals with a 5080 Core Ultra 9
+processor and 16 gigs of DDR5 memory.
+So, whether you're doing software
+development, data analysis and
+simulations, or you just really want to
+play Skyrim at like 300 frames per
+second, you're set. It uses a 16-in QHD+
+IPS display that has 240 Hz refresh
+rate. MSI has even included their
+OverBoost Ultra technology, which is
+their way of optimizing sending the
+maximum amount of power to both the GPU
+and CPU without worrying about thermal
+or power throttling. And because the
+notebook is meant to take on heavy
+workloads or gaming sessions more
+intense, they've upped their size of
+their fans and added six broader heat
+pipes to prevent the system from
+overheating. No more wondering to
+yourself, "Oh jeez, why is my laptop so
+warm?" Head on down to our link below or
+scan the QR code on screen now to learn
+more about the MSI computers and
+notebooks.
+>> If you guys enjoyed this video, maybe go
+check out the four-part series of the
+Linux Challenge where Luke, myself, and
+Linus all switched to different Linux
+distros. And in the conclusion,
+there's kind of a plot twist of who
+stayed on Linux. Well, I guess it's a
+spoiler, Luke did.

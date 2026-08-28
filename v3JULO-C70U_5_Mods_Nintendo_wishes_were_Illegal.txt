@@ -1,0 +1,269 @@
+--- Video Title: 5 Mods Nintendo wishes were Illegal ---
+--- Video ID: v3JULO-C70U ---
+--- Language: en ---
+This dangerous modified cartridge makes playing backed up Switch
+games so easy that anyone can do it.
+No rare hardware revisions, no mod chips, nothing.
+And when I say dangerous, I don't mean to you, you'll be fine.
+I mean for me.
+If this video gets taken down, the MIG Switch is going to be the
+reason.
+You see, I'm not doing anything illegal, and I won't be violating
+any of Nintendo's copyrights in this video,
+but
+what I will be doing is showing you guys some accessories and
+modifications that Nintendo wishes were illegal,
+and they are well-known for-
+Oh, w-we're back? That's great! Well, quick, before it happens
+again, let me tell you about our sponsor.
+Hetzner. They offer GDPR-compliant high-performance cloud servers,
+which consist of on-demand cloud computing platforms and APIs on a
+metered pay-as-you-go basis.
+Don't miss out and use code LTT24 at the link below,
+For 20 euros off.
+Well, if the goal was for me to not be able to tell
+that I've got a pirate cartridge in here,
+mission accomplished.
+This feels exactly like the real thing.
+And that's because as far as your Switch can tell,
+it is the original cartridge.
+Now, we may never find out
+who exactly is making the MIG Switch.
+I mean, sure, Mr. Bowser,
+notorious Nintendo hacker slash main villain,
+got out of jail the year prior to its release and,
+sure, his email was tied to the product's URL for a second,
+but come on, Nintendo's leash on him is so tight
+that they allegedly garnished $175 of his prison wage.
+And besides, it takes a lot longer than that
+to design a tool that is this seamless and sophisticated.
+To use it, all you need is the MIG Switch itself,
+your Switch console,
+and the contents of your own authentic game cartridge,
+which you can obtain using either
+the MIG Switch dumper accessory,
+or the MIG dump tool app.
+We're gonna have more of a guide-style video for some of the too-
+hot-for-YouTube stuff that we're doing today over at lmg.gg/floatplane,
+but, at least for this mod, I think you guys will figure it out on
+your own.
+It's not perfect. As of right now, it's pretty hard to get your
+hands on the dumper.
+And, if your intention was to use it for pirating Switch games,
+you should be warned that it is hard to find ROMs in the correct
+format online.
+Also, if you intend to use a ROM that you obtained via
+"illegitimate means" online,
+be warned that logging in with a "cartridge" that has been ripped
+and used by multiple
+people could easily get you flagged if Nintendo decides to employ
+very draconian countermeasures
+against this device.
+Now, I have my doubts about them doing that, since this would also
+impact the owners
+of second-hand games, but Nintendo has done some pretty surprising
+stuff in the
+past.
+Speaking of the ghosts of Nintendo's past...
+With two more eShop closures in 2023, the only Nintendo-approved
+way to grow your Wii U library
+is to pay the exorbitant collector's tax for those sweet teal DVD
+cases.
+But this video isn't about the Nintendo-approved way, is it?
+It's modding time, folks!
+Thanks to the helpful folks over at wiiu.hacks.guide,
+you too can have your Wii U swearing allegiance to the flag in less
+than 30 minutes.
+Custom firmware unlocks the ability to play back-ups.
+As well as unlocking hidden features, like compatibility with
+GameCube ISOs in hardware.
+That's right, my friends, no emulation performance hit.
+To oversimplify things a little bit, the Wii U's Espresso processor
+is essentially three Wii CPUs duct-taped together,
+which each in turn are the GameCube's Gecko chip on steroids.
+The Wii U's system controller then just...
+Adjusts the cores, disables some RAM, and enables a hidden GPU
+block, and baby, you're Cuban.
+Man, I have really got to do this to mine.
+Three generations of hardware-level Nintendo game support, and that
+is on top of the dozens of other machines that you can emulate.
+That is depending on the OS that you choose to install. Now the
+standard moving forward is Aroma,
+but a lot of homebrew is still awaiting compatibility updates. So
+we'd recommend installing both it,
+and the older Tiramisu tier SD card in the meantime.
+And there you have it.
+A modded Wii U is the easiest option
+if you want an almost one-stop shopped Nintendo machine,
+but is it the best option?
+Well, actually, maybe not.
+You see, because the Wii U was outsold
+by its older brother seven times over,
+it happens to be seven times rarer,
+and therefore about seven times as expensive.
+So, if you need an HDMI output, but you're not interested in the
+shrinking list of Wii U only titles,
+the AVE HDMI mod for the original Wii might be a better option.
+It grabs a digital signal right from the graphics chain, so there's
+no crappy conversion,
+but be warned, this install is definitely for advanced users only,
+but there are some very compelling reasons to put in the effort.
+The Wii has built-in hardware support for GameCube controllers,
+memory cards, and disks.
+It has a much bigger modding scene, so it's easier to find
+resources,
+and it doesn't require you to switch from TV to GamePad in order to
+navigate menus.
+It also looks a lot better, which I know sounds crazy, but hear me
+out.
+While the Wii U scales OG Wii games to 1080p for its HDMI output,
+it doesn't do it well.
+And yes, the Wii's output is blurry, too.
+But that's only if you do things Nintendo's way.
+You see, instead of pushing more pixels or using sophisticated
+post-processing hardware in order to enhance smoothness,
+Nintendo chose to implement two visual shortcuts that seriously
+degrade the Wii's output.
+The first is that in widescreen mode, games are just natively
+rendered in 4x3,
+then they're stretched for the final output.
+Widescreen? More like widescam.
+And the second, and more egregious of the two,
+was their smear filter that was meant to mitigate the flicker of interlaced video and also serve as a form of rudimentary anti-aliasing.
+Thankfully, with a modded Wii system, you can toggle these options off, and the softmod is even simpler than the one for the Wii U.
+Just follow the guide at wii.hacks.guide, install USB Loader GX to the Homebrew channel,
+and disable both filters at will.
+Now, there are times when you might want to leave the frame buffer option enabled in order to preserve the shape of on-screen objects,
+but other times, I promise that you will notice
+a significant improvement in both the analog signals
+and, assuming yours is modded, the HDMI output,
+which, by the way, can both be used simultaneously,
+even while playing GameCube games.
+Super cool for streamers.
+Speaking of the GameCube,
+the list of possible upgrades feels endless for this guy.
+Want a quieter fan?
+Great, mod a cheap connector onto a better one.
+Want to throw out this stupid brick of a power brick?
+Drop in a new type C power board.
+Wired cables and high Wavebird prices got you down?
+How about this Bluetooth compatible input board
+from Laser Bear?
+Now, of course, none of those things
+really fit in with our title,
+so let's talk about playing backed up games.
+Now you could wait for the Flippy Drive
+to become available soon TM.
+It's going to be less than $40.
+And we'll have a solderless install using this nifty folding cable
+that slides between the optical disc and the motherboard connectors.
+Anyone who pre-ordered is going to be able to play both backup ISOs
+and physical discs,
+which isn't a given for most drop-in optical drive emulators.
+But, pre-order? That doesn't help me today, does it?
+So, instead, we've used less than $5 worth of parts, a micro SD
+card, and a soldering iron,
+and embarked upon an adventure of pico-booting our lunchbox and
+Unlocking the wonders of the galaxy ube
+You can back up your games load up some homebrew or our favorite
+You can use your gameboy player without that stupidly expensive
+disc that you lost years ago
+The non-official gameboy experience is honestly better. Anyway,
+once you've installed the mods you want
+Hey, maybe treat yourself to a shell replacement for both the console
+and the gameboy player to give it a y2k aesthetic
+That would make Joanna Dark's highlights blush
+Speaking of y2k if you want to play n64 games
+Notice we don't have one of those consoles on the table. That's
+because you don't need one instead
+You can get a mr. FPGA and use the n64 core now regular viewers of
+this channel
+Or who follow the retro gaming scene probably already know that the
+mr. FPGA is an open source project that aims to use
+programmable hardware
+to provide a nearly perfectly accurate retro experience in one tiny
+box.
+And there are cores for more than just the N64.
+Pretty much anything up to the fifth generation of gaming,
+including retro PC platforms, can be not emulated,
+but almost replicated in hardware.
+There are a ton of options for parts, accessories, and cases.
+This Retro Castle aluminum case
+is Bob from Retro RGB's favorite one.
+So it's our favorite too.
+He's a great guy.
+But in the past, you were always locked to the DE-10 Nano, a
+development board that has more than doubled in price
+ever since Terasic saw a jump in demand and figured out that gamers
+were using it to play games.
+Thankfully, though, a clone board using the same FPGA chip is
+coming soon TM at the DE-10's original $99 price tag.
+Just, uh, don't tell Nintendo.
+Speaking of...
+If you're even more price-conscious, you'll be glad to know that PC
+software emulation is better than ever, and not just for the N64.
+Dolphin, the best GameCube and Wii emulator, can boost both
+smoothness and fidelity, and all it costs you is a little bit of accuracy.
+But, that's just the tip of the iceberg.
+There are other projects, like N64 Recomp, that are providing tools to simplify recompiling the code
+of fifth-generation Nintendo games to run
+natively on PC.
+This will unlock quality-of-life upgrades like widescreen support
+and higher frame rates to make them more enjoyable than ever before.
+In fact, this one might be worth a dedicated video, so give us a
+thumbs up and leave a comment if that's what you want to see.
+I can't wait to see some of the mods that are going to show up for
+these older games.
+Mods can long extend the life of products that you already own, and
+while I understand Nintendo's perspective that this type of modding is
+tantamount to piracy,
+which harms their bottom line in the short term,
+it's clear from their current diversification strategy that at
+least someone over there understands
+that there are other ways to capitalize on their beloved IP
+that can not only be less antagonistic toward their fans, but also
+more lucrative.
+For everyone else over at Nintendo,
+here's what I'll say about the current approach to shutting down
+the kinds of mods that we've looked at today,
+especially for stuff you don't sell anymore.
+One, it's not gonna work.
+On their own principles, such as they are, hackers will outsmart
+your DRM scheme.
+Two, some of the highest software attach rates of consoles past
+were easy targets for pirates,
+meaning there may not be a direct long-term correlation between a
+platform's resilience to piracy and higher game sales.
+And number three, history has shown that the only way to
+effectively combat theft or piracy
+is to make paying for games a better experience than downloading
+them.
+And I promise you that if Nintendo hardware was the best and
+smoothest way to experience Nintendo software,
+Switch emulation on handheld PCs wouldn't seem like such a threat.
+Just like our sponsor won't seem like a threat, thanks to this
+smooth segue to...
+Rocket Money.
+At this point, it seems like almost every product and service has
+moved to a subscription model,
+which can make it all too easy for your hard-earned cash to start
+disappearing from your bank account.
+But Rocket Money wants to help by putting control back in your
+capable hands.
+Are you getting lost in the weeds of all those subscriptions?
+Rocket Money makes it simple to round them all up
+and cancel the ones you don't use.
+Just a couple clicks and you're free.
+The best part, they can even help with things
+like your phone or internet bill.
+Just upload your bill onto Rocket Money
+and they can negotiate the best rates on your behalf.
+Go to rocketmoney.com/LTT
+or click the link in the description
+to get started for free.
+You can also unlock even more futures with premium.
+If you guys enjoyed this video,
+maybe check out the one we did
+on upgrading older gaming machines,
+like my Sega Game Gear,
+and David who wrote this videos PlayStation Vita.

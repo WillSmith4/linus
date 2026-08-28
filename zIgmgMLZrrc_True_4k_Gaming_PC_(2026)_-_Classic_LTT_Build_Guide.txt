@@ -1,0 +1,562 @@
+--- Video Title: True 4k Gaming PC (2026) - Classic LTT Build Guide ---
+--- Video ID: zIgmgMLZrrc ---
+--- Language: en ---
+This is a 4K gaming PC.
+At least according to valve, but by that
+logic anything with a 4K HDMI port is a
+4K gaming machine depending on the games
+you run.
+That's not what you and I mean when we
+say 4K gaming PC and today's build
+powered by SeaSonic is for real 4K
+gaming but without spending [music] any
+more money than we absolutely have to.
+So with that in mind let's dive right in
+with the choice that is going to blow
+the minds of anyone who didn't notice
+that Intel quietly snuck into the lead
+for bang for the buck gaming. I mean, I
+wouldn't blame you for missing it. Their
+Core Ultra 200 series first landed on
+the market like a wet dog fart somehow
+offering worse performance in gaming
+>> [music]
+>> than their predecessors.
+But the similarly named Core Ultra 200
+plus series
+doubles in the details. It's a lot more
+than a mid-cycle refresh and the 250K F
+plus makes a strong argument for itself
+with six [music] powerful P cores
+that'll boost to up to 5.3 gigahertz for
+our games and then another [music] 12
+e-cores to handle everything else.
+Intel [music] did recently increase
+pricing on the plus series allegedly due
+to strong demand but we can counter some
+of that by choosing the F variant which
+[music] doesn't have integrated
+graphics. Now it's worth noting that if
+you want to squeeze the most performance
+out of every penny you can drop your CPU
+selection down to AMD's Ryzen 5 5600X.
+[music]
+The chip itself is not a bargain but AM4
+motherboards and DDR4 are and once you
+ramp up the resolution CPU bottlenecks
+are less of a concern. But still guys,
+>> [music]
+>> we'd be talking about a nearly
+6-year-old chip in a 10-year-old socket
+and I personally feel that the 250K F
+plus is worth the extra scratch
+especially because it's not
+that much extra for the platform
+overall.
+At $110, ASRock's B860M Cra A feels like
+kind of a return to sanity in
+motherboard pricing. You won't get much
+in the way of extras or frills, but it
+features solid power delivery,
+high-speed USB and 2.5 gig networking,
+and ample M.2 storage expansion slots.
+Though,
+at current pricing, I think we'll
+[music] probably just populate one of
+them.
+But, that's getting ahead of ourselves.
+Let's get our work surface set up. It is
+always a good idea to use an ESD safe
+mat, or at the very least, an ESD
+[music] strap to keep our components
+safe from static discharge. The
+motherboard box makes a convenient
+platform to work on while we're getting
+our core components assembled. Let's
+start with our CPU. Open up the CPU
+socket cover by pushing down the arm and
+pulling a little bit away from the
+socket. Then, you can lift up the
+retention mechanism, being careful, of
+course, not to touch any of the delicate
+pins inside.
+There's a couple of different ways to
+landmark the orientation [music]
+of your CPU. One is with the little
+triangle that's on both the corner of
+the CPU, as well as on the socket cover,
+and the other is with these little
+notches right here.
+Carefully place the CPU.
+No pressure should be required here. And
+then, after installing it, I like to
+give it a little tiny wiggle to make
+sure that it's seated properly.
+Now, we lower down the cover,
+lower down the arm, and [music] secure
+it. The socket cover should pop off. If
+it doesn't, just grab it, and I like to
+store this inside of my motherboard box
+in case I ever [music] need to send it
+back to the manufacturer later.
+Now, for our storage drive. We chose the
+Patriot P300 NVMe. It is nothing
+special.
+It has no DRAM cache. It's PCIe Gen 3.
+But, for under 150 bucks, we were able
+to get a terabyte of storage. And now
+that some games are starting to list
+NVMe storage as a requirement, this
+gives us enough space for
+at least a few of those games in
+addition to our operating system.
+You can drop down to 512 gigs here, but
+it's worth noting that the savings to
+capacity calculation is really not
+pretty. [music] Because this isn't a
+PCIe Gen 5 drive, we're going to place
+it in one of the slower slots, leaving
+our faster slot right under the CPU
+socket for a future upgrade. Like when
+we installed our CPU, there's a little
+notch in the NVMe connector that lines
+up with the key on the motherboard slot.
+>> [music]
+>> Just slide it in at about a 25° angle,
+then press it down and secure your NVMe
+drive in place using the included little
+plastic clip. If you're following along
+at home with a different motherboard,
+it's worth noting that these mechanisms
+do vary a little bit. Some use different
+plastic clips, others are held in place
+by the heat sink cover over top, and
+others use these convenient teeny tiny
+little screws that will immediately get
+lost in high-pile carpet.
+Speaking of
+RAM. We specked our system with a 32 gig
+kit of Corsair Vengeance DDR5 6000 CL36.
+It didn't arrive in time for our shoot
+today, so we're using this similarly
+specked G.Skill kit in its place. If 400
+plus dollars is too rich for your blood
+up front, a nice thing about going
+Intel, by the way, is their memory
+controller tends to play a little bit
+nicer with four sticks. So, going for 16
+gigs today and then upgrading later
+could be a good option for you.
+This is also one of the areas where my
+previous recommendation to maybe drop
+down to AM4 to save some money could pay
+off big. 32 gigs of DDR4 is only
+about $200 at the moment. Installing
+RAM, regardless of which way you go, is
+pretty much the same across the board.
+You got to follow two laws. The first is
+Sharad's law, and that is that probably
+the labels will face inward toward the
+CPU socket where you are less likely to
+see them. The second is [music] if you
+don't want performance that's poor,
+install your RAM in slots two and four,
+counting from the CPU socket. Neither of
+these are always true, and if you want
+to double-check, you'll want to consult
+your motherboard's manual for [music]
+the recommended configs for your RAM.
+To install it, all we've got to do, now
+that we know where to put it and how to
+orient it, is place [snorts] our thumbs
+firmly on both sides of the stick and
+push down until it clicks.
+Takes a little bit more pressure than
+novice users are
+necessarily comfortable putting on it.
+But don't force it. Now, there's just
+one more piece before we install this in
+our case. Our CPU is going to need some
+cooling, and we've already spent close
+to half of our budget, so let's not
+overthink this and go with the
+Thermalright Assassin X 120 Refined SE.
+It's just $17.90
+and should have no problem handling our
+250K. Now, our CPU uses the LGA 1851
+socket, and this cooler has been around
+for long enough that, uh,
+you might end up with a version that
+doesn't mention compatibility with that
+socket.
+Luckily for us, Intel kept the same
+specs between their LGA 1700 socket
+>> [music]
+>> and the newer 1851. So, we can just
+follow the directions to mount LGA 1700.
+This backplate has little sliders.
+Adjust those to the 1700 position. Then
+it goes on the back of the motherboard
+like so, poking just a little bit
+through the retention holes here.
+Then we take our team blue spacers from
+the cooler's accessories.
+Then we grab our Intel screws, which
+look remarkably similar to the AMD
+screws. You'll want to look at the
+manual to see what I mean, but the
+thread on the AMD screws is a little
+fatter than the Intel ones. Then grab
+these two brackets, which will end up
+basically framing your CPU once they're
+installed. These should only fit one
+way.
+Next, if our cooler doesn't have thermal
+paste pre-applied, we add a little kind
+of
+cooked grain of brown rice size dollop
+to the middle of the CPU. Then screw the
+cooler onto the mounting brackets, just
+starting both sides before torquing them
+down, attach the fan, and plug it into
+the CPU fan power connector here at the
+top edge of the board. While we're at
+it, if you like shiny lights, you can go
+ahead and plug in your addressable RGB
+header as well. Like the CPU fan, it
+only goes in one way, don't force it.
+Now, it's time to tuck these wires away
+and then get everything installed in a
+case.
+I haven't actually seen the Gamdias
+Athena M4 M case before, but it's 60
+bucks at the moment, has decent reviews,
+and it has plenty of room despite its
+small size for a beefy graphics card.
+>> [music]
+>> The first thing we're going to do once
+we have our accessories and packing
+materials out of the way is pop off all
+of our panels. That's going to make it a
+lot easier to build in. I like stashing
+my panels back in the original box.
+That way they're far less likely to,
+you know,
+be dropped.
+Next, we're going to make sure that all
+of the motherboard standoffs are mounted
+in the correct places to line up with
+the mounting holes on our motherboard.
+The easiest way to do that [music] is to
+count them first, then put the
+motherboard down on top of them, and
+count through the holes, making sure
+that you can see a standoff through
+[music] each hole. If you have any
+extras, there's a very good chance that
+they will scratch the traces on the back
+of the board, damaging [music]
+or killing it. With that out of the way,
+it's time to remember, just in the nick
+of time, to install our IO shield in the
+big rectangular opening at the back of
+the case.
+Just line it up and then press down on
+each of the four corners.
+Then do it again, cuz it probably didn't
+work on all of them the first time. Now
+you can gently put your motherboard into
+place at about a 30° angle, first lining
+up the rear IO, then placing the board
+down against the standoffs. [music]
+Make sure that you don't scrape it
+around. Now's a great time to inspect
+the rear IO and make sure that none of
+the little tabs on the IO shield ended
+up inside the ports. That'll be about a
+15-to-20-minute job to fix later if you
+don't catch it now. With all of that
+good, you can secure the motherboard in
+place with the correct screws, and then
+[music] it's time to get to wiring.
+This is one of the trickiest parts of
+building a PC for new builders. Pretty
+much any case Here we go.
+is going to have kind of a bundle of
+wires and connectors coming from
+wherever the front IO is. This one right
+here is for your front panel audio and
+connects to the audio header that's
+usually on the bottom left corner of the
+motherboard.
+This one and this one are for your
+case's front USB ports. The big wide one
+is for your USB 3 type A, and then this
+little sometimes a ribbon cable one is
+for your front USB type [music] C.
+Usually these connectors are either
+along the right-hand edge or along the
+bottom edge of the motherboard. Next,
+it's time to plug in the front panel
+buttons. If you're lucky, your power
+button, your reset, and their
+corresponding LEDs will all be molded
+into a single connector that will have
+the same pinout as your motherboard. If
+you're a little less lucky, uh you'll
+end up with a situation like this where
+the system has a power and a reset
+button, but doesn't appear to actually
+have a lead for the reset button. We
+just have a little power switch button,
+and then we have an LED switch button.
+Oh, it's not a reset button. It turns
+the lights on and off. It goes to this
+fan and RGB controller hub in the back
+of the case here. Anyway, for the power
+button, the polarity doesn't matter, so
+you just go ahead and put it on these
+two power pins right here. And then for
+that hub, we're going to go ahead and
+plug in one of the RGB leads as well as
+a fan lead that is going to give it a
+PWM signal so that all of the fans
+plugged into the hub will run at the
+same speed. We'll deal with the SATA
+power connection later once we put in
+our power supply.
+Now we're at a step that's going to be a
+little unusual in this case.
+Pun intended. Our power supply. [music]
+Seasonic sponsored this video and sent
+over their Focus GX V4 ATX 3 2024 850 W
+80 plus gold. Word salad aside,
+what's not to like about it? It's fully
+modular with a quiet 135 mm fan and
+[music] has industry-leading reliability
+that's backed up with a 10-year
+warranty. So, your power supply is going
+to live about as long as the average
+golden retriever. All of that for just
+$109.99.
+LTT Labs ran the 750 W version through
+our full test suite and found that it
+performs just like Seasonic says it
+does. So, you can check that out at the
+link in the video description as well
+[music] as the link to this product.
+Now, before we put it into our case, uh
+let's get out the appropriate cables for
+our build here. It's much easier to
+connect these to the power supply now
+while it's outside the case than once
+we've uh
+put it in here and then have to deal
+with this
+cable covering shroud. We will need our
+24-pin for our motherboard, an 8-pin for
+the CPU. Uh let's throw in the 4-pin for
+the CPU as well. And we will need a PCIE
+power cable for our GPU.
+As for that hub in the back, we're going
+to grab a SATA cable to plug that into.
+[music]
+All of these use the if it fits, I sits
+method of validation and with everything
+plugged into the power supply, we slip
+it in a little bit like so with the fan
+facing toward the side panel. Tighten up
+the four screws at the top. Then, we
+need to plug in the pass-through power
+cable and [music] flip the switch to the
+I or on position on the power supply
+now. [music] Not that it really matters
+as much in this case, but some small
+form factor cases it can be really hard
+to get at that switch again after the
+fact. Our motherboard cables route
+through the nearest cable management
+holes. We're going to leave our GPU
+connector here. We'll plug that in
+shortly. And our SATA cable plugs in
+here with all the excess tucking in
+behind this cute little door, which we
+can secure with a screw.
+To wrap this step up, again, pun
+intended, we'll use these little loops
+on the back of the motherboard tray to
+strap down all of our cables, but we're
+not going to do that just yet because
+first, it's time for the PCIES de la
+resistance of our build,
+our GPU. We went with the ASUS Prime
+GeForce RTX 5070 Ti 16 gig.
+And I hate it.
+To be clear, I don't hate the GPU. I
+just hate that for $900.
+This isn't even the overclocked version.
+Not that the 45 MHz really matters. I
+mean, the cooler's the same and we can
+overclock it 1% if we really want to.
+It's just that
+I remember when $900 bought you a
+top-of-the-line GPU or even two of them
+in SLI.
+But maybe there's a solution we're not
+seeing.
+I mean, if creating my own head cannon
+made me happier about Star Wars, maybe
+it'll work here.
+This is the top-of-the-line GPU.
+This is the top-of-the-line GPU.
+I I mean, jokes aside, it does perform
+really well, as you guys are about to
+see. And with it as our centerpiece, our
+whole build came in at $1974 US.
+So, we're talking 4K gaming for just
+under 2,000 freedom bucks.
+We just need to pop out these two PCIE
+slot covers at the back of the case to
+make room. Then, we line up our GPU with
+the PCIE 16X slot and give it a gentle
+push into place. There may be an audible
+click, but there might not be. Don't
+force anything. You can always just
+check this clip at the back of the slot
+to see if it's engaged. [music] Then, do
+a quick double-check by the PCI bracket
+to ensure that the fingers are sliding
+in between the motherboard [music]
+and the back of the case. If everything
+looks good, it's time to securely plug
+in our 12-V 2 by 6 PCIE power connector.
+Make sure that the little latch engages,
+and then we can tidy up those excess
+cables. Now, let's just get this plugged
+in. Wired networking required. We did
+not choose a motherboard with Wi-Fi.
+AND WISH ME LUCK.
+NICE.
+NOT A BAD LOOKING LITTLE BUILD, RIGHT?
+This is actually um for how small this
+thing is, I am freaking
+really liking it.
+We get nice fresh air coming across both
+our GPU and our CPU. Just about the
+whole back of this thing.
+Top and other side are all mesh. All
+right, let's see how she holds up.
+Ooh, I will need a mouse pad.
+Oh, I will also need a wardrobe change.
+And I'll use both of those opportunities
+to show off cool new stuff from LTD
+star.com. This is our map of Siberia
+desk pad. Freaking awesome and it's full
+of little inside jokes and puns.
+And this one is our fast, fresh, and
+fiber optic hoodie.
+I just want to make sure XMP is enabled
+so we're getting the most out of our
+memory.
+If we're going to spend the damn money,
+I want the performance.
+And right out of the gate, what a great
+experience. We're looking at anywhere
+from around 50 to 60 FPS on average with
+lows that admittedly are dipping quite a
+bit lower, but on a game that is meant
+to be enjoyed on a console, this is a
+more than adequate frame rate. And the
+best part, I was to switch over to DLSS
+even at the quality setting.
+Okay.
+Now we're talking.
+Average FPS around
+80. And like DLSS quality these days is
+uh it's pretty darn good. Cyberpunk 2077
+might be getting a little bit on the
+older side now, but is still extremely
+demanding at high settings. And that is
+exactly what we are running it at.
+I'm talking ray tracing ultra,
+everything set to high. Yes, we're using
+a little bit of resolution upscaling,
+but no, we are not using any frame gen
+in order to get a nice solid 60 to 70
+FPS average and maybe more importantly,
+really consistent frame times with them
+sitting around 50 FPS on the minimums.
+This is a very smooth gaming experience
+and just like with Expedition 33, I
+could absolutely tune things down a
+little bit more if I wanted like 100
+plus FPS.
+Got to say, my head cannon is working
+out great here. Who cares if the 5080
+and the 5090 exist?
+This is offering up a great gaming
+experience.
+But how about we try something a little
+newer?
+Forza Horizon 6. Damn, that looks good.
+And smooth.
+Over 100 FPS average and we're dipping
+down to like
+I think I saw as low as like 70, but
+that's not happening very often. This is
+>> [snorts]
+>> freaking great. Okay, we are using a
+little bit of upscaling here.
+Uh
+quality, but I think we can go further.
+>> [music]
+>> Maybe ultra with ray tracing? Let's give
+it a shot.
+Oh
+man, does that ever look more realistic
+though? That is a
+I have seen some differences
+between
+classical illumination and ray traced
+illumination before. That was a
+pretty noticeable one.
+>> [music]
+>> We're still getting like 77 FPS minimum,
+more than enough for a racing game.
+I already mentioned the system's like
+very reasonable in terms of noise too.
+I'm right at the back of it. So, this is
+the worst case scenario. Here, hold on.
+I'm going to let the game render.
+Being around at the front where the
+window sits in between me and the noise
+making components,
+I can't even catch it on my mic.
+That's great.
+You know, just for fun, let's see how
+many [music] FPS we can get in something
+really light.
+What is this? 400 FPS. Let's go.
+[groaning]
+In conclusion, are things a little tough
+right now? Yeah, they are. But, you can
+still build a butt-kicking 4K gaming
+machine that can rip up any AAA game on
+the market for under two grand. And
+whether you're
+>> [music]
+>> looking at something like that or
+something more entry-level, our sponsor
+Seasonic has the power supply for you.
+And they'll back it for longer than your
+system is [music]
+likely to stay useful. If you guys
+enjoyed this video, why not check out
+one of our past build guides, like
+[music] the last guide you'll ever need.
+It's a really helpful video if the
+system you're putting together doesn't
+happen to be using these exact
+components. It gives you a lot [music]
+of the principles of how to select parts
+and how to assemble just about anything.

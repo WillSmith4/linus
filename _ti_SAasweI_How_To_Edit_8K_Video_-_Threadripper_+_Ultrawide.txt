@@ -1,0 +1,324 @@
+--- Video Title: How To Edit 8K Video - Threadripper + Ultrawide ---
+--- Video ID: _ti_SAasweI ---
+--- Language: en ---
+8k red code raw footage
+how do you work with files that are
+multiple hundreds of megabytes per
+second of recording with a complex and
+proprietary compression algorithm that
+allows them to retain effectively
+nearly the full raw quality of the
+footage while taking up a fraction of
+the space
+well
+lg's monitor team seems to have an
+interest in this and the many
+technological challenges faced by
+creative professionals because they
+sponsored this video featuring their 49
+wl95c
+ultra wide monitor where i'll be
+figuring out just that
+so in the old days when anywhere from 4k
+to 6k was cutting edge the solution was
+this 7
+000
+red rocket x card but in spite of it
+using either a custom asic or an fpga so
+both highly specialized hardware even
+these puppies were easily overwhelmed by
+the epic w and the red weapon featuring
+red's 8k
+helium sensor so now this
+is basically an expensive paperweight
+that's the joys of cutting edge
+technology right
+fortunately nvidia has been running
+around doing demos with their rtx series
+graphics cards showing gpu accelerated
+real-time full quality 8k playback so
+then
+is this the new way now 1300
+is still a lot of money but it's a lot
+less than
+seven thousand dollars could this
+be progress
+there's only one way to find out
+[Music]
+so my first encounter with this monster
+was back at ces
+and while 49 inch ultra wides like this
+one so 32 by 9 aspect ratio look at this
+thing have existed before what makes
+this one special is that the pixel
+density
+since it's effectively 5k by 1440 is
+much higher than the ones that have
+existed before making it actually
+suitable for creative work
+so
+it has become apparent
+that i'm going to need to clear some
+space
+so it has become apparent
+that i'm going to need to clear even
+more space
+wow that's a lot of timeline even with
+my task manager open here um okay so
+first order of business is to fire up a
+plausible project so this is an episode
+as fast as possible
+and use the the normal workstations that
+we have downstairs so my cpu is a little
+better this is a 7980xc 18 core
+processor and this is a gtx titan x
+pascal so first things first we've got
+ourselves at one quarter resolution you
+can see scrubbing around in the timeline
+nice and responsive playback
+basically instantaneous but
+whenever i'm not paused you can see it's
+quite fuzzy not representative of the
+finished product so let's crank it up to
+full
+so this is 8k
+and this is working just fine
+no problem whatsoever and in fact while
+i'm playing it back
+we're sitting at a mere
+10 to about 30 cpu usage and our gpu is
+sitting tight at 25 to 30 percent so at
+first i was kind of confused by all of
+this it's been a while since i've looked
+into 8k performance on the timeline and
+i was thinking well hold on a second is
+there nothing special about these rtx
+cards that makes them suitable for this
+why does nvidia keep talking about this
+and then
+i remembered something
+we shoot most of our projects at a much
+higher compression ratio than what they
+would use while shooting a vfx heavy
+hollywood production for example so our
+data rates are much
+lower
+so let's go get some seven to one
+footage
+so let's start with a sample from red
+here this is a seven to 1 compression
+ratio 8k clip that was recorded at 24
+frames per second
+so let's go ahead and fire this bad boy
+up
+hit that playback button and
+ouch we are looking at spikes of up to
+95
+on our gpu and cpu usage that is pinned
+at 100
+while trying to play back that clip that
+is a stark contrast to the i think we
+used 21 is that right david to the 20 to
+one footage that we capture and that's
+not even the worst of it here's some 8k
+seven to one footage at 30 fps that we
+captured let's go ahead and drag that
+onto the timeline
+yeah woof
+not quite
+yeah he moves like that sure why not so
+what's weird though is that even with
+the heaviest footage that we could throw
+at our workstation our gpu
+is actually neither sitting idle
+nor completely maxed out so it's being
+used to handle the debayering process
+which reconstructs the full color image
+that we see here from the samples that
+are collected by the image sensor but
+our cpu is still in charge of the
+entropy decoding which is a process that
+allows the most common input signals to
+be substituted for much shorter ones
+saving space and wavelet decoding which
+frankly i'm not familiar enough with to
+offer even a basic explanation and the
+wikipedia article wasn't much help
+anyway though so maybe our problem here
+is we just need more cpu horsepower to
+keep our gpu fed
+amd to the rescue then
+why don't we try going from 18 to 32
+processor cores building in progress
+oh shoot
+mission failed
+okay
+it worked
+didn't do anything
+and interestingly our gpu usage is
+higher near 100 percent so this is kind
+of fascinating
+i've said it many times before that
+every system is effectively
+bottlenecked because there's something
+that is slowing down the process or else
+it would be infinitely fast
+but this
+is like double bottlenecked
+it's like they're perfectly matched to
+each other
+but still not enough for the task this
+is great too look what happens to
+timeline scrolling
+when my cpu is at 100 usage
+so while i was troubleshooting to
+prepare for this video i actually spent
+some of my time with the rtx 2080 rather
+than the rtx 2080 ti
+because what i thought was that
+this functionality had something to do
+with their new nvenk engine but actually
+it doesn't in fact there's nothing
+about the tensor cores or the ray
+tracing cores or anything like that that
+makes the rtx card so good at this it's
+just the sheer
+friggin processing power of all those
+cuda cores so we are going to jump for
+8k
+seven to one footage
+straight to the rtx 2080 ti
+and you might think to yourself well
+gee linus that's a
+1200 to 1300 us dollar graphics card of
+course it can handle it
+but that's not necessarily to be taken
+for granted i mean we installed cpus
+that cost up to two thousand dollars and
+they couldn't do it it's all about
+having the right tool for the job
+okay everything's working normally
+here we go this is
+the moment
+i mean now that it's
+kind of gotten its act together that's
+a lot better
+we are now at 100 cpu
+95 gpu but
+we are still
+dropping
+frames
+so that's it then
+no cpu on earth can handle this 30 frame
+per second 8k seven to one
+red code raw footage at least
+not as long as it has to handle the
+entropy decoding and wavelet decoding
+what if we could offload those to the
+gpu we are going to need a beta version
+of red's decoder that unfortunately
+isn't supported by adobe premiere at
+this time
+fortunately it's built into the beta of
+red cine x pro and we're going to start
+with the 24 fps footage now it's a
+little flaky right now i'm actually not
+sure if this is going to work but let's
+go ahead and give it a shot so we're
+going to enable
+gpu decode
+and
+it's flaking out on me so it's running
+at like 8 frames per second
+fortunately the fix right now seems to
+be to just toggle between image
+pipelines and there it is
+smooth 8k playback uh that hitch by the
+way is the clip restarting but that's
+not even the most impressive part so our
+cpu
+is sitting at just 10
+utilization and our gpu is up at 77 80
+utilization so we potentially have some
+headroom to spare so our overall usage
+for the system is way down like 10 of
+our 32 cores
+we could be doing this on a more
+human workstation you know one with six
+or
+eight cores by offloading this work to
+the gpu because the thing to remember as
+well
+is that when we were pinning both our
+cpu and gpu at a hundred percent
+that was just playback we weren't even
+applying any real-time effects like
+denoising the footage or or anything
+like that we were at the limit now we
+have headroom to play with let's go
+ahead and try our 30 fps footage though
+that's actually working a little bit
+better than i expected when i uh the
+first time around i actually had to
+overclock the gpu a little bit to get
+this quite so smooth but you know what
+i'm taking it
+so there it is our gpu cuda usage jumps
+up near 90
+but our cpu stays at 10
+and we are smoothly playing back
+seven to one
+8k
+red footage at 29.97
+frames per second really no can we get
+some applause sound effects in the video
+or something i don't know this is crazy
+so all that's left now then is to thank
+lg for sponsoring this video featuring
+their 49
+wl95c w ultra wide monitor i mean i
+think it's pretty obvious why they
+wanted us to feature this in this video
+because it's designed for content
+creators like photographers filmmakers
+music producers and more who can really
+benefit from this kind of a canvas being
+able to work on more than one thing
+simultaneously or just be able to manage
+and see extremely long timelines without
+zooming out giving them a finer degree
+of control and it's not even just for
+creators but office work would also be a
+great option someone like a programmer a
+stock trader or really anyone who needs
+a ton of side-by-side screen real estate
+because it's basically
+exactly the same as having two
+2560 by 1440 monitors side by side
+except that you have no bezel in between
+lg's also been hard at work on software
+that allows you to take two inputs so
+like your desktop and your laptop and
+seamlessly share your mouse and keyboard
+between them just like moving between
+them so you can control two systems at
+once it's got full support for usb type
+c including power delivery so you can
+use it as a single cable docking
+solution for your laptop and it's got
+support for hdr 10 with two 10 watt
+speakers built in in fact it was i
+didn't realize they were going to be
+that loud that happened that happened a
+couple times during the video
+so check it out at the link in the video
+description and i guess that's pretty
+much it thanks for watching you guys if
+you disliked this video well you can hit
+that button but if you liked it hit like
+get subscribed or maybe consider
+checking out where to buy the stuff we
+featured at the link below also down
+there is our merch store which has cool
+shirts like this one and our community
+forum which you should totally join
